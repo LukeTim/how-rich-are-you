@@ -1,0 +1,2937 @@
+{
+  "generatedAt": "2026-12-15T10:22:33.727Z",
+  "earnings": {
+    "year": 2026,
+    "measure": "Gross annual pay, employees in the same job for more than a year",
+    "geography": "United Kingdom",
+    "workPatterns": {
+      "all": {
+        "percentiles": [[10,12000],[20,19187],[25,22931.9],[30,25615.5],[40,29810.4],[50,34229.1],[60,39697.6],[70,46500.9],[75,50456.9],[80,55387.5],[90,73791.2]],
+        "median": 34229.1,
+        "mean": 42925.6
+      },
+      "full-time": {
+        "percentiles": [[10,25288],[20,28857.4],[25,30599.6],[30,32392.8],[40,36397.5],[50,40911.2],[60,46367],[70,52646.8],[75,56842.2],[80,62500],[90,82679.7]],
+        "median": 40911.2,
+        "mean": 52109.3
+      },
+      "part-time": {
+        "percentiles": [[10,4941.5],[20,8415.3],[25,9842.3],[30,11129.1],[40,12742.9],[50,15192.2],[60,17794.4],[70,20806.7],[75,22866],[80,25581.4],[90,34598.9]],
+        "median": 15192.2,
+        "mean": 18973.9
+      }
+    },
+    "byAge": {
+      "all": [
+        {
+          "label": "16-17",
+          "minAge": 16,
+          "maxAge": 17,
+          "distribution": {
+            "percentiles": [[20,1917],[25,2315.4],[30,2706.6],[40,3422.1],[50,4650.6],[60,5887.6],[70,7371.8],[75,8540.1]],
+            "median": 4650.6,
+            "mean": 6442.7
+          }
+        },
+        {
+          "label": "18-21",
+          "minAge": 18,
+          "maxAge": 21,
+          "distribution": {
+            "percentiles": [[10,3348.3],[20,5777],[25,7029.5],[30,8285.7],[40,10924.5],[50,13618.4],[60,17701.1],[70,21290.8],[75,23376.4],[80,24942],[90,28712.2]],
+            "median": 13618.4,
+            "mean": 16284.1
+          }
+        },
+        {
+          "label": "22-29",
+          "minAge": 22,
+          "maxAge": 29,
+          "distribution": {
+            "percentiles": [[10,12194.5],[20,20223],[25,23581.4],[30,25346.3],[40,27951.2],[50,30737.9],[60,33914.9],[70,37844.4],[75,40030.3],[80,42938.8],[90,51638.8]],
+            "median": 30737.9,
+            "mean": 33239.7
+          }
+        },
+        {
+          "label": "30-39",
+          "minAge": 30,
+          "maxAge": 39,
+          "distribution": {
+            "percentiles": [[10,14598.8],[20,23888.6],[25,26577.5],[30,28779],[40,33046.8],[50,37744.7],[60,42911.7],[70,49119.4],[75,52594.4],[80,57265.6],[90,73499.4]],
+            "median": 37744.7,
+            "mean": 44435.2
+          }
+        },
+        {
+          "label": "40-49",
+          "minAge": 40,
+          "maxAge": 49,
+          "distribution": {
+            "percentiles": [[10,14113.9],[20,23239.4],[25,26337.8],[30,28780.1],[40,33676.8],[50,39366],[60,46000],[70,53079.1],[75,57763.5],[80,63999.8],[90,85479.2]],
+            "median": 39366,
+            "mean": 50007.8
+          }
+        },
+        {
+          "label": "50-59",
+          "minAge": 50,
+          "maxAge": 59,
+          "distribution": {
+            "percentiles": [[10,12670],[20,20963.3],[25,24454.6],[30,26788.5],[40,31121.6],[50,36335.7],[60,42641.3],[70,50166.4],[75,54640],[80,60417.1],[90,82542.8]],
+            "median": 36335.7,
+            "mean": 47974.8
+          }
+        },
+        {
+          "label": "60+",
+          "minAge": 60,
+          "maxAge": null,
+          "distribution": {
+            "percentiles": [[10,8639.2],[20,13000],[25,15442.1],[30,18000],[40,23371.4],[50,27489.3],[60,31965.5],[70,37931.8],[75,41729],[80,46720],[90,63456.6]],
+            "median": 27489.3,
+            "mean": 35487.9
+          }
+        }
+      ],
+      "full-time": [
+        {
+          "label": "18-21",
+          "minAge": 18,
+          "maxAge": 21,
+          "distribution": {
+            "percentiles": [[10,15368.8],[20,18864.6],[25,20193.7],[30,21131.9],[40,23223.2],[50,24577.7],[60,26000],[70,27600.3],[75,28526.7],[80,29637.4],[90,34361.7]],
+            "median": 24577.7,
+            "mean": 26595.4
+          }
+        },
+        {
+          "label": "22-29",
+          "minAge": 22,
+          "maxAge": 29,
+          "distribution": {
+            "percentiles": [[10,23849.8],[20,26499.8],[25,27589],[30,28679.6],[40,31031.8],[50,33677.6],[60,36842.2],[70,40444.5],[75,42839],[80,45603.7],[90,54877]],
+            "median": 33677.6,
+            "mean": 37980.3
+          }
+        },
+        {
+          "label": "30-39",
+          "minAge": 30,
+          "maxAge": 39,
+          "distribution": {
+            "percentiles": [[10,26459.8],[20,30427.8],[25,32301.8],[30,34205.3],[40,38283.6],[50,42593],[60,47491.3],[70,53280.9],[75,57201.2],[80,62334.4],[90,79869.7]],
+            "median": 42593,
+            "mean": 51145.3
+          }
+        },
+        {
+          "label": "40-49",
+          "minAge": 40,
+          "maxAge": 49,
+          "distribution": {
+            "percentiles": [[10,26649.5],[20,31086.9],[25,33303.6],[30,35631.9],[40,40684.1],[50,46280.4],[60,51817.6],[70,59141.4],[75,64325.6],[80,70927.1],[90,94240.4]],
+            "median": 46280.4,
+            "mean": 58785
+          }
+        },
+        {
+          "label": "50-59",
+          "minAge": 50,
+          "maxAge": 59,
+          "distribution": {
+            "percentiles": [[10,26054],[20,29960.6],[25,31812.4],[30,33836.4],[40,38644.8],[50,43860],[60,49868.2],[70,56953.6],[75,62074.2],[80,68631],[90,92756.7]],
+            "median": 43860,
+            "mean": 58129.9
+          }
+        },
+        {
+          "label": "60+",
+          "minAge": 60,
+          "maxAge": null,
+          "distribution": {
+            "percentiles": [[10,24651.7],[20,27640.9],[25,29203.1],[30,30684.1],[40,34029.7],[50,38059.5],[60,43185.2],[70,49794.7],[75,53558.4],[80,59074.4],[90,79916]],
+            "median": 38059.5,
+            "mean": 50371.9
+          }
+        }
+      ],
+      "part-time": [
+        {
+          "label": "16-17",
+          "minAge": 16,
+          "maxAge": 17,
+          "distribution": {
+            "percentiles": [[20,1801],[25,2154.5],[30,2493.8],[40,3223.8],[50,4091.3],[60,5155],[70,6195.4],[75,7134.2],[80,8139.6]],
+            "median": 4091.3,
+            "mean": 5150
+          }
+        },
+        {
+          "label": "18-21",
+          "minAge": 18,
+          "maxAge": 21,
+          "distribution": {
+            "percentiles": [[10,2238.1],[20,3966.7],[25,4764.3],[30,5423.3],[40,6955.7],[50,8466.7],[60,10215.6],[70,11941.4],[75,12780.9],[80,13874.9],[90,17798.8]],
+            "median": 8466.7,
+            "mean": 9371
+          }
+        },
+        {
+          "label": "22-29",
+          "minAge": 22,
+          "maxAge": 29,
+          "distribution": {
+            "percentiles": [[10,3842.6],[20,7075.8],[25,8495.8],[30,9776.4],[40,11957],[50,13652.3],[60,15819.5],[70,18189],[75,19604.8],[80,21339.2],[90,27489.7]],
+            "median": 13652.3,
+            "mean": 15141.6
+          }
+        },
+        {
+          "label": "30-39",
+          "minAge": 30,
+          "maxAge": 39,
+          "distribution": {
+            "percentiles": [[10,6357.8],[20,10182.5],[25,11485.6],[30,12500],[40,14245.6],[50,16772],[60,19545],[70,22884.8],[75,25288.1],[80,28228.1],[90,37387.3]],
+            "median": 16772,
+            "mean": 20591.4
+          }
+        },
+        {
+          "label": "40-49",
+          "minAge": 40,
+          "maxAge": 49,
+          "distribution": {
+            "percentiles": [[10,6448.5],[20,10163.9],[25,11702.9],[30,12564.1],[40,14442.3],[50,16856.5],[60,19648.1],[70,23591],[75,26181.2],[80,29511.9],[90,39524.1]],
+            "median": 16856.5,
+            "mean": 21966.7
+          }
+        },
+        {
+          "label": "50-59",
+          "minAge": 50,
+          "maxAge": 59,
+          "distribution": {
+            "percentiles": [[10,6165.1],[20,9699.6],[25,11117],[30,12355.1],[40,13931.3],[50,16375.5],[60,19052.9],[70,22317.3],[75,24559.4],[80,27599.9],[90,37533.8]],
+            "median": 16375.5,
+            "mean": 20742.5
+          }
+        },
+        {
+          "label": "60+",
+          "minAge": 60,
+          "maxAge": null,
+          "distribution": {
+            "percentiles": [[10,5004],[20,8376.2],[25,9631.8],[30,10800],[40,12594.3],[50,14922.6],[60,17336.3],[70,20066.3],[75,21842.5],[80,24166.2],[90,32315.8]],
+            "median": 14922.6,
+            "mean": 18304.1
+          }
+        }
+      ]
+    },
+    "byRegion": {
+      "all": {
+        "E12000001": {
+          "percentiles": [[10,11450.5],[20,18482.9],[25,21690.4],[30,24248.8],[40,27558.6],[50,30953],[60,35570.8],[70,41027.3],[75,44721.1],[80,48291.9],[90,59335.1]],
+          "median": 30953,
+          "mean": 35346.5
+        },
+        "E12000002": {
+          "percentiles": [[10,11804.4],[20,18632],[25,22180.8],[30,24813.7],[40,28414.6],[50,32377.3],[60,37394.6],[70,43800.6],[75,47537.5],[80,51735.5],[90,66187.3]],
+          "median": 32377.3,
+          "mean": 38127.5
+        },
+        "E12000003": {
+          "percentiles": [[10,12000],[20,18587.9],[25,21875],[30,24606.3],[40,28112.1],[50,31957.3],[60,36601.6],[70,42349.5],[75,45937.1],[80,50229.7],[90,64320.9]],
+          "median": 31957.3,
+          "mean": 37111.5
+        },
+        "E12000004": {
+          "percentiles": [[10,11814.8],[20,18441.6],[25,21933.4],[30,24750.5],[40,28390.4],[50,32259.4],[60,36779.2],[70,43018.8],[75,46580.2],[80,50810.1],[90,65000.5]],
+          "median": 32259.4,
+          "mean": 37771.9
+        },
+        "E12000005": {
+          "percentiles": [[10,11414.9],[20,18439.3],[25,21742.8],[30,24557.3],[40,28290.2],[50,32461.9],[60,37342.8],[70,43430.1],[75,47165],[80,51589],[90,66007.2]],
+          "median": 32461.9,
+          "mean": 38028.8
+        },
+        "E12000006": {
+          "percentiles": [[10,11835.3],[20,18973.9],[25,23184],[30,26054],[40,30610.2],[50,35592.4],[60,41720.6],[70,49197.2],[75,53632.8],[80,59771.4],[90,80829.1]],
+          "median": 35592.4,
+          "mean": 45346.9
+        },
+        "E12000007": {
+          "percentiles": [[10,12570],[20,23289.2],[25,27164.7],[30,30312.9],[40,36048],[50,42280.3],[60,49732.8],[70,59109.1],[75,65749.9],[80,74037.6],[90,105654.2]],
+          "median": 42280.3,
+          "mean": 62382
+        },
+        "E12000008": {
+          "percentiles": [[10,12063.9],[20,20000],[25,24042.7],[30,26681.6],[40,31290.1],[50,36626],[60,42649.4],[70,50218.2],[75,54914],[80,61200],[90,84751.4]],
+          "median": 36626,
+          "mean": 47709.3
+        },
+        "E12000009": {
+          "percentiles": [[10,11459.2],[20,18015.8],[25,21490.3],[30,24667.3],[40,28650.8],[50,32809.2],[60,37798.8],[70,43576.7],[75,47356.2],[80,51225.7],[90,67001.6]],
+          "median": 32809.2,
+          "mean": 38169.8
+        },
+        "W92000004": {
+          "percentiles": [[10,11500],[20,18505.9],[25,21869.2],[30,24632.1],[40,27979.8],[50,31798.7],[60,36506.8],[70,42013.1],[75,45526.2],[80,49679.1],[90,61296.7]],
+          "median": 31798.7,
+          "mean": 36005.8
+        },
+        "S92000003": {
+          "percentiles": [[10,12206.9],[20,19575.7],[25,23526.2],[30,26114.3],[40,30187.5],[50,34559.1],[60,39852.8],[70,45983.5],[75,49888],[80,53268.5],[90,68213.3]],
+          "median": 34559.1,
+          "mean": 39870.2
+        },
+        "N92000002": {
+          "percentiles": [[10,11650.9],[20,18678.6],[25,21758.1],[30,24785],[40,28539.4],[50,32252.6],[60,37180.5],[70,42554.7],[75,45871.2],[80,50255.6],[90,62917.1]],
+          "median": 32252.6,
+          "mean": 37066.2
+        }
+      },
+      "full-time": {
+        "E12000001": {
+          "percentiles": [[10,24289],[20,27191.2],[25,28382.2],[30,29711.7],[40,33101.5],[50,36904.1],[60,41054.3],[70,46627.3],[75,49413.7],[80,52411.1],[90,64577.4]],
+          "median": 36904.1,
+          "mean": 42324.6
+        },
+        "E12000002": {
+          "percentiles": [[10,24658.4],[20,27800],[25,29328.2],[30,30892.8],[40,34269.4],[50,38502.7],[60,43623.7],[70,49659.6],[75,53005.8],[80,57652.2],[90,72253.7]],
+          "median": 38502.7,
+          "mean": 45700
+        },
+        "E12000003": {
+          "percentiles": [[10,24465],[20,27458.7],[25,28972.4],[30,30478.3],[40,33772],[50,37675.8],[60,42269.5],[70,48130.2],[75,51326],[80,55827.8],[90,70953.8]],
+          "median": 37675.8,
+          "mean": 44453.1
+        },
+        "E12000004": {
+          "percentiles": [[10,24446.8],[20,27528.2],[25,29108.7],[30,30695.6],[40,34007.2],[50,37821.6],[60,42718.8],[70,48610],[75,51900.4],[80,56273.7],[90,71688.6]],
+          "median": 37821.6,
+          "mean": 45493.3
+        },
+        "E12000005": {
+          "percentiles": [[10,24612.4],[20,27773.9],[25,29364.4],[30,31022],[40,34787.1],[50,38749.8],[60,43538.5],[70,49415.3],[75,53070.8],[80,57342.3],[90,72770.8]],
+          "median": 38749.8,
+          "mean": 46047.3
+        },
+        "E12000006": {
+          "percentiles": [[10,25848.1],[20,30000],[25,31815.8],[30,33707.4],[40,38071.1],[50,43254.4],[60,49185.5],[70,56331.9],[75,61520.5],[80,67876.2],[90,89795.4]],
+          "median": 43254.4,
+          "mean": 55239.1
+        },
+        "E12000007": {
+          "percentiles": [[10,27976.1],[20,33130.7],[25,35702.4],[30,38227.1],[40,43574.8],[50,49788.5],[60,57001.7],[70,67469.7],[75,74605.1],[80,83976.2],[90,121166]],
+          "median": 49788.5,
+          "mean": 74621.3
+        },
+        "E12000008": {
+          "percentiles": [[10,25964.9],[20,29963.4],[25,31952.6],[30,34204.2],[40,38752.2],[50,44010.4],[60,50000],[70,57211.9],[75,62739.6],[80,70006.8],[90,95000]],
+          "median": 44010.4,
+          "mean": 58067.2
+        },
+        "E12000009": {
+          "percentiles": [[10,25023.1],[20,28464.3],[25,30148.9],[30,31790.5],[40,35313.7],[50,39457.3],[60,44050.4],[70,49679.2],[75,53321.2],[80,57930],[90,74815]],
+          "median": 39457.3,
+          "mean": 46680.8
+        },
+        "W92000004": {
+          "percentiles": [[10,25074.4],[20,27725.6],[25,29218.3],[30,30659.9],[40,34023.7],[50,37993.4],[60,42373.7],[70,47930.4],[75,50847],[80,54556.6],[90,67319.2]],
+          "median": 37993.4,
+          "mean": 43529.3
+        },
+        "S92000003": {
+          "percentiles": [[10,26109],[20,29689],[25,31264.3],[30,33065.1],[40,37011.9],[50,41590.9],[60,46488.7],[70,51939],[75,55145.1],[80,59668.1],[90,75446.9]],
+          "median": 41590.9,
+          "mean": 48434.9
+        },
+        "N92000002": {
+          "percentiles": [[10,25000],[20,28133.8],[25,29746.4],[30,31102],[40,34556.4],[50,38482.5],[60,42941.2],[70,48326.3],[75,51551.4],[80,55933.7],[90,69228.9]],
+          "median": 38482.5,
+          "mean": 45000.6
+        }
+      },
+      "part-time": {
+        "E12000001": {
+          "percentiles": [[10,4817.5],[20,8226.7],[25,9697.6],[30,10699.7],[40,12663.7],[50,15055.6],[60,17511.4],[70,20153.2],[75,21741],[80,23683.9],[90,30468.2]],
+          "median": 15055.6,
+          "mean": 17610.3
+        },
+        "E12000002": {
+          "percentiles": [[10,4885.1],[20,8520.9],[25,9914.3],[30,11040.3],[40,12692.5],[50,14998.2],[60,17478.4],[70,20359.7],[75,22337.1],[80,24961.9],[90,33091.7]],
+          "median": 14998.2,
+          "mean": 18838.9
+        },
+        "E12000003": {
+          "percentiles": [[10,4942.6],[20,8885.5],[25,10126.7],[30,11330.3],[40,12995.1],[50,15624.6],[60,18050.5],[70,21021],[75,22759.5],[80,25502.2],[90,34811.7]],
+          "median": 15624.6,
+          "mean": 18859.3
+        },
+        "E12000004": {
+          "percentiles": [[10,4782.3],[20,8019.3],[25,9524.1],[30,11021.5],[40,12699],[50,15000],[60,17359.6],[70,20084],[75,21999.9],[80,24804.8],[90,32949]],
+          "median": 15000,
+          "mean": 17767.5
+        },
+        "E12000005": {
+          "percentiles": [[10,4717.3],[20,7919.8],[25,9384],[30,10610.5],[40,12570],[50,14392.7],[60,17022.6],[70,19675.6],[75,21267.8],[80,23499.1],[90,31354.8]],
+          "median": 14392.7,
+          "mean": 17304.2
+        },
+        "E12000006": {
+          "percentiles": [[10,4800],[20,8153.5],[25,9565.1],[30,10777.8],[40,12573.5],[50,14693.8],[60,17263.5],[70,20352.4],[75,22539.7],[80,25631.5],[90,34586.2]],
+          "median": 14693.8,
+          "mean": 19605.8
+        },
+        "E12000007": {
+          "percentiles": [[10,5553.5],[20,8981.7],[25,10248.6],[30,11464.9],[40,12600],[50,15164.4],[60,18377.4],[70,22276.8],[75,24989.5],[80,28762.1],[90,41673.1]],
+          "median": 15164.4,
+          "mean": 22202.1
+        },
+        "E12000008": {
+          "percentiles": [[10,4687.8],[20,8242],[25,9613.2],[30,11043.4],[40,12634.4],[50,15250.1],[60,17995.9],[70,21271.4],[75,23594],[80,26665.7],[90,36007.7]],
+          "median": 15250.1,
+          "mean": 19284.3
+        },
+        "E12000009": {
+          "percentiles": [[10,4667.9],[20,8504.3],[25,10060.9],[30,11387.6],[40,13041.6],[50,15573.1],[60,18215.8],[70,21398.7],[75,23690.9],[80,26242.5],[90,35833.9]],
+          "median": 15573.1,
+          "mean": 19038.9
+        },
+        "W92000004": {
+          "percentiles": [[10,5120.3],[20,8398.7],[25,9698],[30,10870.9],[40,12962.4],[50,15384.6],[60,17849.7],[70,20338.9],[75,22138.1],[80,23970],[90,31783.2]],
+          "median": 15384.6,
+          "mean": 17772.6
+        },
+        "S92000003": {
+          "percentiles": [[10,5665.4],[20,9147],[25,10444.1],[30,11793],[40,13642.3],[50,15989.2],[60,18522.5],[70,22006.5],[75,24216.8],[80,26929.7],[90,34937.9]],
+          "median": 15989.2,
+          "mean": 18988.7
+        },
+        "N92000002": {
+          "percentiles": [[10,4761],[20,7920.4],[25,9521.7],[30,10719.1],[40,13123.3],[50,15323.9],[60,17852.7],[70,20345.8],[75,21602.7],[80,24073.2],[90,30929.2]],
+          "median": 15323.9,
+          "mean": 17318
+        }
+      }
+    },
+    "localAuthorities": [
+      {"code": "E06000005", "name": "Darlington", "region": "E12000001"},
+      {"code": "E06000001", "name": "Hartlepool", "region": "E12000001"},
+      {"code": "E06000002", "name": "Middlesbrough", "region": "E12000001"},
+      {"code": "E06000003", "name": "Redcar and Cleveland", "region": "E12000001"},
+      {"code": "E06000004", "name": "Stockton-on-Tees", "region": "E12000001"},
+      {"code": "E06000047", "name": "County Durham", "region": "E12000001"},
+      {"code": "E06000057", "name": "Northumberland", "region": "E12000001"},
+      {"code": "E08000037", "name": "Gateshead", "region": "E12000001"},
+      {"code": "E08000021", "name": "Newcastle upon Tyne", "region": "E12000001"},
+      {"code": "E08000022", "name": "North Tyneside", "region": "E12000001"},
+      {"code": "E08000023", "name": "South Tyneside", "region": "E12000001"},
+      {"code": "E08000024", "name": "Sunderland", "region": "E12000001"},
+      {"code": "E06000008", "name": "Blackburn with Darwen", "region": "E12000002"},
+      {"code": "E06000009", "name": "Blackpool", "region": "E12000002"},
+      {"code": "E06000006", "name": "Halton", "region": "E12000002"},
+      {"code": "E06000007", "name": "Warrington", "region": "E12000002"},
+      {"code": "E06000049", "name": "Cheshire East", "region": "E12000002"},
+      {"code": "E06000050", "name": "Cheshire West and Chester", "region": "E12000002"},
+      {"code": "E06000063", "name": "Cumberland", "region": "E12000002"},
+      {"code": "E06000064", "name": "Westmorland and Furness", "region": "E12000002"},
+      {"code": "E08000001", "name": "Bolton", "region": "E12000002"},
+      {"code": "E08000002", "name": "Bury", "region": "E12000002"},
+      {"code": "E08000003", "name": "Manchester", "region": "E12000002"},
+      {"code": "E08000004", "name": "Oldham", "region": "E12000002"},
+      {"code": "E08000005", "name": "Rochdale", "region": "E12000002"},
+      {"code": "E08000006", "name": "Salford", "region": "E12000002"},
+      {"code": "E08000007", "name": "Stockport", "region": "E12000002"},
+      {"code": "E08000008", "name": "Tameside", "region": "E12000002"},
+      {"code": "E08000009", "name": "Trafford", "region": "E12000002"},
+      {"code": "E08000010", "name": "Wigan", "region": "E12000002"},
+      {"code": "E07000117", "name": "Burnley", "region": "E12000002"},
+      {"code": "E07000118", "name": "Chorley", "region": "E12000002"},
+      {"code": "E07000119", "name": "Fylde", "region": "E12000002"},
+      {"code": "E07000120", "name": "Hyndburn", "region": "E12000002"},
+      {"code": "E07000121", "name": "Lancaster", "region": "E12000002"},
+      {"code": "E07000122", "name": "Pendle", "region": "E12000002"},
+      {"code": "E07000123", "name": "Preston", "region": "E12000002"},
+      {"code": "E07000124", "name": "Ribble Valley", "region": "E12000002"},
+      {"code": "E07000125", "name": "Rossendale", "region": "E12000002"},
+      {"code": "E07000126", "name": "South Ribble", "region": "E12000002"},
+      {"code": "E07000127", "name": "West Lancashire", "region": "E12000002"},
+      {"code": "E07000128", "name": "Wyre", "region": "E12000002"},
+      {"code": "E08000011", "name": "Knowsley", "region": "E12000002"},
+      {"code": "E08000012", "name": "Liverpool", "region": "E12000002"},
+      {"code": "E08000013", "name": "St. Helens", "region": "E12000002"},
+      {"code": "E08000014", "name": "Sefton", "region": "E12000002"},
+      {"code": "E08000015", "name": "Wirral", "region": "E12000002"},
+      {"code": "E06000011", "name": "East Riding of Yorkshire", "region": "E12000003"},
+      {"code": "E06000010", "name": "Kingston upon Hull", "region": "E12000003"},
+      {"code": "E06000012", "name": "North East Lincolnshire", "region": "E12000003"},
+      {"code": "E06000013", "name": "North Lincolnshire", "region": "E12000003"},
+      {"code": "E06000014", "name": "York", "region": "E12000003"},
+      {"code": "E06000065", "name": "North Yorkshire", "region": "E12000003"},
+      {"code": "E08000038", "name": "Barnsley", "region": "E12000003"},
+      {"code": "E08000017", "name": "Doncaster", "region": "E12000003"},
+      {"code": "E08000018", "name": "Rotherham", "region": "E12000003"},
+      {"code": "E08000039", "name": "Sheffield", "region": "E12000003"},
+      {"code": "E08000032", "name": "Bradford", "region": "E12000003"},
+      {"code": "E08000033", "name": "Calderdale", "region": "E12000003"},
+      {"code": "E08000034", "name": "Kirklees", "region": "E12000003"},
+      {"code": "E08000035", "name": "Leeds", "region": "E12000003"},
+      {"code": "E08000036", "name": "Wakefield", "region": "E12000003"},
+      {"code": "E06000015", "name": "Derby", "region": "E12000004"},
+      {"code": "E06000016", "name": "Leicester", "region": "E12000004"},
+      {"code": "E06000061", "name": "North Northamptonshire", "region": "E12000004"},
+      {"code": "E06000018", "name": "Nottingham", "region": "E12000004"},
+      {"code": "E06000017", "name": "Rutland", "region": "E12000004"},
+      {"code": "E06000062", "name": "West Northamptonshire", "region": "E12000004"},
+      {"code": "E07000032", "name": "Amber Valley", "region": "E12000004"},
+      {"code": "E07000033", "name": "Bolsover", "region": "E12000004"},
+      {"code": "E07000034", "name": "Chesterfield", "region": "E12000004"},
+      {"code": "E07000035", "name": "Derbyshire Dales", "region": "E12000004"},
+      {"code": "E07000036", "name": "Erewash", "region": "E12000004"},
+      {"code": "E07000037", "name": "High Peak", "region": "E12000004"},
+      {"code": "E07000038", "name": "North East Derbyshire", "region": "E12000004"},
+      {"code": "E07000039", "name": "South Derbyshire", "region": "E12000004"},
+      {"code": "E07000129", "name": "Blaby", "region": "E12000004"},
+      {"code": "E07000130", "name": "Charnwood", "region": "E12000004"},
+      {"code": "E07000131", "name": "Harborough", "region": "E12000004"},
+      {"code": "E07000132", "name": "Hinckley and Bosworth", "region": "E12000004"},
+      {"code": "E07000133", "name": "Melton", "region": "E12000004"},
+      {"code": "E07000134", "name": "North West Leicestershire", "region": "E12000004"},
+      {"code": "E07000135", "name": "Oadby and Wigston", "region": "E12000004"},
+      {"code": "E07000136", "name": "Boston", "region": "E12000004"},
+      {"code": "E07000137", "name": "East Lindsey", "region": "E12000004"},
+      {"code": "E07000138", "name": "Lincoln", "region": "E12000004"},
+      {"code": "E07000139", "name": "North Kesteven", "region": "E12000004"},
+      {"code": "E07000140", "name": "South Holland", "region": "E12000004"},
+      {"code": "E07000141", "name": "South Kesteven", "region": "E12000004"},
+      {"code": "E07000142", "name": "West Lindsey", "region": "E12000004"},
+      {"code": "E07000170", "name": "Ashfield", "region": "E12000004"},
+      {"code": "E07000171", "name": "Bassetlaw", "region": "E12000004"},
+      {"code": "E07000172", "name": "Broxtowe", "region": "E12000004"},
+      {"code": "E07000173", "name": "Gedling", "region": "E12000004"},
+      {"code": "E07000174", "name": "Mansfield", "region": "E12000004"},
+      {"code": "E07000175", "name": "Newark and Sherwood", "region": "E12000004"},
+      {"code": "E07000176", "name": "Rushcliffe", "region": "E12000004"},
+      {"code": "E06000019", "name": "Herefordshire", "region": "E12000005"},
+      {"code": "E06000021", "name": "Stoke-on-Trent", "region": "E12000005"},
+      {"code": "E06000020", "name": "Telford and Wrekin", "region": "E12000005"},
+      {"code": "E06000051", "name": "Shropshire", "region": "E12000005"},
+      {"code": "E07000192", "name": "Cannock Chase", "region": "E12000005"},
+      {"code": "E07000193", "name": "East Staffordshire", "region": "E12000005"},
+      {"code": "E07000194", "name": "Lichfield", "region": "E12000005"},
+      {"code": "E07000195", "name": "Newcastle-under-Lyme", "region": "E12000005"},
+      {"code": "E07000196", "name": "South Staffordshire", "region": "E12000005"},
+      {"code": "E07000197", "name": "Stafford", "region": "E12000005"},
+      {"code": "E07000198", "name": "Staffordshire Moorlands", "region": "E12000005"},
+      {"code": "E07000199", "name": "Tamworth", "region": "E12000005"},
+      {"code": "E07000218", "name": "North Warwickshire", "region": "E12000005"},
+      {"code": "E07000219", "name": "Nuneaton and Bedworth", "region": "E12000005"},
+      {"code": "E07000220", "name": "Rugby", "region": "E12000005"},
+      {"code": "E07000221", "name": "Stratford-on-Avon", "region": "E12000005"},
+      {"code": "E07000222", "name": "Warwick", "region": "E12000005"},
+      {"code": "E08000025", "name": "Birmingham", "region": "E12000005"},
+      {"code": "E08000026", "name": "Coventry", "region": "E12000005"},
+      {"code": "E08000027", "name": "Dudley", "region": "E12000005"},
+      {"code": "E08000028", "name": "Sandwell", "region": "E12000005"},
+      {"code": "E08000029", "name": "Solihull", "region": "E12000005"},
+      {"code": "E08000030", "name": "Walsall", "region": "E12000005"},
+      {"code": "E08000031", "name": "Wolverhampton", "region": "E12000005"},
+      {"code": "E07000234", "name": "Bromsgrove", "region": "E12000005"},
+      {"code": "E07000235", "name": "Malvern Hills", "region": "E12000005"},
+      {"code": "E07000236", "name": "Redditch", "region": "E12000005"},
+      {"code": "E07000237", "name": "Worcester", "region": "E12000005"},
+      {"code": "E07000238", "name": "Wychavon", "region": "E12000005"},
+      {"code": "E07000239", "name": "Wyre Forest", "region": "E12000005"},
+      {"code": "E06000055", "name": "Bedford", "region": "E12000006"},
+      {"code": "E06000056", "name": "Central Bedfordshire", "region": "E12000006"},
+      {"code": "E06000032", "name": "Luton", "region": "E12000006"},
+      {"code": "E06000031", "name": "Peterborough", "region": "E12000006"},
+      {"code": "E06000033", "name": "Southend-on-Sea", "region": "E12000006"},
+      {"code": "E06000034", "name": "Thurrock", "region": "E12000006"},
+      {"code": "E07000008", "name": "Cambridge", "region": "E12000006"},
+      {"code": "E07000009", "name": "East Cambridgeshire", "region": "E12000006"},
+      {"code": "E07000010", "name": "Fenland", "region": "E12000006"},
+      {"code": "E07000011", "name": "Huntingdonshire", "region": "E12000006"},
+      {"code": "E07000012", "name": "South Cambridgeshire", "region": "E12000006"},
+      {"code": "E07000066", "name": "Basildon", "region": "E12000006"},
+      {"code": "E07000067", "name": "Braintree", "region": "E12000006"},
+      {"code": "E07000068", "name": "Brentwood", "region": "E12000006"},
+      {"code": "E07000069", "name": "Castle Point", "region": "E12000006"},
+      {"code": "E07000070", "name": "Chelmsford", "region": "E12000006"},
+      {"code": "E07000071", "name": "Colchester", "region": "E12000006"},
+      {"code": "E07000072", "name": "Epping Forest", "region": "E12000006"},
+      {"code": "E07000073", "name": "Harlow", "region": "E12000006"},
+      {"code": "E07000074", "name": "Maldon", "region": "E12000006"},
+      {"code": "E07000075", "name": "Rochford", "region": "E12000006"},
+      {"code": "E07000076", "name": "Tendring", "region": "E12000006"},
+      {"code": "E07000077", "name": "Uttlesford", "region": "E12000006"},
+      {"code": "E07000095", "name": "Broxbourne", "region": "E12000006"},
+      {"code": "E07000096", "name": "Dacorum", "region": "E12000006"},
+      {"code": "E07000242", "name": "East Hertfordshire", "region": "E12000006"},
+      {"code": "E07000098", "name": "Hertsmere", "region": "E12000006"},
+      {"code": "E07000099", "name": "North Hertfordshire", "region": "E12000006"},
+      {"code": "E07000240", "name": "St Albans", "region": "E12000006"},
+      {"code": "E07000243", "name": "Stevenage", "region": "E12000006"},
+      {"code": "E07000102", "name": "Three Rivers", "region": "E12000006"},
+      {"code": "E07000103", "name": "Watford", "region": "E12000006"},
+      {"code": "E07000241", "name": "Welwyn Hatfield", "region": "E12000006"},
+      {"code": "E07000143", "name": "Breckland", "region": "E12000006"},
+      {"code": "E07000144", "name": "Broadland", "region": "E12000006"},
+      {"code": "E07000145", "name": "Great Yarmouth", "region": "E12000006"},
+      {"code": "E07000146", "name": "King's Lynn and West Norfolk", "region": "E12000006"},
+      {"code": "E07000147", "name": "North Norfolk", "region": "E12000006"},
+      {"code": "E07000148", "name": "Norwich", "region": "E12000006"},
+      {"code": "E07000149", "name": "South Norfolk", "region": "E12000006"},
+      {"code": "E07000200", "name": "Babergh", "region": "E12000006"},
+      {"code": "E07000202", "name": "Ipswich", "region": "E12000006"},
+      {"code": "E07000203", "name": "Mid Suffolk", "region": "E12000006"},
+      {"code": "E07000244", "name": "East Suffolk", "region": "E12000006"},
+      {"code": "E07000245", "name": "West Suffolk", "region": "E12000006"},
+      {"code": "E09000007", "name": "Camden", "region": "E12000007"},
+      {"code": "E09000001", "name": "City of London", "region": "E12000007"},
+      {"code": "E09000012", "name": "Hackney", "region": "E12000007"},
+      {"code": "E09000013", "name": "Hammersmith and Fulham", "region": "E12000007"},
+      {"code": "E09000014", "name": "Haringey", "region": "E12000007"},
+      {"code": "E09000019", "name": "Islington", "region": "E12000007"},
+      {"code": "E09000020", "name": "Kensington and Chelsea", "region": "E12000007"},
+      {"code": "E09000022", "name": "Lambeth", "region": "E12000007"},
+      {"code": "E09000023", "name": "Lewisham", "region": "E12000007"},
+      {"code": "E09000025", "name": "Newham", "region": "E12000007"},
+      {"code": "E09000028", "name": "Southwark", "region": "E12000007"},
+      {"code": "E09000030", "name": "Tower Hamlets", "region": "E12000007"},
+      {"code": "E09000032", "name": "Wandsworth", "region": "E12000007"},
+      {"code": "E09000033", "name": "Westminster", "region": "E12000007"},
+      {"code": "E09000002", "name": "Barking and Dagenham", "region": "E12000007"},
+      {"code": "E09000003", "name": "Barnet", "region": "E12000007"},
+      {"code": "E09000004", "name": "Bexley", "region": "E12000007"},
+      {"code": "E09000005", "name": "Brent", "region": "E12000007"},
+      {"code": "E09000006", "name": "Bromley", "region": "E12000007"},
+      {"code": "E09000008", "name": "Croydon", "region": "E12000007"},
+      {"code": "E09000009", "name": "Ealing", "region": "E12000007"},
+      {"code": "E09000010", "name": "Enfield", "region": "E12000007"},
+      {"code": "E09000011", "name": "Greenwich", "region": "E12000007"},
+      {"code": "E09000015", "name": "Harrow", "region": "E12000007"},
+      {"code": "E09000016", "name": "Havering", "region": "E12000007"},
+      {"code": "E09000017", "name": "Hillingdon", "region": "E12000007"},
+      {"code": "E09000018", "name": "Hounslow", "region": "E12000007"},
+      {"code": "E09000021", "name": "Kingston upon Thames", "region": "E12000007"},
+      {"code": "E09000024", "name": "Merton", "region": "E12000007"},
+      {"code": "E09000026", "name": "Redbridge", "region": "E12000007"},
+      {"code": "E09000027", "name": "Richmond upon Thames", "region": "E12000007"},
+      {"code": "E09000029", "name": "Sutton", "region": "E12000007"},
+      {"code": "E09000031", "name": "Waltham Forest", "region": "E12000007"},
+      {"code": "E06000036", "name": "Bracknell Forest", "region": "E12000008"},
+      {"code": "E06000043", "name": "Brighton and Hove", "region": "E12000008"},
+      {"code": "E06000060", "name": "Buckinghamshire", "region": "E12000008"},
+      {"code": "E06000046", "name": "Isle of Wight", "region": "E12000008"},
+      {"code": "E06000035", "name": "Medway", "region": "E12000008"},
+      {"code": "E06000042", "name": "Milton Keynes", "region": "E12000008"},
+      {"code": "E06000044", "name": "Portsmouth", "region": "E12000008"},
+      {"code": "E06000038", "name": "Reading", "region": "E12000008"},
+      {"code": "E06000039", "name": "Slough", "region": "E12000008"},
+      {"code": "E06000045", "name": "Southampton", "region": "E12000008"},
+      {"code": "E06000037", "name": "West Berkshire", "region": "E12000008"},
+      {"code": "E06000040", "name": "Windsor and Maidenhead", "region": "E12000008"},
+      {"code": "E06000041", "name": "Wokingham", "region": "E12000008"},
+      {"code": "E07000061", "name": "Eastbourne", "region": "E12000008"},
+      {"code": "E07000062", "name": "Hastings", "region": "E12000008"},
+      {"code": "E07000063", "name": "Lewes", "region": "E12000008"},
+      {"code": "E07000064", "name": "Rother", "region": "E12000008"},
+      {"code": "E07000065", "name": "Wealden", "region": "E12000008"},
+      {"code": "E07000084", "name": "Basingstoke and Deane", "region": "E12000008"},
+      {"code": "E07000085", "name": "East Hampshire", "region": "E12000008"},
+      {"code": "E07000086", "name": "Eastleigh", "region": "E12000008"},
+      {"code": "E07000087", "name": "Fareham", "region": "E12000008"},
+      {"code": "E07000088", "name": "Gosport", "region": "E12000008"},
+      {"code": "E07000089", "name": "Hart", "region": "E12000008"},
+      {"code": "E07000090", "name": "Havant", "region": "E12000008"},
+      {"code": "E07000091", "name": "New Forest", "region": "E12000008"},
+      {"code": "E07000092", "name": "Rushmoor", "region": "E12000008"},
+      {"code": "E07000093", "name": "Test Valley", "region": "E12000008"},
+      {"code": "E07000094", "name": "Winchester", "region": "E12000008"},
+      {"code": "E07000105", "name": "Ashford", "region": "E12000008"},
+      {"code": "E07000106", "name": "Canterbury", "region": "E12000008"},
+      {"code": "E07000107", "name": "Dartford", "region": "E12000008"},
+      {"code": "E07000108", "name": "Dover", "region": "E12000008"},
+      {"code": "E07000109", "name": "Gravesham", "region": "E12000008"},
+      {"code": "E07000110", "name": "Maidstone", "region": "E12000008"},
+      {"code": "E07000111", "name": "Sevenoaks", "region": "E12000008"},
+      {"code": "E07000112", "name": "Folkestone and Hythe", "region": "E12000008"},
+      {"code": "E07000113", "name": "Swale", "region": "E12000008"},
+      {"code": "E07000114", "name": "Thanet", "region": "E12000008"},
+      {"code": "E07000115", "name": "Tonbridge and Malling", "region": "E12000008"},
+      {"code": "E07000116", "name": "Tunbridge Wells", "region": "E12000008"},
+      {"code": "E07000177", "name": "Cherwell", "region": "E12000008"},
+      {"code": "E07000178", "name": "Oxford", "region": "E12000008"},
+      {"code": "E07000179", "name": "South Oxfordshire", "region": "E12000008"},
+      {"code": "E07000180", "name": "Vale of White Horse", "region": "E12000008"},
+      {"code": "E07000181", "name": "West Oxfordshire", "region": "E12000008"},
+      {"code": "E07000207", "name": "Elmbridge", "region": "E12000008"},
+      {"code": "E07000208", "name": "Epsom and Ewell", "region": "E12000008"},
+      {"code": "E07000209", "name": "Guildford", "region": "E12000008"},
+      {"code": "E07000210", "name": "Mole Valley", "region": "E12000008"},
+      {"code": "E07000211", "name": "Reigate and Banstead", "region": "E12000008"},
+      {"code": "E07000212", "name": "Runnymede", "region": "E12000008"},
+      {"code": "E07000213", "name": "Spelthorne", "region": "E12000008"},
+      {"code": "E07000214", "name": "Surrey Heath", "region": "E12000008"},
+      {"code": "E07000215", "name": "Tandridge", "region": "E12000008"},
+      {"code": "E07000216", "name": "Waverley", "region": "E12000008"},
+      {"code": "E07000217", "name": "Woking", "region": "E12000008"},
+      {"code": "E07000223", "name": "Adur", "region": "E12000008"},
+      {"code": "E07000224", "name": "Arun", "region": "E12000008"},
+      {"code": "E07000225", "name": "Chichester", "region": "E12000008"},
+      {"code": "E07000226", "name": "Crawley", "region": "E12000008"},
+      {"code": "E07000227", "name": "Horsham", "region": "E12000008"},
+      {"code": "E07000228", "name": "Mid Sussex", "region": "E12000008"},
+      {"code": "E07000229", "name": "Worthing", "region": "E12000008"},
+      {"code": "E06000022", "name": "Bath and North East Somerset", "region": "E12000009"},
+      {"code": "E06000058", "name": "Bournemouth, Christchurch and Poole", "region": "E12000009"},
+      {"code": "E06000023", "name": "Bristol", "region": "E12000009"},
+      {"code": "E06000059", "name": "Dorset", "region": "E12000009"},
+      {"code": "E06000024", "name": "North Somerset", "region": "E12000009"},
+      {"code": "E06000026", "name": "Plymouth", "region": "E12000009"},
+      {"code": "E06000025", "name": "South Gloucestershire", "region": "E12000009"},
+      {"code": "E06000030", "name": "Swindon", "region": "E12000009"},
+      {"code": "E06000027", "name": "Torbay", "region": "E12000009"},
+      {"code": "E06000052", "name": "Cornwall", "region": "E12000009"},
+      {"code": "E06000053", "name": "Isles of Scilly", "region": "E12000009"},
+      {"code": "E06000054", "name": "Wiltshire", "region": "E12000009"},
+      {"code": "E07000040", "name": "East Devon", "region": "E12000009"},
+      {"code": "E07000041", "name": "Exeter", "region": "E12000009"},
+      {"code": "E07000042", "name": "Mid Devon", "region": "E12000009"},
+      {"code": "E07000043", "name": "North Devon", "region": "E12000009"},
+      {"code": "E07000044", "name": "South Hams", "region": "E12000009"},
+      {"code": "E07000045", "name": "Teignbridge", "region": "E12000009"},
+      {"code": "E07000046", "name": "Torridge", "region": "E12000009"},
+      {"code": "E07000047", "name": "West Devon", "region": "E12000009"},
+      {"code": "E07000078", "name": "Cheltenham", "region": "E12000009"},
+      {"code": "E07000079", "name": "Cotswold", "region": "E12000009"},
+      {"code": "E07000080", "name": "Forest of Dean", "region": "E12000009"},
+      {"code": "E07000081", "name": "Gloucester", "region": "E12000009"},
+      {"code": "E07000082", "name": "Stroud", "region": "E12000009"},
+      {"code": "E07000083", "name": "Tewkesbury", "region": "E12000009"},
+      {"code": "E06000066", "name": "Somerset", "region": "E12000009"},
+      {"code": "W06000001", "name": "Isle of Anglesey", "region": "W92000004"},
+      {"code": "W06000002", "name": "Gwynedd", "region": "W92000004"},
+      {"code": "W06000003", "name": "Conwy", "region": "W92000004"},
+      {"code": "W06000004", "name": "Denbighshire", "region": "W92000004"},
+      {"code": "W06000005", "name": "Flintshire", "region": "W92000004"},
+      {"code": "W06000006", "name": "Wrexham", "region": "W92000004"},
+      {"code": "W06000023", "name": "Powys", "region": "W92000004"},
+      {"code": "W06000008", "name": "Ceredigion", "region": "W92000004"},
+      {"code": "W06000009", "name": "Pembrokeshire", "region": "W92000004"},
+      {"code": "W06000010", "name": "Carmarthenshire", "region": "W92000004"},
+      {"code": "W06000011", "name": "Swansea", "region": "W92000004"},
+      {"code": "W06000012", "name": "Neath Port Talbot", "region": "W92000004"},
+      {"code": "W06000013", "name": "Bridgend", "region": "W92000004"},
+      {"code": "W06000014", "name": "Vale of Glamorgan", "region": "W92000004"},
+      {"code": "W06000015", "name": "Cardiff", "region": "W92000004"},
+      {"code": "W06000016", "name": "Rhondda Cynon Taf", "region": "W92000004"},
+      {"code": "W06000024", "name": "Merthyr Tydfil", "region": "W92000004"},
+      {"code": "W06000018", "name": "Caerphilly", "region": "W92000004"},
+      {"code": "W06000019", "name": "Blaenau Gwent", "region": "W92000004"},
+      {"code": "W06000020", "name": "Torfaen", "region": "W92000004"},
+      {"code": "W06000021", "name": "Monmouthshire", "region": "W92000004"},
+      {"code": "W06000022", "name": "Newport", "region": "W92000004"},
+      {"code": "S12000033", "name": "Aberdeen City", "region": "S92000003"},
+      {"code": "S12000034", "name": "Aberdeenshire", "region": "S92000003"},
+      {"code": "S12000041", "name": "Angus", "region": "S92000003"},
+      {"code": "S12000035", "name": "Argyll and Bute", "region": "S92000003"},
+      {"code": "S12000005", "name": "Clackmannanshire", "region": "S92000003"},
+      {"code": "S12000006", "name": "Dumfries and Galloway", "region": "S92000003"},
+      {"code": "S12000042", "name": "Dundee City", "region": "S92000003"},
+      {"code": "S12000008", "name": "East Ayrshire", "region": "S92000003"},
+      {"code": "S12000045", "name": "East Dunbartonshire", "region": "S92000003"},
+      {"code": "S12000010", "name": "East Lothian", "region": "S92000003"},
+      {"code": "S12000011", "name": "East Renfrewshire", "region": "S92000003"},
+      {"code": "S12000036", "name": "City of Edinburgh", "region": "S92000003"},
+      {"code": "S12000014", "name": "Falkirk", "region": "S92000003"},
+      {"code": "S12000047", "name": "Fife", "region": "S92000003"},
+      {"code": "S12000049", "name": "Glasgow City", "region": "S92000003"},
+      {"code": "S12000017", "name": "Highland", "region": "S92000003"},
+      {"code": "S12000018", "name": "Inverclyde", "region": "S92000003"},
+      {"code": "S12000019", "name": "Midlothian", "region": "S92000003"},
+      {"code": "S12000020", "name": "Moray", "region": "S92000003"},
+      {"code": "S12000013", "name": "Na h-Eileanan Siar", "region": "S92000003"},
+      {"code": "S12000021", "name": "North Ayrshire", "region": "S92000003"},
+      {"code": "S12000050", "name": "North Lanarkshire", "region": "S92000003"},
+      {"code": "S12000023", "name": "Orkney Islands", "region": "S92000003"},
+      {"code": "S12000048", "name": "Perth and Kinross", "region": "S92000003"},
+      {"code": "S12000038", "name": "Renfrewshire", "region": "S92000003"},
+      {"code": "S12000026", "name": "Scottish Borders", "region": "S92000003"},
+      {"code": "S12000027", "name": "Shetland Islands", "region": "S92000003"},
+      {"code": "S12000028", "name": "South Ayrshire", "region": "S92000003"},
+      {"code": "S12000029", "name": "South Lanarkshire", "region": "S92000003"},
+      {"code": "S12000030", "name": "Stirling", "region": "S92000003"},
+      {"code": "S12000039", "name": "West Dunbartonshire", "region": "S92000003"},
+      {"code": "S12000040", "name": "West Lothian", "region": "S92000003"}
+    ],
+    "byLocalAuthority": {
+      "full-time": {
+        "E06000005": {
+          "percentiles": [[10,23622.9],[20,27177.7],[25,28543.4],[30,30138.4],[40,35336.7],[50,38725.3],[60,44022.5],[70,48035.7],[75,50427.9],[80,55681.1]]
+        },
+        "E06000001": {
+          "percentiles": [[10,24758.1],[20,27537.9],[25,28787.3],[30,30162.7],[40,32465.1],[50,36527.6],[60,39149.1],[70,44585.6],[75,46148],[80,50110.1]]
+        },
+        "E06000002": {
+          "percentiles": [[10,23840.3],[20,26653.9],[25,27926.8],[30,29181.6],[40,32927.8],[50,35600],[60,39123.5],[70,42922.1],[75,46486.5],[80,48915.6]]
+        },
+        "E06000003": {
+          "percentiles": [[40,30026],[50,35039.4],[60,39628]]
+        },
+        "E06000004": {
+          "percentiles": [[10,23324.6],[20,27265],[25,28495],[30,30015.3],[40,33596.5],[50,38755.8],[60,42418.9],[70,47647.3],[75,50854.9],[80,53990.8]]
+        },
+        "E06000047": {
+          "percentiles": [[10,24464.3],[20,26992.9],[25,28408.5],[30,29572.1],[40,32368.3],[50,35150.9],[60,40474.9],[70,45735.5],[75,48133.2],[80,50363.4],[90,60190.4]]
+        },
+        "E06000057": {
+          "percentiles": [[10,24313.5],[20,27535.5],[25,28476.6],[30,29785.4],[40,34399.4],[50,38000],[60,43277.9],[70,49652.8],[75,53793.9],[80,58322.5]]
+        },
+        "E08000037": {
+          "percentiles": [[10,24492.7],[20,27139],[25,28356.2],[30,29686.9],[40,32903.5],[50,36673.1],[60,39918.1],[70,45828.8],[75,47891.7],[80,52125.3]]
+        },
+        "E08000021": {
+          "percentiles": [[10,24736.8],[20,27267.5],[25,29226.9],[30,31282.2],[40,34657.1],[50,38519.6],[60,42254.7],[70,47176.6],[75,50716.5],[80,54086.5]]
+        },
+        "E08000022": {
+          "percentiles": [[10,24936.6],[20,27717.8],[25,28882.3],[30,30901.8],[40,35298.5],[50,39514.8],[60,44434.5],[70,51128.3],[75,54545.4],[80,57474.6]]
+        },
+        "E08000023": {
+          "percentiles": [[10,24004.9],[20,26448.2],[25,27726.1],[30,28667.8],[40,31416.3],[50,35463.3],[60,39909.3],[70,45468.2],[75,48250.4],[80,51002.3]]
+        },
+        "E08000024": {
+          "percentiles": [[10,24635.1],[20,26998],[25,28152.6],[30,29371.6],[40,32203.2],[50,34554.7],[60,38226.8],[70,43293.8],[75,46580],[80,49454]]
+        },
+        "E06000008": {
+          "percentiles": [[10,22684.1],[20,25872],[25,26673.1],[30,28071.7],[40,30746.8],[50,33967.6],[60,36236.2],[70,40550.8],[75,42879]]
+        },
+        "E06000009": {
+          "percentiles": [[10,24845.1],[20,26598],[25,27529.1],[30,28816.5],[40,31246.9],[50,33651.9],[60,36991.6],[70,42183.7],[75,44672.3],[80,46837.9]]
+        },
+        "E06000006": {
+          "percentiles": [[10,24784.2],[20,27852.3],[25,29686.6],[30,30421.6],[40,33223.2],[50,36115.5],[60,40928],[70,45636.1],[75,50650.1],[80,54011.3]]
+        },
+        "E06000007": {
+          "percentiles": [[10,24924.5],[20,28223.4],[25,30149.1],[30,31637.1],[40,35703],[50,39850],[60,47424],[70,54142.7],[75,57894],[80,63459.9]]
+        },
+        "E06000049": {
+          "percentiles": [[10,25599.4],[20,29319.3],[25,30915],[30,33018.8],[40,37510.2],[50,44001.6],[60,51114.3],[70,58450.3],[75,63300.6],[80,70000]]
+        },
+        "E06000050": {
+          "percentiles": [[10,24885.6],[20,28800.8],[25,30172],[30,32632.6],[40,36109],[50,41911.8],[60,46989.9],[70,54147.7],[75,58068.7],[80,61921]]
+        },
+        "E06000063": {
+          "percentiles": [[10,25234.8],[20,28898.5],[25,30806.7],[30,33136.5],[40,37388.2],[50,42872.5],[60,48107.9],[70,52875.4],[75,57663.3],[80,63081.6]]
+        },
+        "E06000064": {
+          "percentiles": [[10,23375.1],[20,27733.7],[25,29205.5],[30,30863.8],[40,33797.3],[50,37826.5],[60,41598.1],[70,46396.4],[75,50100.8],[80,53673.1]]
+        },
+        "E08000001": {
+          "percentiles": [[10,23845.6],[20,26277.3],[25,27494.2],[30,29365.7],[40,32053.1],[50,35841.2],[60,41129.1],[70,47991.4],[75,50528.1],[80,55170.7]]
+        },
+        "E08000002": {
+          "percentiles": [[10,25100.6],[20,27777.8],[25,28548.3],[30,31159.2],[40,35899.8],[50,39422.7],[60,44000.2],[70,50627.3],[75,55117],[80,58493.9]]
+        },
+        "E08000003": {
+          "percentiles": [[10,24626.9],[20,27811.6],[25,29275],[30,30695.2],[40,33279.9],[50,36860.2],[60,41405],[70,48028.8],[75,50811.3],[80,55521.7]]
+        },
+        "E08000004": {
+          "percentiles": [[10,23712],[20,26862],[25,28631.4],[30,30369.9],[40,33081.7],[50,36351.5],[60,40786],[70,44649.1],[75,46509.4],[80,50651.3]]
+        },
+        "E08000005": {
+          "percentiles": [[10,24942.9],[20,27144.5],[25,28021.3],[30,29148.6],[40,31839.9],[50,35878.3],[60,40663.4],[70,46885.8],[75,49134.3],[80,51498]]
+        },
+        "E08000006": {
+          "percentiles": [[10,24553.4],[20,27338.8],[25,28465.7],[30,29897.4],[40,33287.1],[50,37481.4],[60,42051.2],[70,46596.6],[75,49373.3],[80,54710.9]]
+        },
+        "E08000007": {
+          "percentiles": [[10,25040.7],[20,28620.9],[25,30735.2],[30,32690.9],[40,36954.5],[50,41289.4],[60,45856.1],[70,52392.7],[75,56696.7],[80,63040.7]]
+        },
+        "E08000008": {
+          "percentiles": [[10,23993.5],[20,26564],[25,27947.1],[30,29259.3],[40,31965.5],[50,36000.7],[60,40213.5],[70,45695.2],[75,47814.5],[80,49816]]
+        },
+        "E08000009": {
+          "percentiles": [[10,26170],[20,31249.3],[25,32916],[30,35128.8],[40,40658],[50,46054.9],[60,52539.4],[70,60971.3],[75,66974.5],[80,74713.5]]
+        },
+        "E08000010": {
+          "percentiles": [[10,24469.8],[20,27798.2],[25,28984.6],[30,30626.2],[40,33487.3],[50,38143.1],[60,41621.1],[70,48809],[75,52553.3],[80,56093.7]]
+        },
+        "E07000117": {
+          "percentiles": [[10,23817.7],[20,26211.2],[25,27357.7],[30,29115.7],[40,32074.1],[50,36821.2],[60,39174],[70,45276],[75,48994.5]]
+        },
+        "E07000118": {
+          "percentiles": [[10,24192.4],[20,28092.9],[25,30111.8],[30,32098.9],[40,35967.4],[50,42158],[60,50196.6],[70,54016.3],[75,56541.8]]
+        },
+        "E07000119": {
+          "percentiles": [[10,25773.4],[20,29171.7],[25,30669.8],[30,35448],[40,39547.8],[50,44998.4],[60,50742.9],[70,55526.7],[75,57734.9]]
+        },
+        "E07000120": {
+          "percentiles": [[10,22596],[20,26306.2],[25,27509.8],[30,28807.6],[40,32335.1],[50,37106.5],[60,40374.4],[70,43703],[75,46417.3],[80,50501]]
+        },
+        "E07000121": {
+          "percentiles": [[10,24398.5],[20,27012.5],[25,28269],[30,30202.1],[40,33184.7],[50,36712.1],[60,39928.4],[70,46680.4],[75,51595.4],[80,54577.7]]
+        },
+        "E07000122": {
+          "percentiles": [[10,22036],[20,25419],[25,27043.6],[30,28364.6],[40,30775.4],[50,31922.9]]
+        },
+        "E07000123": {
+          "percentiles": [[20,27245.4],[25,28748.2],[30,30346.8],[40,32530],[50,35667.7],[60,41366.1],[70,47298.6]]
+        },
+        "E07000124": {
+          "percentiles": [[10,26999.8],[20,28540.9],[25,29998.9],[30,30807.6],[40,33838.2],[50,37932.6],[60,41715]]
+        },
+        "E07000125": {
+          "percentiles": [[10,25154.6],[20,26601.5],[25,28451.9],[30,30551],[40,33309.1],[50,35656.8],[60,42934.4],[70,51879.2]]
+        },
+        "E07000126": {
+          "percentiles": [[10,25308.7],[20,27876.7],[25,29956.3],[30,31347.4],[40,35491.3],[50,38890.4],[60,43267.3],[70,48649.1],[75,50834.8]]
+        },
+        "E07000127": {
+          "percentiles": [[10,25195.1],[20,28279.1],[25,29741.9],[30,31343.8],[40,34969.1],[50,39800.8],[60,46820.6],[70,52299.1],[75,56348.2]]
+        },
+        "E07000128": {
+          "percentiles": [[10,24253.1],[20,27517.3],[25,28913],[30,30134.4],[40,32612],[50,38518.8],[60,45589.8],[70,50359.6],[75,54710]]
+        },
+        "E08000011": {
+          "percentiles": [[10,24390.7],[20,27463.3],[25,29958.1],[30,31767.8],[40,34426.4],[50,37440.8],[60,41376.6],[70,46007],[75,47774.3],[80,49630.4]]
+        },
+        "E08000012": {
+          "percentiles": [[10,24900.1],[20,27891.8],[25,29095.3],[30,30555.2],[40,34031.6],[50,38234.6],[60,42781.3],[70,47740.1],[75,50576.6],[80,55325.7]]
+        },
+        "E08000013": {
+          "percentiles": [[10,25504.5],[20,27787.1],[25,29056.5],[30,30162],[40,34143.3],[50,38293.1],[60,43766.1],[70,48399.9],[75,51480.7],[80,53738.3]]
+        },
+        "E08000014": {
+          "percentiles": [[10,25002.6],[20,27814.1],[25,29518.3],[30,30840.8],[40,33524],[50,38928.1],[60,44437.5],[70,49719.5],[75,53110.7],[80,58607]]
+        },
+        "E08000015": {
+          "percentiles": [[10,23747.5],[20,27398.3],[25,29282],[30,31002.2],[40,34766.4],[50,38359.9],[60,43784.2],[70,48598.3],[75,53656],[80,58410.8]]
+        },
+        "E06000011": {
+          "percentiles": [[10,25225.7],[20,29498.3],[25,31015.7],[30,32442.6],[40,36717],[50,40715.6],[60,45511.6],[70,50899],[75,55400.5],[80,60865.5]]
+        },
+        "E06000010": {
+          "percentiles": [[10,24081.6],[20,26152.6],[25,27487.8],[30,29036.8],[40,31091.7],[50,33551.6],[60,36755.3],[70,40595.3],[75,43698],[80,47243.2]]
+        },
+        "E06000012": {
+          "percentiles": [[10,22698.6],[20,26522.6],[25,27360.1],[30,28457.3],[40,30857.3],[50,33499],[60,37431.3],[70,46597.3],[75,48477.6],[80,51701.5]]
+        },
+        "E06000013": {
+          "percentiles": [[10,23589.5],[20,27520.2],[25,28834.3],[30,29778.2],[40,33916],[50,37386.3],[60,42516.6],[70,46882.9],[75,49114.2],[80,53728]]
+        },
+        "E06000014": {
+          "percentiles": [[10,26549.5],[20,29658.8],[25,31452.5],[30,33672.9],[40,38175.2],[50,43365.7],[60,49186.1],[70,55119.9],[75,59575.2],[80,65925.5]]
+        },
+        "E06000065": {
+          "percentiles": [[10,24925.2],[20,28068.8],[25,29643.7],[30,30915.1],[40,34516.2],[50,38561],[60,43674.2],[70,49817.9],[75,54215.1],[80,59834.8]]
+        },
+        "E08000038": {
+          "percentiles": [[10,25089.2],[20,27714.3],[25,29355.7],[30,30964.5],[40,34600.2],[50,39910.1],[60,44114.9],[70,50401.9],[75,53546.3],[80,56745.6]]
+        },
+        "E08000017": {
+          "percentiles": [[20,27703.6],[25,29246.8],[30,30732.5],[40,33978.6],[50,36254.6],[60,40189.9],[70,44699.5],[75,48994.4],[80,51971.8]]
+        },
+        "E08000018": {
+          "percentiles": [[10,23581.2],[20,26229.1],[25,27502.8],[30,28596.1],[40,32141],[50,36318.6],[60,40240.4],[70,45951.2],[75,49349.8],[80,53589.5]]
+        },
+        "E08000039": {
+          "percentiles": [[10,24818.9],[20,27928.3],[25,29228.5],[30,30883.7],[40,34423.5],[50,39303.5],[60,43905.3],[70,50691],[75,54688.7],[80,58746],[90,72084.3]]
+        },
+        "E08000032": {
+          "percentiles": [[10,23483.9],[20,26211.2],[25,27387.6],[30,28689.8],[40,31648.5],[50,35358.2],[60,39433.3],[70,44040.1],[75,46084.5],[80,49590.1]]
+        },
+        "E08000033": {
+          "percentiles": [[10,23705],[20,27452.4],[25,28962.2],[30,30958.9],[40,33933.5],[50,36768.7],[60,40581.2],[70,47270.1],[75,51303.6],[80,57038.4]]
+        },
+        "E08000034": {
+          "percentiles": [[10,23962.7],[20,26694.3],[25,27929.9],[30,29830.4],[40,33172.7],[50,36468.7],[60,40058.6],[70,45389.3],[75,48813.8],[80,51776.2],[90,63739.7]]
+        },
+        "E08000035": {
+          "percentiles": [[10,24781.8],[20,27829],[25,29191.5],[30,31009.4],[40,34614.8],[50,39190],[60,44076.8],[70,51149.9],[75,55129.8],[80,59591.7],[90,79118.2]]
+        },
+        "E08000036": {
+          "percentiles": [[10,24094.3],[20,27276.7],[25,28764.8],[30,30518.9],[40,33746.2],[50,36886.3],[60,41181.4],[70,46242],[75,48470],[80,51501]]
+        },
+        "E06000015": {
+          "percentiles": [[10,24057.1],[20,27364.7],[25,28777.4],[30,30204.3],[40,33599.4],[50,37539.8],[60,42836.2],[70,48119.5],[75,52277.4],[80,55796.1]]
+        },
+        "E06000016": {
+          "percentiles": [[10,24071.5],[20,26410.3],[25,27706.3],[30,28980.3],[40,31294.5],[50,33606.9],[60,36818.6],[70,40540.2],[75,42936.9],[80,47202.4]]
+        },
+        "E06000061": {
+          "percentiles": [[10,25422.2],[20,28557],[25,30108.4],[30,31586.3],[40,34769.7],[50,38576.7],[60,43929.4],[70,49008.6],[75,52298.5],[80,57522.7]]
+        },
+        "E06000018": {
+          "percentiles": [[10,23140.8],[20,25631.2],[25,26593.9],[30,27575.1],[40,29861.4],[50,32391.4],[60,35374.5],[70,38698.9],[75,42301.1],[80,46385.2]]
+        },
+        "E06000017": {
+          "percentiles": [[30,37999.6],[40,40582],[50,42731.6]]
+        },
+        "E06000062": {
+          "percentiles": [[10,25191.5],[20,28455.6],[25,29761.5],[30,31501.6],[40,35485.8],[50,40012.2],[60,45988.5],[70,52223.2],[75,56707.4],[80,63853.2]]
+        },
+        "E07000032": {
+          "percentiles": [[10,25098.5],[20,27987.3],[25,30611.8],[30,31567.2],[40,35532.2],[50,39245.2],[60,45547],[70,51119.1],[75,56412.5],[80,61053.1]]
+        },
+        "E07000033": {
+          "percentiles": [[10,25392],[20,27148.1],[25,28930.5],[30,29820.3],[40,32947.9],[50,35542.9],[60,38617.9],[70,44676.2]]
+        },
+        "E07000034": {
+          "percentiles": [[20,27191.3],[25,29284.6],[30,30658.5],[40,33659.5],[50,37354.2],[60,40413],[70,45335.7]]
+        },
+        "E07000035": {
+          "percentiles": [[20,29628.4],[25,32511.3],[30,35676.3],[40,41392.3],[50,44135.6],[60,49990.3]]
+        },
+        "E07000036": {
+          "percentiles": [[10,24518.4],[20,28081.5],[25,29938.8],[30,32072.8],[40,37020.9],[50,39668.9],[60,43381.4],[70,50373.9]]
+        },
+        "E07000037": {
+          "percentiles": [[10,23701.7],[20,26997.5],[25,28271.5],[30,29834.3],[40,32876.8],[50,37432],[60,41898.7],[70,46749.5],[75,50160.4]]
+        },
+        "E07000038": {
+          "percentiles": [[10,24853.1],[20,28129.4],[25,29575.1],[30,30808],[40,35861.7],[50,39868.3],[60,43706],[70,47355.1],[75,51301.2],[80,55379.1]]
+        },
+        "E07000039": {
+          "percentiles": [[10,24567.8],[20,29264.2],[25,31084.7],[30,33014.9],[40,37529.9],[50,40574.7],[60,45050],[70,50952.7],[75,52684.5],[80,55676.6]]
+        },
+        "E07000129": {
+          "percentiles": [[20,27318.6],[25,29985.4],[30,31204.2],[40,34397.1],[50,38107.2],[60,46657.1],[70,51709.1],[75,55438.8]]
+        },
+        "E07000130": {
+          "percentiles": [[10,24060.1],[20,28003.1],[25,30131.9],[30,32145],[40,36035.7],[50,39156.7],[60,44797.5],[70,48819.3],[75,51969.2],[80,54725.6]]
+        },
+        "E07000131": {
+          "percentiles": [[10,27113],[20,31022.6],[25,33421.1],[30,35234],[40,41776.3],[50,48572],[60,54447.4],[70,61528.7],[75,69775.3]]
+        },
+        "E07000132": {
+          "percentiles": [[10,25281],[20,28086],[25,29423.7],[30,31704],[40,34540.3],[50,38857.5],[60,43816.7],[70,49220.2],[75,51345.8],[80,54893]]
+        },
+        "E07000133": {
+          "percentiles": [[20,27337.9],[25,28151.3],[30,29824.1],[40,33117.4],[50,35920.1],[60,39111.6],[70,48359.4]]
+        },
+        "E07000134": {
+          "percentiles": [[10,24513.3],[20,28471.6],[25,30356.7],[30,31888.7],[40,34331],[50,39527.4],[60,44133.4],[70,49965.6],[75,53039.7]]
+        },
+        "E07000135": {
+          "percentiles": [[10,22023.5],[20,26817.1],[25,27914.1],[30,28829.2],[40,31174.2],[50,36792.7],[60,43385.4],[70,49471.9]]
+        },
+        "E07000136": {
+          "percentiles": [[10,22784.6],[20,26603.1],[25,27985.7],[30,28780.3],[40,31413.4],[50,34910.3],[60,38338.2],[70,41943.6]]
+        },
+        "E07000137": {
+          "percentiles": [[10,22159.7],[20,25370.6],[25,26789.2],[30,27664],[40,30354.2],[50,33600.7],[60,36737.1],[70,43462.8],[75,45975.7],[80,50424.1]]
+        },
+        "E07000138": {
+          "percentiles": [[10,24299.9],[20,26944.4],[25,28375.4],[30,30125.8],[40,32317.8],[50,36020.6],[60,39922.2],[70,43991.3]]
+        },
+        "E07000139": {
+          "percentiles": [[10,25113.1],[20,29047.4],[25,31015.8],[30,33448],[40,36500.8],[50,39998.7],[60,43938.5],[70,47802.4],[75,51301.4]]
+        },
+        "E07000140": {
+          "percentiles": [[10,24159.7],[20,26203.5],[25,27446.7],[30,28581.9],[40,32156.7],[50,35196.8],[60,38218.8],[70,43447.5],[75,48018.5],[80,51521.9]]
+        },
+        "E07000141": {
+          "percentiles": [[10,24443.4],[20,26619.8],[25,28758.5],[30,30642.8],[40,34071.5],[50,38349.6],[60,43483.8],[70,47890]]
+        },
+        "E07000142": {
+          "percentiles": [[10,26565.2],[20,29443],[25,30558.2],[30,31511.3],[40,34497.2],[50,38058.9],[60,44679.4],[70,49217.6],[75,51502.1]]
+        },
+        "E07000170": {
+          "percentiles": [[10,23826.3],[20,27040.6],[25,28661.5],[30,29507.1],[40,32142.7],[50,35230.9],[60,40014.8],[70,45584.5],[75,48667.2],[80,51795.1]]
+        },
+        "E07000171": {
+          "percentiles": [[10,22630],[20,26143.3],[25,27405.4],[30,28945.8],[40,32818.5],[50,35552.9],[60,39782.7],[70,47404.3],[75,50222.9],[80,53543.2]]
+        },
+        "E07000172": {
+          "percentiles": [[10,25523.7],[20,27829.8],[25,29438.7],[30,31008.6],[40,34383.8],[50,39782.7],[60,44714.1],[70,49789.9],[75,53035.3]]
+        },
+        "E07000173": {
+          "percentiles": [[10,22333.9],[20,27403.7],[25,29041.1],[30,30761.3],[40,33299.5],[50,36959.6],[60,43566.3],[70,47483.7],[75,51942.2],[80,55090.6]]
+        },
+        "E07000174": {
+          "percentiles": [[10,23341.8],[20,26326.7],[25,27524.2],[30,28157.3],[40,31800.2],[50,34881.6],[60,37851.1],[70,47570.5],[75,50078.4],[80,52934.1]]
+        },
+        "E07000175": {
+          "percentiles": [[10,25347.4],[20,28212],[25,29611.5],[30,31386.3],[40,34980.4],[50,40306.1],[60,45521.8],[70,51457],[75,55531.3]]
+        },
+        "E07000176": {
+          "percentiles": [[20,27184.9],[25,30518.4],[30,32466.8],[40,36877.2],[50,41870.4],[60,49467.6],[70,54976.9]]
+        },
+        "E06000019": {
+          "percentiles": [[10,24857.7],[20,26752],[25,28554.3],[30,30248.5],[40,33918.4],[50,37200.7],[60,40564.8],[70,45830.1],[75,49115.5],[80,51852]]
+        },
+        "E06000021": {
+          "percentiles": [[10,23841.3],[20,26607],[25,27533.5],[30,28957.9],[40,31522.5],[50,34826.4],[60,37983.8],[70,41730.3],[75,43428.4],[80,47149.3]]
+        },
+        "E06000020": {
+          "percentiles": [[10,24137.4],[20,26919],[25,27888.6],[30,29554.8],[40,32885.2],[50,37144.7],[60,41277],[70,47019.1],[75,48226],[80,52035.8]]
+        },
+        "E06000051": {
+          "percentiles": [[10,24832.2],[20,27931.3],[25,29866.5],[30,31718],[40,35328.5],[50,39835.8],[60,44362.8],[70,50762.9],[75,54709.3],[80,57746.2]]
+        },
+        "E07000192": {
+          "percentiles": [[10,22846.8],[20,26772.1],[25,28244.7],[30,29630.2],[40,33409.7],[50,37449.1],[60,41405.6],[70,45822.7],[75,49200.3],[80,51226.5]]
+        },
+        "E07000193": {
+          "percentiles": [[10,25124.6],[20,27588.6],[25,28800.8],[30,30315.2],[40,34371.7],[50,39608.5],[60,45000],[70,51137.9],[75,54633.3]]
+        },
+        "E07000194": {
+          "percentiles": [[10,27675.7],[20,31975.5],[25,33749.9],[30,36360.8],[40,41618.6],[50,45588.5],[60,51881.7]]
+        },
+        "E07000195": {
+          "percentiles": [[10,22944.5],[20,26683.5],[25,28156.8],[30,29400],[40,32727.4],[50,36242.4],[60,39597.2],[70,43192.8],[75,47132.4],[80,52598.5]]
+        },
+        "E07000196": {
+          "percentiles": [[10,25416.6],[20,28633.7],[25,30964.2],[50,43080.9]]
+        },
+        "E07000197": {
+          "percentiles": [[10,25506.1],[20,28797.4],[25,30108.6],[30,31790],[40,35910.1],[50,40278.1],[60,45949],[70,51956],[75,55888.3],[80,63654.9]]
+        },
+        "E07000198": {
+          "percentiles": [[10,23976.8],[20,28517.1],[25,30051.4],[30,31578.9],[40,36819.5],[50,40154.8],[60,44070.9],[70,50092.2],[75,51897.3],[80,55060.1]]
+        },
+        "E07000199": {
+          "percentiles": [[10,25080.6],[20,27408],[25,28860.9],[30,30619.2],[40,34279.6],[50,38599.5],[60,42584.4],[70,51606.4],[75,54010.6]]
+        },
+        "E07000218": {
+          "percentiles": [[10,24095.4],[20,29436.9],[25,30497.3],[30,32700.3],[40,36874.7],[50,40837.6],[60,45629.1],[70,53580.9],[75,57969.1]]
+        },
+        "E07000219": {
+          "percentiles": [[10,24799.2],[20,27470.2],[25,28983.3],[30,30173.4],[40,33213.1],[50,36387.9],[60,39834.8],[70,44357.9],[75,47689.9],[80,49320.9]]
+        },
+        "E07000220": {
+          "percentiles": [[10,26469.2],[20,30454.4],[25,32917.7],[30,35378.7],[40,39876.2],[50,46560.8],[60,51818.8],[70,58188.6],[75,60947.9],[80,64618]]
+        },
+        "E07000221": {
+          "percentiles": [[10,27015.6],[20,33263.1],[25,35903.1],[30,37312.5],[40,41070.2],[50,48248.4],[60,53242.6],[70,59065.6],[75,67516.8],[80,76656.8]]
+        },
+        "E07000222": {
+          "percentiles": [[10,26394.1],[20,31384.7],[25,34777.1],[30,36592.1],[40,41678.6],[50,47321.5],[60,54785.1],[70,62014.8],[75,67497.2],[80,72908.1]]
+        },
+        "E08000025": {
+          "percentiles": [[10,24359.2],[20,27505.4],[25,29159.8],[30,30693.6],[40,33825.9],[50,37483.8],[60,42231.8],[70,47299.7],[75,50630],[80,54863.7],[90,67685.6]]
+        },
+        "E08000026": {
+          "percentiles": [[10,24289.3],[20,27931.2],[25,29234.2],[30,30603.1],[40,34990.1],[50,37814.8],[60,42253.7],[70,48215.7],[75,52490.9],[80,57530]]
+        },
+        "E08000027": {
+          "percentiles": [[10,23084.7],[20,27650.9],[25,28932.4],[30,30518.4],[40,33363],[50,37258.7],[60,40544],[70,45892.3],[75,48888.9],[80,52878.1]]
+        },
+        "E08000028": {
+          "percentiles": [[10,22517.2],[20,26055.7],[25,26903.1],[30,28153.3],[40,30744.3],[50,33561.2],[60,37726.7],[70,42615.3],[75,45267.4],[80,49030.9]]
+        },
+        "E08000029": {
+          "percentiles": [[10,25376.3],[20,30000],[25,32377.9],[30,35244.5],[40,41210.6],[50,47873.5],[60,54733.3],[70,62384.3],[75,70393.1],[80,75090.9]]
+        },
+        "E08000030": {
+          "percentiles": [[10,24131.9],[20,26766.3],[25,28322.5],[30,29660.7],[40,32730.2],[50,36268.3],[60,39871.2],[70,45350.5],[75,48841.9],[80,54440.6]]
+        },
+        "E08000031": {
+          "percentiles": [[20,27610.4],[25,28586.6],[30,30087.1],[40,33779.8],[50,37037.5],[60,41245.6],[70,46715.5],[75,49340.9],[80,51381]]
+        },
+        "E07000234": {
+          "percentiles": [[10,26896.9],[20,31293.6],[25,34570.2],[30,36525.9],[40,41161.2],[50,48978.7],[60,54551.7],[70,65622.4],[75,69641]]
+        },
+        "E07000235": {
+          "percentiles": [[10,23349.9],[20,27256.1],[25,28179],[30,30003.7],[40,36169.2],[50,40855.9],[60,49364.1],[70,58868]]
+        },
+        "E07000236": {
+          "percentiles": [[10,25540.1],[20,27254.9],[25,28369.8],[30,29574.8],[40,32223],[50,34815.1],[60,40771.3],[70,45215.7],[75,47932],[80,52263.1]]
+        },
+        "E07000237": {
+          "percentiles": [[10,24891.4],[20,28334.2],[25,31269.5],[30,33287.3],[40,36046],[50,40638.2],[60,45034.2],[70,52090.4],[75,57069.6],[80,60254.4]]
+        },
+        "E07000238": {
+          "percentiles": [[10,26044.5],[20,28213.7],[25,30264.1],[30,31969],[40,35365.2],[50,39865.6],[60,44259.2],[70,52808.5],[75,57428.5],[80,63555.6]]
+        },
+        "E07000239": {
+          "percentiles": [[10,24121.5],[20,26427.2],[25,27297.2],[30,29333.8],[40,34009.7],[50,38677.7],[60,41093.5],[70,46669.4],[75,49536.8]]
+        },
+        "E06000055": {
+          "percentiles": [[10,25910.8],[20,30060.6],[25,30930.5],[30,33002.9],[40,37741.3],[50,44745.6],[60,49103.2],[70,55401.4],[75,59284.3],[80,64195.4]]
+        },
+        "E06000056": {
+          "percentiles": [[10,25991.1],[20,31235],[25,32918.6],[30,35875.6],[40,40726.6],[50,45591.6],[60,50381.2],[70,57669.4],[75,62344.1],[80,67203.2]]
+        },
+        "E06000032": {
+          "percentiles": [[10,22152.6],[20,26876.1],[25,27852.2],[30,29501.9],[40,31650.4],[50,34641.4],[60,39228.8],[70,45022.4],[75,49025.2],[80,53286.9]]
+        },
+        "E06000031": {
+          "percentiles": [[10,24803.6],[20,27351.7],[25,28258.1],[30,29662.9],[40,32978.1],[50,36738.2],[60,40675.7],[70,45243],[75,48360.7],[80,52768.6]]
+        },
+        "E06000033": {
+          "percentiles": [[10,25284.8],[20,28999.4],[25,30479.4],[30,32712.6],[40,37590],[50,43468],[60,49764],[70,57407],[75,64262.4],[80,69062.4]]
+        },
+        "E06000034": {
+          "percentiles": [[10,25471.8],[20,29503.2],[25,31347.5],[30,34891.2],[40,39996.2],[50,44544.3],[60,50094.3],[70,56123],[75,60074.1],[80,66858.2]]
+        },
+        "E07000008": {
+          "percentiles": [[10,26713.9],[20,32007.5],[25,33700.9],[30,36330],[40,41742],[50,46983.9],[60,53964.3],[70,62992.1],[75,68684.8]]
+        },
+        "E07000009": {
+          "percentiles": [[10,25499.6],[20,29454.9],[25,32201.4],[30,34832],[40,38237.6],[50,43151.1],[60,49561.5],[70,57807]]
+        },
+        "E07000010": {
+          "percentiles": [[10,22756.3],[20,26325.9],[25,27779.9],[30,29407.1],[40,32134.4],[50,36050.2]]
+        },
+        "E07000011": {
+          "percentiles": [[10,26201.4],[20,30824.7],[25,32454.1],[30,34280.6],[40,38086],[50,42491],[60,47914.1],[70,54500.3],[75,56413],[80,59911.7]]
+        },
+        "E07000012": {
+          "percentiles": [[10,27516.1],[20,32981.6],[25,36462.1],[30,38352.5],[40,44131.6],[50,50418],[60,55538.2],[70,67030.2],[75,74178.4]]
+        },
+        "E07000066": {
+          "percentiles": [[10,26655.6],[20,30723.3],[25,32248.9],[30,33782.5],[40,39058.5],[50,44312.3],[60,48940.2],[70,56460.9],[75,61650.2],[80,66113.8]]
+        },
+        "E07000067": {
+          "percentiles": [[10,25495.5],[20,30397.4],[25,32734.8],[30,34811.2],[40,39193.7],[50,43172.9],[60,49915.1],[70,56570.7],[75,62064.6],[80,65983.3]]
+        },
+        "E07000068": {
+          "percentiles": [[10,26919.8],[20,37575.5],[25,40529],[30,44487],[40,52734.2],[50,58540.2],[60,66012.1],[70,78100.3]]
+        },
+        "E07000069": {
+          "percentiles": [[10,24967.3],[20,30738.7],[25,33636.1],[30,35217.1],[40,39160.4],[50,43709.8],[60,48833.7],[70,58448],[75,61762.8]]
+        },
+        "E07000070": {
+          "percentiles": [[10,26434.6],[20,30784.3],[25,34621.5],[30,36204.4],[40,41687],[50,46632.9],[60,52891.2],[70,62991.1],[75,67191.2],[80,80867.7]]
+        },
+        "E07000071": {
+          "percentiles": [[10,25819.6],[20,29430.7],[25,31034.6],[30,32726.3],[40,35631.7],[50,40663.7],[60,45863.7],[70,52797.7],[75,57656.1],[80,63000]]
+        },
+        "E07000072": {
+          "percentiles": [[10,27703.4],[20,31945.7],[25,33700.9],[30,36167.2],[40,42193.1],[50,50111.6],[60,58399.7],[70,66874.4],[75,75691.2]]
+        },
+        "E07000073": {
+          "percentiles": [[10,25164.3],[20,28472.9],[25,29321.1],[30,31365.6],[40,34449.4],[50,37622.2],[60,41909.5],[70,47723.3],[75,52244.2]]
+        },
+        "E07000074": {
+          "percentiles": [[10,27601.6],[20,31380.1],[25,33722.9],[30,35820],[40,41911.4],[50,48783.1],[60,55743.2]]
+        },
+        "E07000075": {
+          "percentiles": [[10,26000],[20,31622],[25,35420.8],[30,37094.5],[40,43145.7],[50,48098.4],[60,53730.7],[70,66904],[75,73442.2]]
+        },
+        "E07000076": {
+          "percentiles": [[10,24761.6],[20,27330.9],[25,28461.3],[30,29929.7],[40,33306.8],[50,38630.4],[60,42730.6],[70,48886.7],[75,52826]]
+        },
+        "E07000077": {
+          "percentiles": [[10,26659.6],[20,31608.4],[25,33002],[30,36298.9],[40,42705.5],[50,50613.8],[60,58305.6],[70,67075.2]]
+        },
+        "E07000095": {
+          "percentiles": [[10,27603.2],[20,31450.1],[25,33348.8],[30,35147.3],[40,38921.5],[50,45895.1],[60,50727.9],[70,56255.7],[75,61186.1]]
+        },
+        "E07000096": {
+          "percentiles": [[10,28598.9],[20,32834.4],[25,35862.9],[30,37511.6],[40,41989.2],[50,47958],[60,59489.5],[70,69999.8],[75,78983.2]]
+        },
+        "E07000242": {
+          "percentiles": [[10,28651.4],[20,33248.7],[25,35447.4],[30,37906.5],[40,44937.9],[50,51864.4],[60,61146.8],[70,71108.2],[75,78860.8],[80,84337.2]]
+        },
+        "E07000098": {
+          "percentiles": [[10,28696.7],[20,32415],[25,34676.6],[30,36478.1],[40,40037.3],[50,45319.6],[60,54727.4]]
+        },
+        "E07000099": {
+          "percentiles": [[10,28449],[20,34396.2],[25,36397.4],[30,38232.8],[40,46652.7],[50,53327],[60,60336.5],[70,71352],[75,80433.3]]
+        },
+        "E07000240": {
+          "percentiles": [[10,27841.4],[20,36064.6],[25,39979.2],[30,42515.1],[40,50358.5],[50,60777],[60,75199.3],[70,90170.5]]
+        },
+        "E07000243": {
+          "percentiles": [[10,26413.7],[20,30628.3],[25,33053.6],[30,34881.5],[40,37451.2],[50,43625.9],[60,49382.7],[70,55989],[75,59107.9],[80,67387.7]]
+        },
+        "E07000102": {
+          "percentiles": [[10,27727.8],[20,31467.2],[25,33594.5],[30,36402],[40,42658.1],[50,48142.4],[60,55898.1]]
+        },
+        "E07000103": {
+          "percentiles": [[10,26271.7],[20,29931.7],[25,32658],[30,33801.6],[40,39101],[50,46205.4],[60,52284],[70,60034.2],[75,64536.5]]
+        },
+        "E07000241": {
+          "percentiles": [[10,25367.5],[20,32665.8],[25,35771.8],[30,38383],[40,42890.9],[50,48570],[60,53451.3],[70,61249.1],[75,69176.9]]
+        },
+        "E07000143": {
+          "percentiles": [[10,24933.1],[20,28514.1],[25,30229.1],[30,31984.7],[40,35201.4],[50,38075.5],[60,41644],[70,46083.2],[75,48458.8],[80,50273.9]]
+        },
+        "E07000144": {
+          "percentiles": [[10,25387.4],[20,29633.8],[25,31392.3],[30,32787.1],[40,36580.1],[50,39968.2],[60,46662.9],[70,50115.5],[75,52896.3],[80,59724.8]]
+        },
+        "E07000145": {
+          "percentiles": [[25,28233.4],[30,30217.9],[40,32418.1],[50,36104.4],[60,40567.7],[70,45997]]
+        },
+        "E07000146": {
+          "percentiles": [[10,24961.6],[20,28961],[25,30486.3],[30,31943.2],[40,34040.3],[50,37475.8],[60,41928.7],[70,47348.8],[75,50517.4],[80,54983]]
+        },
+        "E07000147": {
+          "percentiles": [[10,23500],[20,26373.4],[25,29222.3],[30,30428],[40,32720],[50,34458],[60,37942.3],[70,43066.4],[75,46291.2]]
+        },
+        "E07000148": {
+          "percentiles": [[10,24851.4],[20,27632.3],[25,29181.6],[30,30522.6],[40,32657],[50,37545.7],[60,41823],[70,47832.4],[75,53090.7],[80,59033.9]]
+        },
+        "E07000149": {
+          "percentiles": [[10,25733],[20,29041.1],[25,32231.4],[30,33560],[40,36708.9],[50,41124.5],[60,46355.1],[70,54137.5],[75,57636.9],[80,62026.3]]
+        },
+        "E07000200": {
+          "percentiles": [[10,23586.4],[20,27732.9],[25,29317.6],[30,30527],[40,33368.1],[50,36502.9],[60,44426.2],[70,49809.5],[75,53307]]
+        },
+        "E07000202": {
+          "percentiles": [[10,24744.9],[20,27709],[25,29410.8],[30,31018.4],[40,33494.5],[50,38227.6],[60,41493.5],[70,46070.5],[75,50184.8],[80,54747.5]]
+        },
+        "E07000203": {
+          "percentiles": [[10,26631.5],[20,32267.7],[25,33910.1],[30,35274.3],[40,39959.8],[50,44061.3],[60,49506.6],[70,54737.4],[75,57567.2]]
+        },
+        "E07000244": {
+          "percentiles": [[10,25017.3],[20,28500.2],[25,29804.4],[30,31200],[40,34919.6],[50,39230.6],[60,44805.2],[70,50790.9],[75,53847.4],[80,60354.9]]
+        },
+        "E07000245": {
+          "percentiles": [[10,26639.4],[20,29801],[25,31332.8],[30,32805],[40,36856.2],[50,40881.8],[60,44994],[70,51624.5],[75,54830.1],[80,61878.5]]
+        },
+        "E09000007": {
+          "percentiles": [[10,29875.9],[20,35874.3],[25,38311.3],[30,41572.3],[40,49377.9],[50,57892.9],[60,71106.6],[70,84846.4]]
+        },
+        "E09000012": {
+          "percentiles": [[10,28426.1],[20,33788.7],[25,36588.5],[30,40128.3],[40,45803.2],[50,51606.2],[60,60020.8],[70,68813.5],[75,77083.3],[80,85685.7]]
+        },
+        "E09000013": {
+          "percentiles": [[20,37924.2],[25,39655.1],[30,42381.2],[40,48561.7],[50,56973.7],[60,67845.7],[70,81597.2]]
+        },
+        "E09000014": {
+          "percentiles": [[10,29600.4],[20,34696.7],[25,37957.2],[30,40317.6],[40,45369.3],[50,50010.9],[60,55742.1],[70,66934.6],[75,75614.6]]
+        },
+        "E09000019": {
+          "percentiles": [[20,35767.3],[25,38345],[30,41662.3],[40,48394.4],[50,54521.1],[60,62797.2]]
+        },
+        "E09000020": {
+          "percentiles": [[10,31211],[20,38499.7],[25,42955.8],[30,45168.9],[40,52154],[50,58502],[60,69799.4]]
+        },
+        "E09000022": {
+          "percentiles": [[10,30500],[20,36246.2],[25,38980.9],[30,41346],[40,47312.2],[50,52697.2],[60,60213],[70,72083.9],[75,79996.4],[80,87866.4]]
+        },
+        "E09000023": {
+          "percentiles": [[10,28599.8],[20,33275.8],[25,35912.1],[30,37848.4],[40,43706.1],[50,49276.1],[60,56276],[70,66030.1],[75,70164.4],[80,77567.7]]
+        },
+        "E09000025": {
+          "percentiles": [[10,26746.7],[20,31367.7],[25,33090],[30,35706.8],[40,39570.9],[50,44289.9],[60,50989],[70,58671.1],[75,64489],[80,71893.7]]
+        },
+        "E09000028": {
+          "percentiles": [[10,28719.2],[20,33840.7],[25,36194.4],[30,38935.9],[40,45478.9],[50,51068.8],[60,57922.1],[70,69660.4],[75,76972.9],[80,90180.2]]
+        },
+        "E09000030": {
+          "percentiles": [[10,29388.2],[20,34493.8],[25,37259.6],[30,40066.4],[40,46431.7],[50,52602.9],[60,60431.1],[70,71171.2],[75,79757.1],[80,91651.9]]
+        },
+        "E09000032": {
+          "percentiles": [[10,31135.3],[20,37622.3],[25,41020.9],[30,44494.9],[40,50460.3],[50,58559.2],[60,70535.3],[70,84897.5],[75,93809.8],[80,109095.6]]
+        },
+        "E09000033": {
+          "percentiles": [[20,36990.8],[25,40646.1],[30,45726],[40,55350.9],[50,66105.7],[60,79718.3]]
+        },
+        "E09000002": {
+          "percentiles": [[10,26321.7],[20,30601.2],[25,32179.6],[30,33346.9],[40,36000.7],[50,39280.9],[60,43695.6],[70,49997.3],[75,53450.7],[80,58215.8]]
+        },
+        "E09000003": {
+          "percentiles": [[10,29412.1],[20,34297.3],[25,36248.5],[30,37996.1],[40,43190.1],[50,49278.9],[60,56105.4],[70,65140.3],[75,71856.9],[80,81501.9]]
+        },
+        "E09000004": {
+          "percentiles": [[10,26850.9],[20,32591.6],[25,35089.6],[30,37583.1],[40,41836.3],[50,48966.3],[60,55264.6],[70,62095.8],[75,67127.4],[80,74307.9]]
+        },
+        "E09000005": {
+          "percentiles": [[10,27647.8],[20,31731.9],[25,33624.5],[30,36503.8],[40,40969.9],[50,45385.6],[60,50663.1],[70,61195.2],[75,67488.4],[80,76395.7]]
+        },
+        "E09000006": {
+          "percentiles": [[10,29064.1],[20,35630.4],[25,39813.1],[30,42582.6],[40,49314],[50,55382.6],[60,62960.1],[70,73262.9],[75,78506.8],[80,87857.8]]
+        },
+        "E09000008": {
+          "percentiles": [[10,26775.3],[20,32100.2],[25,33572.6],[30,36055.5],[40,41506.9],[50,46130.1],[60,52531.9],[70,60577.2],[75,64360.8],[80,71977.1]]
+        },
+        "E09000009": {
+          "percentiles": [[10,27023.6],[20,31607.1],[25,33683.7],[30,35856.8],[40,40043.9],[50,45626.4],[60,53155.7],[70,61302.5],[75,67988.8],[80,76233.2]]
+        },
+        "E09000010": {
+          "percentiles": [[20,32033.3],[25,34137.9],[30,36509.4],[40,41843.3],[50,46354.9],[60,51202.3],[70,58404.3],[75,65227.8]]
+        },
+        "E09000011": {
+          "percentiles": [[10,27950.5],[20,32812.3],[25,34908.9],[30,37954.2],[40,42732],[50,50007.4],[60,57622],[70,66563.5],[75,74176.6],[80,82786.6]]
+        },
+        "E09000015": {
+          "percentiles": [[10,27704.2],[20,32462.5],[25,34797.8],[30,36258.7],[40,40242.7],[50,49048.1],[60,57337.5],[70,68065.3],[75,73492],[80,82359.7]]
+        },
+        "E09000016": {
+          "percentiles": [[10,27203.9],[20,31694.3],[25,34012.9],[30,35635.7],[40,41173],[50,47163.1],[60,53602.1],[70,60000],[75,66252],[80,71331.9]]
+        },
+        "E09000017": {
+          "percentiles": [[10,24657.1],[20,29906.7],[25,32168.7],[30,34351.3],[40,38838.5],[50,43839.2],[60,50365.2],[70,58183.9],[75,65122.1],[80,69588.9]]
+        },
+        "E09000018": {
+          "percentiles": [[10,24958.9],[20,29305.4],[25,30758.9],[30,32982.9],[40,37970.9],[50,42353.9],[60,47132.5],[70,56110.1],[75,59904.3],[80,69221.2]]
+        },
+        "E09000021": {
+          "percentiles": [[10,26410.7],[20,32144.1],[25,35170.4],[30,39306.2],[40,45946],[50,51322],[60,61242.2],[70,70756],[75,77255.7]]
+        },
+        "E09000024": {
+          "percentiles": [[10,28911.4],[20,34130.5],[25,36249],[30,38781.3],[40,42386],[50,49166.6],[60,57125.3],[70,69063.6],[75,77181.5]]
+        },
+        "E09000026": {
+          "percentiles": [[10,26614.2],[20,32611.6],[25,34965],[30,36953.8],[40,42113.1],[50,48410.3],[60,57416],[70,68493.1],[75,73678.4],[80,84700.7]]
+        },
+        "E09000027": {
+          "percentiles": [[10,28746.4],[20,34529.8],[25,37602.2],[30,41996.9],[40,48179.8],[50,56120.7],[60,66329.1],[70,83538.5],[75,93287]]
+        },
+        "E09000029": {
+          "percentiles": [[10,26083.9],[20,32217.5],[25,34562.2],[30,36596.4],[40,42237.4],[50,46266.8],[60,51549.9],[70,60905.3],[75,69992.8],[80,76029.4]]
+        },
+        "E09000031": {
+          "percentiles": [[10,26957.1],[20,30892.8],[25,32608],[30,35251.7],[40,40952.8],[50,47558.6],[60,52089.9],[70,59055.9],[75,64424.7],[80,70211.7]]
+        },
+        "E06000036": {
+          "percentiles": [[10,27316.7],[20,31526.9],[25,33816.4],[30,35415.2],[40,38747.7],[50,44673.4],[60,50064.5],[70,53637.5],[75,59800.4],[80,65308.8]]
+        },
+        "E06000043": {
+          "percentiles": [[10,25804.9],[20,29644.1],[25,31207.6],[30,33554.6],[40,37459.6],[50,40868],[60,46791.5],[70,53011.4],[75,58200],[80,65210]]
+        },
+        "E06000060": {
+          "percentiles": [[10,26000],[20,30970.7],[25,33762.4],[30,36289.6],[40,42266.8],[50,47607],[60,54752.6],[70,64879.8],[75,72546.6],[80,81908.6]]
+        },
+        "E06000046": {
+          "percentiles": [[10,22799.2],[20,25168.4],[25,27254.2],[30,28279.3],[40,32120],[50,35271.6],[60,40207.5],[70,46110.1],[75,50178.7]]
+        },
+        "E06000035": {
+          "percentiles": [[10,24823.7],[20,28236.8],[25,30193],[30,31967.8],[40,36255.1],[50,41209.9],[60,45577.9],[70,50816.1],[75,55170.1],[80,59218.6]]
+        },
+        "E06000042": {
+          "percentiles": [[10,25705.1],[20,29528.7],[25,31776.8],[30,34681.1],[40,39142.4],[50,44409],[60,53027.6],[70,60702.4],[75,64437.5],[80,71813.2]]
+        },
+        "E06000044": {
+          "percentiles": [[10,25171],[20,29001.8],[25,30612.8],[30,32105.3],[40,36312.7],[50,39778.5],[60,43179.1],[70,49139],[75,51887.3],[80,54670.3]]
+        },
+        "E06000038": {
+          "percentiles": [[10,25197.7],[20,29219.5],[25,30787.1],[30,33029.3],[40,36461.5],[50,41100.2],[60,50803.1],[70,57361.1],[75,63202.8],[80,71009.6]]
+        },
+        "E06000039": {
+          "percentiles": [[10,24883.5],[20,28163.4],[25,30319.9],[30,31663.2],[40,35666.5],[50,39609],[60,42657.2],[70,50367.8],[75,54269.2],[80,59894]]
+        },
+        "E06000045": {
+          "percentiles": [[10,25393.6],[20,28190.4],[25,29849.4],[30,31526.8],[40,35333.9],[50,38319.2],[60,41757.9],[70,46227],[75,48231.7],[80,52948.6]]
+        },
+        "E06000037": {
+          "percentiles": [[10,26870.9],[20,31153.3],[25,32665.1],[30,34664.3],[40,40543.7],[50,44996.5],[60,50471],[70,60928.2],[75,69647.5],[80,74697.5]]
+        },
+        "E06000040": {
+          "percentiles": [[10,28048.1],[20,32351.6],[25,35970.8],[30,37721.6],[40,44853.1],[50,53165.8],[60,60766],[70,73992.8],[75,81977.5]]
+        },
+        "E06000041": {
+          "percentiles": [[10,27638.2],[20,33473.4],[25,37256.6],[30,39519.4],[40,45097.1],[50,51355.9],[60,58007.9],[70,68079.1],[75,73249.7],[80,85075.9]]
+        },
+        "E07000061": {
+          "percentiles": [[10,23452.5],[20,27155.8],[25,29757.3],[30,31456.8],[40,36070.5],[50,38465.5],[60,44220.8],[70,49143.3],[75,52589.1]]
+        },
+        "E07000062": {
+          "percentiles": [[10,26932.4],[20,29187.5],[25,29771.3],[30,31398.2],[40,33609.6],[50,37327.5],[60,39286.9],[70,45904.1],[75,47468.7]]
+        },
+        "E07000063": {
+          "percentiles": [[10,25653.5],[20,28308.5],[25,31255.4],[30,34098.5],[40,39092.7],[50,43296],[60,48154.7],[70,54006],[75,55883.7]]
+        },
+        "E07000064": {
+          "percentiles": [[10,26386.7],[20,27823.1],[25,30347.7],[30,31063.1],[40,33622.2],[50,38268.8],[60,43961.5],[70,48414.8]]
+        },
+        "E07000065": {
+          "percentiles": [[20,28843.2],[25,30664.7],[30,32466.9],[40,36448.1],[50,41369.4],[60,46951.4]]
+        },
+        "E07000084": {
+          "percentiles": [[10,26966.5],[20,30734.7],[25,33766.8],[30,36423.1],[40,42463.3],[50,47810.2],[60,52070.3],[70,59576],[75,64422.4],[80,73745]]
+        },
+        "E07000085": {
+          "percentiles": [[10,26721.1],[20,30720],[25,32717.1],[30,33671.1],[40,40368.3],[50,46263],[60,54756.2],[70,62627.6],[75,71041.1],[80,78969]]
+        },
+        "E07000086": {
+          "percentiles": [[10,27041.3],[20,31267.5],[25,32679.6],[30,34091.2],[40,38931.7],[50,44915.4],[60,53646.5],[70,59996],[75,65069.9],[80,71088.1]]
+        },
+        "E07000087": {
+          "percentiles": [[10,26595],[20,30592.2],[25,33188.5],[30,36301.5],[40,41611.7],[50,45265.6],[60,51663.2],[70,57938.9],[75,61911.9]]
+        },
+        "E07000088": {
+          "percentiles": [[10,24276.5],[20,27566.1],[25,29741],[30,30715.6],[40,33251.7],[50,36883.2],[60,39701.9],[70,44988],[75,49993.4]]
+        },
+        "E07000089": {
+          "percentiles": [[10,26268.1],[20,29894.7],[25,32990.1],[30,36188.5],[40,41988.3],[50,48735.4],[60,54543.2],[70,63855.4],[75,67497.7]]
+        },
+        "E07000090": {
+          "percentiles": [[10,26958.1],[20,29972.1],[25,31283.5],[30,32263.6],[40,37006.7],[50,40896],[60,45928.6],[70,51740.9],[75,56210.7],[80,62066.4]]
+        },
+        "E07000091": {
+          "percentiles": [[10,25644.8],[20,28589.6],[25,30175.8],[30,31889],[40,35507.7],[50,38488],[60,46033.7],[70,51666.8],[75,56837.9],[80,65319.1]]
+        },
+        "E07000092": {
+          "percentiles": [[10,24787.2],[20,28821.4],[25,30631.5],[30,33498.7],[40,36782.4],[50,40446.6],[60,43221.3],[70,49956.6],[75,57496.8]]
+        },
+        "E07000093": {
+          "percentiles": [[10,26889.2],[20,29524.6],[25,31260.8],[30,33264],[40,37282.6],[50,40422.9],[60,47195.5],[70,53885],[75,56296.7]]
+        },
+        "E07000094": {
+          "percentiles": [[10,27976.1],[20,33105.1],[25,35127.1],[30,38120.3],[40,43828.9],[50,47354.2],[60,51284],[70,63655.8],[75,71574.9]]
+        },
+        "E07000105": {
+          "percentiles": [[10,25565.5],[20,28385.2],[25,30192.9],[30,31998.2],[40,35522.9],[50,38274],[60,44032.9],[70,50722],[75,54188.4]]
+        },
+        "E07000106": {
+          "percentiles": [[10,25101.5],[20,28745.4],[25,30055.4],[30,31742.2],[40,36081.1],[50,39579.2],[60,45381.9],[70,51899.8],[75,56358.8],[80,68556]]
+        },
+        "E07000107": {
+          "percentiles": [[20,30000],[25,32659.9],[30,34683.6],[40,39067.7],[50,44866],[60,52625],[70,58749],[75,63839.1]]
+        },
+        "E07000108": {
+          "percentiles": [[10,25807.3],[20,29829.1],[25,31314.6],[30,33439.4],[40,39090],[50,42659.7],[60,46080],[70,51544.3],[75,56465.8],[80,62710.1]]
+        },
+        "E07000109": {
+          "percentiles": [[10,25457.2],[20,28856.3],[25,31136.3],[30,34201.3],[40,39465.5],[50,46267.8],[60,49898],[70,56431.6],[75,64338.4]]
+        },
+        "E07000110": {
+          "percentiles": [[10,25351.9],[20,28659],[25,30013.2],[30,31532.9],[50,39322.3],[60,44363.6],[70,51878.7]]
+        },
+        "E07000111": {
+          "percentiles": [[10,26058],[20,31739.8],[25,34617],[30,39948.8],[40,46667.5],[50,52817.2],[60,58147.5],[70,66865.6]]
+        },
+        "E07000112": {
+          "percentiles": [[10,25196.6],[20,28574],[25,29868.4],[30,32347.5],[40,37581.4],[50,42535],[60,47346.5],[70,52967.5],[75,56057.9]]
+        },
+        "E07000113": {
+          "percentiles": [[20,27245.1],[25,28965.7],[30,31433.5],[40,35499.8],[50,39428.3],[60,45478.1],[70,52539.3],[75,55585.5]]
+        },
+        "E07000114": {
+          "percentiles": [[10,25197.5],[20,27883],[25,29355.5],[30,30462.8],[40,33595.5],[50,38520.2],[60,44745.2],[70,50441.3],[75,53683.9]]
+        },
+        "E07000115": {
+          "percentiles": [[10,27238.7],[20,31603.5],[25,33344.1],[30,36805.9],[40,41327.6],[50,47254.7],[60,52034.3],[70,62471.7],[75,69418.2],[80,78081.5]]
+        },
+        "E07000116": {
+          "percentiles": [[10,25061.2],[20,29474.3],[25,32162],[30,33738.6],[40,40370.3],[50,48022.3],[60,58903.4],[70,72551.5]]
+        },
+        "E07000177": {
+          "percentiles": [[10,25723.3],[20,28914.2],[25,31060.4],[30,33116.2],[40,39621.5],[50,44830.3],[60,49445.5],[70,55220.7],[75,58453.2]]
+        },
+        "E07000178": {
+          "percentiles": [[10,26307.5],[20,31029.8],[25,34528],[30,36325.7],[40,41051.4],[50,45592.4],[60,50600.8],[70,56563.1],[75,61752],[80,66577.2]]
+        },
+        "E07000179": {
+          "percentiles": [[20,30208.6],[25,34493.6],[30,36972.7],[40,41776.4],[50,48127.5],[60,55052.6]]
+        },
+        "E07000180": {
+          "percentiles": [[10,26921.9],[20,30899.1],[25,33536.2],[30,36050.9],[40,41040.1],[50,45165.1],[60,49818.8],[70,59079.6],[75,65093.3]]
+        },
+        "E07000181": {
+          "percentiles": [[10,26148.3],[20,29226.7],[25,30563.9],[30,33186.3],[40,38408.7],[50,42647.1],[60,46963.2],[70,54737.8],[75,56973.9],[80,62289.5]]
+        },
+        "E07000207": {
+          "percentiles": [[10,29098.8],[20,36119.9],[25,39353],[30,43984.2],[40,49664],[50,57961.7],[60,69311.5]]
+        },
+        "E07000208": {
+          "percentiles": [[10,27267.4],[20,34386.4],[25,36051.9],[30,38724.9],[40,45749.6],[50,51102.1],[60,59028.5],[70,71671.2]]
+        },
+        "E07000209": {
+          "percentiles": [[20,33321.4],[25,35763.9],[30,38599.6],[40,42893.3],[50,49638.7],[60,57443.1],[70,74119.6]]
+        },
+        "E07000210": {
+          "percentiles": [[10,25330.2],[20,30981.9],[25,32832],[30,36431],[40,40372.3],[50,43828.3],[60,54926.9]]
+        },
+        "E07000211": {
+          "percentiles": [[10,27565.7],[20,33072.2],[25,36133.2],[30,38894.3],[40,43857.5],[50,48141.7],[60,54944.6],[70,65072.3]]
+        },
+        "E07000212": {
+          "percentiles": [[10,26720.6],[20,31518.2],[25,37040.6],[30,39717],[40,47186.2],[50,54022.2],[60,61183],[70,69221.9],[75,74087.5],[80,81515.9]]
+        },
+        "E07000213": {
+          "percentiles": [[10,26974.4],[20,30646.4],[25,32992.4],[30,36604.8],[40,41163],[50,46177.2],[60,50754.4],[70,56872.2],[75,63692.5],[80,68486.3]]
+        },
+        "E07000214": {
+          "percentiles": [[20,30060.4],[25,31810.7],[30,34492],[40,39868.4],[50,44730.6]]
+        },
+        "E07000215": {
+          "percentiles": [[10,25918.8],[20,31825.1],[25,34160.7],[30,36440.1],[40,41830.9],[50,47066.7],[60,56648.1],[70,64489.6],[75,70372.4]]
+        },
+        "E07000216": {
+          "percentiles": [[10,25612.6],[20,31041],[25,33493.1],[30,36927.7],[40,42592.3],[50,48583.6],[60,55933.7],[70,69155.2],[75,79806.3]]
+        },
+        "E07000217": {
+          "percentiles": [[10,26563.2],[20,32799.3],[25,35150.9],[30,37669.8],[40,42768.5],[50,48983.3],[60,53713.9],[70,61152.4]]
+        },
+        "E07000223": {
+          "percentiles": [[10,26580.4],[20,29867.8],[25,31598.5],[30,34009.8],[40,37082.2],[50,42594.2],[60,47479.8],[70,55582.5]]
+        },
+        "E07000224": {
+          "percentiles": [[10,25673.4],[20,29024.6],[25,30841.1],[30,31959.7],[40,35426.4],[50,38473.2],[60,43246.8],[70,49985.1],[75,54024.6],[80,57879.3]]
+        },
+        "E07000225": {
+          "percentiles": [[20,28133.2],[25,29180],[30,29959.8],[40,33956.1],[50,37521.9],[60,48489.2]]
+        },
+        "E07000226": {
+          "percentiles": [[10,26555.7],[20,29783.9],[25,31588],[30,33632],[40,37857.6],[50,40843.2],[60,47272.9],[70,53623.4],[75,55670.3],[80,58498.2]]
+        },
+        "E07000227": {
+          "percentiles": [[10,27233.7],[20,31320.8],[25,35236.7],[30,37505.6],[40,41465.5],[50,46997.6],[60,53140.6],[70,64814.4],[75,70561.3],[80,81640.9]]
+        },
+        "E07000228": {
+          "percentiles": [[10,26241.8],[20,30672.4],[25,32491.8],[30,34886.4],[40,41704.1],[50,46207.1],[60,51790.4],[70,59246.8],[75,62193]]
+        },
+        "E07000229": {
+          "percentiles": [[10,25997.9],[20,29533.9],[25,30622.7],[30,32436.8],[40,35411.2],[50,39467.1],[60,44009.4],[70,49349.4],[75,51827.6],[80,54681.8]]
+        },
+        "E06000022": {
+          "percentiles": [[10,25459.8],[20,29069.5],[25,30468.3],[30,32972.6],[40,37919],[50,42618.9],[60,47804.4],[70,55269.9],[75,59645.3]]
+        },
+        "E06000058": {
+          "percentiles": [[10,25392.8],[20,29228.2],[25,30588.2],[30,32121.8],[40,35000],[50,38335.7],[60,42945.4],[70,48188.9],[75,51806.3],[80,57852.3]]
+        },
+        "E06000023": {
+          "percentiles": [[10,24942.1],[20,28729],[25,30617.8],[30,32418.8],[40,36514.8],[50,41564.8],[60,45705.2],[70,51059.4],[75,55494.4],[80,61191.6]]
+        },
+        "E06000059": {
+          "percentiles": [[10,24702.3],[20,27986],[25,29750.1],[30,31041],[40,34652],[50,38166.6],[60,43030.1],[70,47668.3],[75,49997.8],[80,52869]]
+        },
+        "E06000024": {
+          "percentiles": [[10,26950.8],[20,30649.8],[25,32210.3],[30,33844.2],[40,37942.6],[50,43349.7],[60,47960.8],[70,54383.1],[75,59649.8],[80,66884.4]]
+        },
+        "E06000026": {
+          "percentiles": [[10,24960.5],[20,27690.6],[25,28881.8],[30,29960.3],[40,32645.2],[50,37375.7],[60,40896.7],[70,44672.6],[75,47334.9],[80,50033.1]]
+        },
+        "E06000025": {
+          "percentiles": [[10,25549.3],[20,29736.6],[25,31226.1],[30,32853.1],[40,37964.4],[50,41673.2],[60,48362.7],[70,54456.4],[75,56634.7],[80,61678.1]]
+        },
+        "E06000030": {
+          "percentiles": [[10,25452.7],[20,29266.6],[25,31092.1],[30,32804.4],[40,37123.2],[50,41859.3],[60,45975.9],[70,53039.4],[75,56875.9],[80,61090.9]]
+        },
+        "E06000027": {
+          "percentiles": [[10,24970.3],[20,26958.3],[25,28324.8],[30,29884],[40,33279.3],[50,36849.4],[60,39859],[70,46260.2],[75,50039.1]]
+        },
+        "E06000052": {
+          "percentiles": [[10,23426.5],[20,27099.9],[25,28675],[30,30161.9],[40,33752.3],[50,36776],[60,40900.4],[70,45686.8],[75,49034.9],[80,51828.1],[90,63917]]
+        },
+        "E06000054": {
+          "percentiles": [[10,25454.5],[20,29079.5],[25,30874.3],[30,32391.1],[40,36672.3],[50,40776],[60,45453.5],[70,51460.9],[75,56024.4],[80,61528]]
+        },
+        "E07000040": {
+          "percentiles": [[10,25073.4],[20,29645.3],[25,30667.4],[30,31778.7],[40,35078.2],[50,38474.4],[60,43479],[70,48235.4],[75,51130.4]]
+        },
+        "E07000041": {
+          "percentiles": [[10,24855],[20,27012.1],[25,28193.8],[30,29542.9],[40,32947],[50,37350],[60,40470.9],[70,44917],[75,48330.1],[80,51534]]
+        },
+        "E07000042": {
+          "percentiles": [[10,24431.2],[20,29511.3],[25,30620.8],[30,32000],[40,34800.8],[50,37950.9],[60,42882.5],[70,48117.7],[75,54473.6]]
+        },
+        "E07000043": {
+          "percentiles": [[10,23374.8],[20,26702.5],[25,28435.5],[30,29448.3],[40,33335.8],[50,36528.6],[60,40282.6],[70,44554.1],[75,47031.3],[80,53019.4]]
+        },
+        "E07000044": {
+          "percentiles": [[10,24397.3],[20,28413.2],[25,30628.5],[30,32211.5],[40,36374],[50,40323.1],[60,42680.9],[70,50875.7]]
+        },
+        "E07000045": {
+          "percentiles": [[10,23937.2],[20,27470.2],[25,29110.6],[30,30166.2],[40,32706.9],[50,35187.3],[60,39222.9],[70,45957.9],[75,51224.4]]
+        },
+        "E07000046": {
+          "percentiles": [[10,26086.2],[20,28619.7],[25,31001],[30,33083.1],[40,34596.5],[50,38672.8],[60,43782.5],[70,47622.5],[75,50229.7]]
+        },
+        "E07000047": {
+          "percentiles": [[20,26010.3],[25,28187.9],[30,28839.2],[40,33188],[50,39478.5],[60,44491.1],[70,50427.5]]
+        },
+        "E07000078": {
+          "percentiles": [[10,25680.2],[20,31197],[25,32554.4],[30,34751.9],[40,40574.1],[50,45923.5],[60,52810.5],[70,60325],[75,64874.7],[80,73075.5]]
+        },
+        "E07000079": {
+          "percentiles": [[10,25628.2],[20,29736.1],[25,30651.7],[30,32596.1],[40,36056.9],[50,41097.8],[60,48400.7],[70,58530.9]]
+        },
+        "E07000080": {
+          "percentiles": [[10,26418.7],[20,29923],[25,32749.2],[30,34059.1],[40,39661.7],[50,41522.4],[60,44771.8],[70,50027.6],[75,54351.9]]
+        },
+        "E07000081": {
+          "percentiles": [[10,24083.7],[20,27117.4],[25,28693],[30,30259.8],[40,33459],[50,37804.4],[60,40992.1],[70,46758.8],[75,49690.2],[80,53232.7]]
+        },
+        "E07000082": {
+          "percentiles": [[10,24099],[20,27898],[25,30975.7],[30,32047.6],[40,35925.6],[50,40011.3],[60,43530.8],[70,49344.2],[75,52067.8]]
+        },
+        "E07000083": {
+          "percentiles": [[10,25670.9],[20,30186.4],[25,32649.8],[30,33346.9],[40,36638.5],[50,39566.4],[60,47521.4],[70,52424.8],[75,56375.9]]
+        },
+        "E06000066": {
+          "percentiles": [[10,25165],[20,27748.8],[25,28982],[30,30594.1],[40,34103.3],[50,37496.9],[60,41775.1],[70,46994.1],[75,49840.6],[80,53339.4]]
+        },
+        "W06000001": {
+          "percentiles": [[30,28769.5],[40,32711],[50,35744],[60,38871.2]]
+        },
+        "W06000002": {
+          "percentiles": [[10,25326],[20,27478.8],[25,28324.5],[30,30113.1],[40,32450],[50,36186],[60,39862],[70,45799.3],[75,47932.7],[80,50287.2]]
+        },
+        "W06000003": {
+          "percentiles": [[10,22479.1],[20,25925.4],[25,27474.5],[30,28520.7],[40,32423.3],[50,36935.8],[60,41598.3],[70,49318.1],[75,52694.5],[80,56944.1]]
+        },
+        "W06000004": {
+          "percentiles": [[10,24073.9],[20,26465.5],[25,27325.6],[30,28443.7],[40,31011.2],[50,34079.6],[60,37509.7],[70,42425.8]]
+        },
+        "W06000005": {
+          "percentiles": [[10,25444],[20,28170.2],[25,29513.4],[30,30902.2],[40,33959.9],[50,38501.8],[60,43806.9],[70,49807.6],[75,51644.4],[80,54823.7]]
+        },
+        "W06000006": {
+          "percentiles": [[10,24959.1],[20,27116.9],[25,28850.8],[30,29554.4],[40,32606.3],[50,36162.1],[60,40101.1],[70,44537.2],[75,47030.7],[80,49260.4]]
+        },
+        "W06000023": {
+          "percentiles": [[10,22507.8],[20,26905.9],[25,27879.5],[30,29884],[40,33639],[50,37023.1],[60,41042.4],[70,46173.1],[75,48853],[80,51235.4]]
+        },
+        "W06000008": {
+          "percentiles": [[20,27432.5],[25,28031.8],[30,30000],[40,32498.3],[50,35432.2],[60,39163.6],[70,46677.8],[75,49423.1]]
+        },
+        "W06000009": {
+          "percentiles": [[10,24474.8],[20,27205.1],[25,29544.4],[30,30816.6],[40,32801.7],[50,36248.5],[60,40268.9],[70,45466.2],[75,50672.5]]
+        },
+        "W06000010": {
+          "percentiles": [[10,25232.4],[20,27472.9],[25,28832.6],[30,31349.7],[40,35709.2],[50,38686.2],[60,42477.3],[70,47207],[75,50490.2],[80,53483.9]]
+        },
+        "W06000011": {
+          "percentiles": [[10,25255],[20,27983.3],[25,30039.6],[30,31179.7],[40,33994.8],[50,37976.8],[60,43389.7],[70,47908.1],[75,50886.1],[80,53823.8]]
+        },
+        "W06000012": {
+          "percentiles": [[10,25378.7],[20,27761.7],[25,29283.2],[30,30000],[40,32667.2],[50,36242.8],[60,39689.2],[70,43943.8],[75,45907.1],[80,50207.2]]
+        },
+        "W06000013": {
+          "percentiles": [[10,25989.5],[20,28818.6],[25,29909.4],[30,32063.5],[40,36642.6],[50,39343.2],[60,44334.1],[70,50499],[75,53891.8],[80,57801.3]]
+        },
+        "W06000014": {
+          "percentiles": [[10,25248.4],[20,28291.3],[25,29988.2],[30,31629.1],[40,35626.6],[50,43674.6],[60,47785.1],[70,55163.3],[75,63947.1]]
+        },
+        "W06000015": {
+          "percentiles": [[10,24839.8],[20,27887.7],[25,29806],[30,31586.4],[40,35779.9],[50,39566.1],[60,44151.3],[70,49931.3],[75,53323.7],[80,57497.9]]
+        },
+        "W06000016": {
+          "percentiles": [[10,25688.5],[20,28022.9],[25,29197.1],[30,30296.5],[40,32763.1],[50,36304.4],[60,40396.6],[70,44382.7],[75,49298.7],[80,51911.1]]
+        },
+        "W06000024": {
+          "percentiles": [[10,22687.3],[20,26711.5],[25,27147.1],[30,27872.7],[40,31138.2],[50,35287],[60,39273.4],[70,46798.9],[75,50450.1]]
+        },
+        "W06000018": {
+          "percentiles": [[10,25062.2],[20,27896.2],[25,29439.4],[30,31022],[40,33977.7],[50,38160.1],[60,41516.4],[70,46572.1],[75,49091.7],[80,52156.7]]
+        },
+        "W06000019": {
+          "percentiles": [[10,22983.5],[20,26716.1],[25,27946.5],[30,29227.7],[40,31832.3],[50,35967.1],[60,40770.7],[70,45617.5],[75,49652.1],[80,51738.2]]
+        },
+        "W06000020": {
+          "percentiles": [[10,25877.2],[20,29957.3],[25,31474.5],[30,32518.9],[40,34741.3],[50,37740],[60,44009],[70,49184.1]]
+        },
+        "W06000022": {
+          "percentiles": [[10,25339.9],[20,27859.7],[25,29729.5],[30,31582.4],[40,35995.4],[50,38723.4],[60,42978.2],[70,48417.5],[75,50950.5],[80,53410]]
+        },
+        "S12000033": {
+          "percentiles": [[10,26265],[20,29550],[25,31728.4],[30,33124.8],[40,38877],[50,43091.7],[60,47725.7],[70,53029.8],[75,58517.4],[80,63443.9]]
+        },
+        "S12000034": {
+          "percentiles": [[10,26664.9],[20,30863.5],[25,32172.8],[30,35324.5],[40,41313.1],[50,45213.4],[60,51939],[70,60581.8],[75,64983.5],[80,71337]]
+        },
+        "S12000041": {
+          "percentiles": [[10,25061.6],[20,28850.8],[25,30483],[30,32207.9],[40,35476.7],[50,39499],[60,43034.4],[70,49213],[75,53145.6],[80,57489.1]]
+        },
+        "S12000035": {
+          "percentiles": [[10,26894.9],[20,29920.5],[25,30231.7],[30,31709.5],[40,34306.3],[50,38864.6],[60,42531.1],[70,45203.1],[75,48376.7]]
+        },
+        "S12000005": {
+          "percentiles": [[10,25983.9],[20,29634.3],[25,31004.1],[30,32220.3],[40,36686.6],[50,40582],[60,44872.2],[70,51009.4],[75,55243.3]]
+        },
+        "S12000006": {
+          "percentiles": [[10,24231.1],[20,27902.7],[25,28834.1],[30,29907],[40,31992.9],[50,34683],[60,39501.2],[70,44923.6],[75,46088.6],[80,50056.3]]
+        },
+        "S12000042": {
+          "percentiles": [[10,25824.7],[20,28966.1],[25,30258],[30,31169.3],[40,34793.2],[50,38423.7],[60,40840.3],[70,45543.4],[75,48540.1],[80,50797.1]]
+        },
+        "S12000008": {
+          "percentiles": [[10,25051],[20,27702.7],[25,29103.4],[30,30622.7],[40,34188.9],[50,38976.5],[60,42074.5],[70,45410.4],[75,50879.3],[80,54108.2]]
+        },
+        "S12000045": {
+          "percentiles": [[10,29207],[20,34239.4],[25,36636.6],[30,38023.4],[40,42061.3],[50,46797],[60,53483.6],[70,61081.7],[75,65509.9]]
+        },
+        "S12000010": {
+          "percentiles": [[10,26570.5],[20,29764.2],[25,31466.4],[30,33358.5],[40,35842.1],[50,39404.9],[60,45535.2],[70,52975.1],[75,58982.7],[80,65279]]
+        },
+        "S12000011": {
+          "percentiles": [[10,27607.1],[20,33283.2],[25,35696.8],[30,37554.7],[40,44285.9],[50,49073.2],[60,53356.1],[70,61974.7]]
+        },
+        "S12000036": {
+          "percentiles": [[10,26482.8],[20,30483.2],[25,32587],[30,34598.2],[40,38736.5],[50,43271.9],[60,49079.5],[70,57031.9],[75,62859.1],[80,72276.8]]
+        },
+        "S12000014": {
+          "percentiles": [[10,26629.9],[20,29379],[25,31011.1],[30,32519.6],[40,35320.3],[50,40217.5],[60,44544.4],[70,49435.3],[75,51508.1],[80,54720.3]]
+        },
+        "S12000047": {
+          "percentiles": [[10,26041.4],[20,29691.8],[25,31142.8],[30,33145.9],[40,36800.1],[50,41409],[60,45441],[70,51911.3],[75,53505.2],[80,57662.3]]
+        },
+        "S12000049": {
+          "percentiles": [[10,24933.2],[20,28999.7],[25,30405.6],[30,31892.5],[40,35588.9],[50,39817.1],[60,45997.9],[70,51939],[75,54607],[80,58848.9]]
+        },
+        "S12000017": {
+          "percentiles": [[10,25985.4],[20,30179.2],[25,32053.5],[30,34701.6],[40,38132.1],[50,41485],[60,45393.9],[70,49529.7],[75,52172.8],[80,56294.8]]
+        },
+        "S12000018": {
+          "percentiles": [[10,25231.2],[20,28315],[25,29104],[30,31379.3],[40,33652.3],[50,37818.6],[60,42992.1],[70,47603.6]]
+        },
+        "S12000019": {
+          "percentiles": [[10,27177.3],[20,29778.6],[25,31185.5],[30,33394.2],[40,36618.8],[50,42037.5],[60,45935.6],[70,52230.8],[75,54873.8],[80,58725.3]]
+        },
+        "S12000020": {
+          "percentiles": [[10,25423.4],[20,27469.5],[25,28153.7],[30,29545.2],[40,32934.8],[50,35605.4],[60,41933],[70,50560.2]]
+        },
+        "S12000013": {
+          "percentiles": [[20,28809.6],[25,29946.6],[30,31663.5],[40,34572.9],[50,37728.3],[60,42457.1],[70,47807.6]]
+        },
+        "S12000021": {
+          "percentiles": [[10,25819.4],[20,28597.5],[25,30276.7],[30,32537.4],[40,37111.7],[50,42233.9],[60,46806.8],[70,51940.5],[75,54876.6],[80,56405.7]]
+        },
+        "S12000050": {
+          "percentiles": [[10,26321.2],[20,30288.9],[25,32100],[30,33878.9],[40,37544.2],[50,41516.1],[60,46118.6],[70,50449.7],[75,51951.8],[80,56029.2]]
+        },
+        "S12000048": {
+          "percentiles": [[10,25923.4],[20,29387.3],[25,30273.4],[30,31806],[40,35857.7],[50,40825.7],[60,45392.6],[70,51614.7],[75,53169.2],[80,55033.9]]
+        },
+        "S12000038": {
+          "percentiles": [[10,26576],[20,29991.3],[25,31595.3],[30,33430.1],[40,38517.1],[50,42592.2],[60,49379.2],[70,54394.1],[75,58298.9],[80,62100.2]]
+        },
+        "S12000026": {
+          "percentiles": [[10,23679.7],[20,27239.8],[25,28227.9],[30,29667.2],[40,32479.3],[50,35622.3],[60,42000.4],[70,45515.4],[75,48003.3]]
+        },
+        "S12000027": {
+          "percentiles": [[20,31604.7],[25,33595.9],[30,37722.1],[40,40452.4],[50,42281.5],[60,46589.7]]
+        },
+        "S12000028": {
+          "percentiles": [[10,25854.2],[20,30469.8],[25,31966.6],[30,33688.2],[40,39232.7],[50,45078.9],[60,48541.6],[70,52428.1],[75,56222.7]]
+        },
+        "S12000029": {
+          "percentiles": [[10,26267.7],[20,30466.7],[25,32311.9],[30,34195.6],[40,37999],[50,41649.3],[60,47158],[70,51939],[75,54898.1],[80,58644.6]]
+        },
+        "S12000030": {
+          "percentiles": [[10,24922],[20,29201],[25,30447],[30,31859.7],[40,38633.8],[50,45014.1],[60,49658.4],[70,55890.4],[75,59361.8]]
+        },
+        "S12000039": {
+          "percentiles": [[10,26093.2],[20,29260.5],[25,30613.9],[30,32607.1],[40,36801.7],[50,39813.3],[60,44014.9],[70,49241.9],[75,53895.5]]
+        },
+        "S12000040": {
+          "percentiles": [[10,26164.1],[20,29549.6],[25,31543.2],[30,32866.9],[40,37209.8],[50,41531.9],[60,46228],[70,51673.7],[75,53942.9],[80,56585.1]]
+        }
+      },
+      "part-time": {
+        "E06000005": {
+          "percentiles": [[20,10060.5],[25,11508.5],[30,12083.8],[40,15502.6],[50,18058.7],[60,20161.7]]
+        },
+        "E06000002": {
+          "percentiles": [[20,7497.7],[25,9567.5],[30,10521.1],[40,12582.1],[50,16481.8],[60,18373.6],[70,21764.6],[75,22386.5]]
+        },
+        "E06000003": {
+          "percentiles": [[30,10111.5],[40,11429.9],[50,12992.2],[60,15383.4],[70,19429.1]]
+        },
+        "E06000004": {
+          "percentiles": [[20,7905.7],[25,9103.7],[30,10539.5],[40,12570],[50,14765.9],[60,16586.4],[70,20229.6],[75,22371.5]]
+        },
+        "E06000047": {
+          "percentiles": [[10,5788.4],[20,9088.4],[25,10212],[30,11663.5],[40,13768.8],[50,16698.5],[60,19093.1],[70,21278.4],[75,23729.2],[80,25935.6]]
+        },
+        "E06000057": {
+          "percentiles": [[30,11666.3],[40,12882.4],[50,14948.1],[60,17317.4]]
+        },
+        "E08000037": {
+          "percentiles": [[20,8578.3],[25,9536.6],[30,10182.1],[40,13130.9],[50,15686.8],[60,17624.8],[70,20309.6],[75,21608.3]]
+        },
+        "E08000021": {
+          "percentiles": [[30,9730],[40,11381.6],[50,14311.2],[60,16196.5],[70,19310.7]]
+        },
+        "E08000022": {
+          "percentiles": [[20,9170.2],[25,10074.2],[30,11524.3],[40,13364.1],[50,14759.7],[60,17222.9],[70,19458.1],[75,20411.8]]
+        },
+        "E08000023": {
+          "percentiles": [[30,9812.4],[40,12045.3],[50,13586.2],[60,15359.4],[70,17037.2]]
+        },
+        "E08000024": {
+          "percentiles": [[10,4358.1],[20,7386.3],[25,8954.5],[30,10309],[40,12370.4],[50,14533.9],[60,16653.2],[70,18993.4],[75,20859.3],[80,22887.1]]
+        },
+        "E06000008": {
+          "percentiles": [[20,10912.2],[25,11875.8],[30,12574.2],[40,14035.3],[50,15269.5],[60,16983.7],[70,18579]]
+        },
+        "E06000009": {
+          "percentiles": [[30,8733.9],[40,12264],[50,13621.1],[60,15515.9],[70,18747.4]]
+        },
+        "E06000007": {
+          "percentiles": [[10,4758],[20,8993.6],[25,9769.9],[30,10788.2],[40,12572.4],[50,16270.2],[60,19590],[70,23440.7]]
+        },
+        "E06000049": {
+          "percentiles": [[10,4237],[20,7467.7],[25,9409],[30,10910.5],[40,12809.5],[50,15384.2],[60,18066.4],[70,20527.8],[75,23170.8],[80,25007.6]]
+        },
+        "E06000050": {
+          "percentiles": [[20,9193.6],[25,10341],[30,11629.5],[40,12795.4],[50,14449.9],[60,17056.1],[70,19750.2],[75,21669.5]]
+        },
+        "E06000063": {
+          "percentiles": [[20,9239.3],[25,10637.6],[30,11660.2],[40,13563.3],[50,15672.8],[60,17990.4],[70,21305.6],[75,23685.9]]
+        },
+        "E06000064": {
+          "percentiles": [[20,8398],[25,10242.9],[30,11213.4],[40,12580.8],[50,15687.6],[60,18475.9],[70,22003.6]]
+        },
+        "E08000001": {
+          "percentiles": [[10,5323.1],[20,7945.7],[25,9578.9],[30,10639],[40,12159.5],[50,13260.1],[60,15364.1],[70,17928.7],[75,19183.7],[80,21814.8]]
+        },
+        "E08000002": {
+          "percentiles": [[20,7523.2],[25,9140.9],[30,10477.6],[40,12570],[50,13412.1],[60,16137.1]]
+        },
+        "E08000003": {
+          "percentiles": [[30,9411.1],[40,11911],[50,13362.2],[60,15627.6],[70,18999.9],[75,20719.2]]
+        },
+        "E08000004": {
+          "percentiles": [[10,4811.5],[20,6821.3],[25,8382.6],[30,9536.8],[40,12000],[50,14308.9],[60,15981.9],[70,17675],[75,19862.6]]
+        },
+        "E08000005": {
+          "percentiles": [[20,8365.5],[25,9925.2],[30,11168.5],[40,12922.2],[50,14389.2],[60,16892.5],[70,19977.4],[75,21272.9]]
+        },
+        "E08000006": {
+          "percentiles": [[20,9014.3],[25,10046.8],[30,10638.1],[40,12067.8],[50,12796.7],[60,16111.4]]
+        },
+        "E08000007": {
+          "percentiles": [[20,9096],[25,10121.5],[30,11876.9],[40,14058],[50,16786.6],[60,20227.6],[70,25283.7],[75,27713.8]]
+        },
+        "E08000008": {
+          "percentiles": [[40,13005.3],[50,15249.4],[60,17135.9]]
+        },
+        "E08000009": {
+          "percentiles": [[20,7760.9],[25,9374.3],[30,10155.3],[40,12564],[50,14356.2]]
+        },
+        "E08000010": {
+          "percentiles": [[20,9604.2],[25,10539.5],[30,11697.3],[40,13749.5],[50,16464.1],[60,18582.7],[70,21808.7],[75,24559.9]]
+        },
+        "E07000117": {
+          "percentiles": [[20,11782.7],[25,12646.2],[30,14567],[40,17024.1],[50,18932.4],[60,20604.5]]
+        },
+        "E07000118": {
+          "percentiles": [[20,10844.3],[25,12276.2],[30,12567.8],[40,14330.1],[50,16420.4],[60,19643.1]]
+        },
+        "E07000119": {
+          "percentiles": [[25,9802.7],[30,10402.3],[40,12294.7],[50,15094.6],[60,17850.1]]
+        },
+        "E07000120": {
+          "percentiles": [[40,12698.4],[50,15588],[60,17763.5],[70,19657]]
+        },
+        "E07000121": {
+          "percentiles": [[50,14412.1],[60,16662.8]]
+        },
+        "E07000123": {
+          "percentiles": [[20,7293.8],[25,8470.6],[30,9098.1],[40,11225],[50,13161.6],[60,15601.2],[70,17397.2]]
+        },
+        "E07000125": {
+          "percentiles": [[40,14682.5],[50,15774.5],[60,18438.2]]
+        },
+        "E07000126": {
+          "percentiles": [[25,9537.2],[30,10913.7],[40,12904.7],[50,15405.9],[60,17215.7]]
+        },
+        "E07000128": {
+          "percentiles": [[40,12570],[50,15051.7],[60,17713.4]]
+        },
+        "E08000011": {
+          "percentiles": [[20,10525],[25,12537],[30,13201.5],[40,15652.7],[50,17537.1],[60,19518.1],[70,22965.4]]
+        },
+        "E08000012": {
+          "percentiles": [[10,4650.3],[20,8066.5],[25,9091.9],[30,10289.2],[40,12316.9],[50,13731],[60,16260.7],[70,19195.4]]
+        },
+        "E08000013": {
+          "percentiles": [[20,10462.5],[25,11305.3],[30,12142.2],[40,13392.3],[50,15109.4],[60,17248.8],[70,19165.8],[75,20571.3]]
+        },
+        "E08000014": {
+          "percentiles": [[20,9441],[25,10658.7],[30,11611.4],[40,12593.6],[50,15059.7],[60,18228.3],[70,20713.3],[75,22011.3],[80,23727.1]]
+        },
+        "E08000015": {
+          "percentiles": [[10,5614.7],[20,9240.2],[25,10225.5],[30,12047.2],[40,13094.5],[50,16016.3],[60,19190.2],[70,22211.4],[75,25520.2],[80,27593]]
+        },
+        "E06000011": {
+          "percentiles": [[10,3305.9],[25,7949.2],[30,9096],[40,12093.3],[50,14142.7],[60,17677.4],[70,20743.3],[75,23309.9]]
+        },
+        "E06000010": {
+          "percentiles": [[20,9657.6],[25,10675.1],[30,12139.5],[40,13471.6],[50,15431.4],[60,16684.8],[70,19070],[75,21200.4],[80,22567.3]]
+        },
+        "E06000012": {
+          "percentiles": [[20,9617.5],[25,10604.4],[30,11707.1],[40,12570],[50,14538.2],[60,17056.8],[70,19034.4],[75,20969]]
+        },
+        "E06000013": {
+          "percentiles": [[20,8417.6],[25,9821.3],[30,11156.7],[40,13298.6],[50,14866.1],[60,17850.4],[70,20128.7]]
+        },
+        "E06000014": {
+          "percentiles": [[20,7154.5],[25,8855.5],[30,10041.5],[40,12531.8],[50,15218.1],[60,17446.1],[70,19794.9],[75,21119.7]]
+        },
+        "E06000065": {
+          "percentiles": [[20,8961.8],[25,10484.9],[30,11553],[40,13480.2],[50,16114.3],[60,18578.2],[70,22703.7],[75,24050.7],[80,26203.6]]
+        },
+        "E08000038": {
+          "percentiles": [[30,12489.5],[40,14318.8],[50,15619.2],[60,17298.6]]
+        },
+        "E08000017": {
+          "percentiles": [[25,9866],[30,11324.9],[40,13235.7],[50,15291.1],[60,18304.7],[70,20016.3],[75,21230.7]]
+        },
+        "E08000018": {
+          "percentiles": [[10,4502.4],[20,7404.6],[25,9039.1],[30,9859.6],[40,11643.9],[50,13258.7],[60,16048.8],[70,18139.4],[75,19031.9]]
+        },
+        "E08000039": {
+          "percentiles": [[10,4729.3],[20,8487.7],[25,9920],[30,11109.9],[40,12910.2],[50,16040.8],[60,19019.5],[70,22419.8],[75,24934.2],[80,27343.7]]
+        },
+        "E08000032": {
+          "percentiles": [[20,9961.5],[25,10702.1],[30,12144.6],[40,13673.6],[50,15895.7],[60,18228.1],[70,20782.3],[75,22227.9],[80,25473.4]]
+        },
+        "E08000033": {
+          "percentiles": [[30,12570],[40,14194.1],[50,16936.7],[60,19648],[70,22309.3]]
+        },
+        "E08000034": {
+          "percentiles": [[20,8828.2],[25,9969.1],[30,10810.7],[40,12570],[50,14723],[60,16961],[70,19386.8],[75,22093.4]]
+        },
+        "E08000035": {
+          "percentiles": [[10,4953.2],[20,9097.3],[25,10594.3],[30,11689.3],[40,12925.5],[50,15400.3],[60,18400.7],[70,21764.3],[75,24375.7],[80,27533.2]]
+        },
+        "E08000036": {
+          "percentiles": [[10,5895],[20,9587.7],[25,11125.7],[30,12123.3],[40,14968.2],[50,16949.2],[60,19534.1],[70,21833.1],[75,23749.4],[80,27412.5]]
+        },
+        "E06000015": {
+          "percentiles": [[10,5269.6],[20,8663.2],[25,9726.8],[30,11695.8],[40,13143.5],[50,15161.5],[60,16980.2],[70,19670],[75,22105.9]]
+        },
+        "E06000016": {
+          "percentiles": [[20,7162.1],[25,9054.1],[30,10880],[40,12435.4],[50,13396.9],[60,16166.1],[70,18644.5],[75,20431.5],[80,23128.9]]
+        },
+        "E06000061": {
+          "percentiles": [[10,5436.6],[20,8843.7],[25,10275.8],[30,11587.2],[40,12570.5],[50,14866.2],[60,16776.9],[70,19043.4],[75,21006.5]]
+        },
+        "E06000018": {
+          "percentiles": [[25,9082.3],[30,10427.8],[40,12205.3],[50,13533],[60,14983.7],[70,17543.2],[75,19015.3]]
+        },
+        "E06000062": {
+          "percentiles": [[10,4367.6],[25,9348.5],[30,11055.5],[40,13118.3],[50,15001.1],[60,17771.7],[70,21026.3],[75,23467.9]]
+        },
+        "E07000032": {
+          "percentiles": [[20,8974],[25,11293.9],[30,12171.6],[40,14328.8],[50,15347.2],[60,17820.2]]
+        },
+        "E07000033": {
+          "percentiles": [[20,6806.2],[50,14625],[60,18152]]
+        },
+        "E07000034": {
+          "percentiles": [[10,5965.5],[20,8843.3],[25,9661.1],[30,10704.5],[40,12063.6],[50,13795.6],[60,18501.2]]
+        },
+        "E07000036": {
+          "percentiles": [[25,11221.7],[30,12019.8],[40,13224.5],[50,14320.7],[60,15494.2],[70,16830.7]]
+        },
+        "E07000037": {
+          "percentiles": [[20,11137.5],[25,12003.7],[30,12570],[40,15015.4],[50,16141.3],[60,17805.4]]
+        },
+        "E07000038": {
+          "percentiles": [[30,11755.3],[40,12845.1],[50,15036.6],[60,17092.2]]
+        },
+        "E07000129": {
+          "percentiles": [[25,10440.1],[30,11649.2],[40,13206.7],[50,14383.1],[60,16491.3]]
+        },
+        "E07000130": {
+          "percentiles": [[10,5551.7],[20,8079.2],[25,9350.4],[30,11579],[50,15237.2],[60,19750.9]]
+        },
+        "E07000131": {
+          "percentiles": [[40,15024.4],[50,17944.5],[60,20217.1]]
+        },
+        "E07000132": {
+          "percentiles": [[40,11669.2],[50,14933.8]]
+        },
+        "E07000133": {
+          "percentiles": [[30,11637.1],[40,12872.3],[50,14156],[60,16158.3]]
+        },
+        "E07000134": {
+          "percentiles": [[20,8634.1],[25,9237.6],[30,10492.3],[40,12151.6],[50,14177.8],[60,16907.8],[70,19120.8]]
+        },
+        "E07000135": {
+          "percentiles": [[30,11387],[40,12416.2],[50,12906.1],[60,17229.4]]
+        },
+        "E07000138": {
+          "percentiles": [[25,9625.5],[30,11302.8],[40,13212.8],[50,14718.5],[60,16425.4]]
+        },
+        "E07000139": {
+          "percentiles": [[20,7248.5],[25,7980.7],[30,9100],[40,10726],[50,12465.2],[60,15871.2]]
+        },
+        "E07000141": {
+          "percentiles": [[25,9637.9],[30,10505.6],[40,12155.3],[50,14466.1],[60,16852.5]]
+        },
+        "E07000142": {
+          "percentiles": [[20,7317.1],[25,8476.4],[30,9996.8],[40,12048.7],[50,14049.8],[60,17188.9]]
+        },
+        "E07000171": {
+          "percentiles": [[20,10063.9],[25,11947.6],[30,12532.5],[40,14934.4],[50,16649.8],[60,18261.6],[70,21250.7]]
+        },
+        "E07000172": {
+          "percentiles": [[40,11708.7],[50,13400],[60,17541]]
+        },
+        "E07000173": {
+          "percentiles": [[40,15013.1],[50,16393],[60,18732.5],[70,23350.6]]
+        },
+        "E07000174": {
+          "percentiles": [[30,9660.7],[40,12627.3],[50,15652],[60,18859.3]]
+        },
+        "E07000175": {
+          "percentiles": [[20,8490.5],[25,9981],[30,10720.1],[40,12304.3],[50,12791.1],[60,15665.7]]
+        },
+        "E07000176": {
+          "percentiles": [[25,9707.5],[30,11971.3],[40,13177.9],[50,15854.7],[60,19323.1]]
+        },
+        "E06000019": {
+          "percentiles": [[20,7982.6],[25,10814.1],[30,11820.3],[40,12599.4],[50,13867.4],[60,17521.8],[70,20165.6]]
+        },
+        "E06000021": {
+          "percentiles": [[20,8699.9],[25,9817.7],[30,10664.2],[40,12650.1],[50,14397.2],[60,16735.4],[70,18760.2],[75,21302.4],[80,22665.4]]
+        },
+        "E06000020": {
+          "percentiles": [[20,8582.2],[25,9878.2],[30,10818.3],[40,13098.4],[50,15370.6],[60,16978.8],[70,19398.2],[75,20430.6]]
+        },
+        "E06000051": {
+          "percentiles": [[10,4718.4],[20,6893.3],[25,8585.8],[30,10325.6],[40,12570],[50,14379.1],[60,16802.7],[70,19854.5],[75,22223.8],[80,24431.9]]
+        },
+        "E07000192": {
+          "percentiles": [[20,10169.2],[25,10889.5],[30,12299.2],[40,13793.4],[50,15105.9],[60,16489.9],[70,18587.6]]
+        },
+        "E07000193": {
+          "percentiles": [[20,9667.1],[25,11738.5],[30,12000],[40,13144.4],[50,14823.1]]
+        },
+        "E07000194": {
+          "percentiles": [[25,10479.5],[30,12262.7],[40,13053],[50,14725.7],[60,17661.9]]
+        },
+        "E07000196": {
+          "percentiles": [[30,11376.9],[40,13118.1],[50,15389.3],[60,17689.1]]
+        },
+        "E07000197": {
+          "percentiles": [[30,10508.8],[40,12562.3],[50,12985.8],[60,16598.4]]
+        },
+        "E07000198": {
+          "percentiles": [[40,12361.4],[50,14280.9],[60,17684.7]]
+        },
+        "E07000219": {
+          "percentiles": [[30,10515.6],[40,12574.2],[50,15213.3],[60,17998.5],[70,20604.4],[75,22237.7]]
+        },
+        "E07000220": {
+          "percentiles": [[25,11165.8],[30,12509.8],[40,13911.4],[50,17871.1]]
+        },
+        "E07000221": {
+          "percentiles": [[25,8829],[30,9352.8],[40,11815.6],[50,13368.3],[60,15406.1],[70,18269.2]]
+        },
+        "E07000222": {
+          "percentiles": [[30,9816.8],[40,11887.7],[50,14558.1],[60,18407]]
+        },
+        "E08000025": {
+          "percentiles": [[10,5176.9],[20,7620],[25,8690.2],[30,9819.2],[40,12000],[50,13670.2],[60,15714.8],[70,19284.2],[75,20419.7],[80,21903.8]]
+        },
+        "E08000026": {
+          "percentiles": [[25,7704.7],[30,9287.1],[40,11995.5],[50,14655],[60,18129.4],[70,20203.3],[75,22122.6]]
+        },
+        "E08000027": {
+          "percentiles": [[10,4756.5],[20,8187.5],[25,9694.8],[30,10587.4],[40,12514],[50,14397.3],[60,16559.3],[70,19155.6],[75,20195.7],[80,22657.8]]
+        },
+        "E08000028": {
+          "percentiles": [[10,4749.6],[20,7087.3],[25,8948.8],[30,10067],[40,12198.9],[50,13877.2],[60,15611.4],[70,18692.1],[75,19806.7]]
+        },
+        "E08000029": {
+          "percentiles": [[20,9126.8],[30,11556.5],[40,12570],[50,14082.7],[60,15991.7]]
+        },
+        "E08000030": {
+          "percentiles": [[20,8691.4],[25,9999.3],[30,10996.1],[40,12497.5],[50,14542.8],[60,17318],[70,18859.9],[75,20564.3]]
+        },
+        "E08000031": {
+          "percentiles": [[40,11300.3],[50,12503.2],[60,14307.6],[70,15844.7]]
+        },
+        "E07000235": {
+          "percentiles": [[30,10072.2],[40,12000],[50,12818.5],[60,15316.4]]
+        },
+        "E07000236": {
+          "percentiles": [[50,13778.8],[60,15767.9]]
+        },
+        "E07000237": {
+          "percentiles": [[40,12570],[50,15347.1],[60,18597.5],[70,20683.1],[75,22389.3]]
+        },
+        "E07000238": {
+          "percentiles": [[20,9591],[25,10768.6],[30,11974.8],[40,12687.2],[50,15182.7],[60,18673.8],[70,20667.4]]
+        },
+        "E07000239": {
+          "percentiles": [[20,10154.8],[25,11655.7],[30,11991.8],[40,13960.1],[50,17430.5],[60,20671.3],[70,24174.1]]
+        },
+        "E06000055": {
+          "percentiles": [[40,13375.4],[50,16240.7]]
+        },
+        "E06000056": {
+          "percentiles": [[10,4748.6],[20,7906.3],[25,9655.7],[30,10393.4],[40,12701.6],[50,16088.8],[60,18314.1],[70,22195.3],[75,25004.2]]
+        },
+        "E06000032": {
+          "percentiles": [[25,9456],[30,10207.4],[40,11906.3],[50,13299],[60,15168.4]]
+        },
+        "E06000031": {
+          "percentiles": [[20,8668.6],[25,9337.3],[30,10189.3],[40,12061.3],[50,14168.8],[60,16465.5],[70,18360.9],[75,19981.2]]
+        },
+        "E06000033": {
+          "percentiles": [[40,12600],[50,15133.4]]
+        },
+        "E07000009": {
+          "percentiles": [[25,11036.4],[30,12410.5],[40,13640.3],[50,15548.7]]
+        },
+        "E07000010": {
+          "percentiles": [[30,11263.6],[40,12514.5],[50,14567.2],[60,15791.6],[70,18553.7]]
+        },
+        "E07000011": {
+          "percentiles": [[25,9499],[30,10526.4],[40,12653.5],[50,14231],[60,16902],[70,20669.6]]
+        },
+        "E07000012": {
+          "percentiles": [[25,9925.2],[30,11003.4],[40,12936.1],[50,15994.8],[60,19488.4],[70,24976.6]]
+        },
+        "E07000066": {
+          "percentiles": [[20,8110.5],[25,10205.5],[30,11311.4],[40,12730.1],[50,14717.8],[60,17605.7]]
+        },
+        "E07000067": {
+          "percentiles": [[20,9686.3],[25,11370.6],[30,12350.9],[40,13699.9],[50,15772.7],[60,17897],[70,19953.1]]
+        },
+        "E07000069": {
+          "percentiles": [[40,12603],[50,14549]]
+        },
+        "E07000070": {
+          "percentiles": [[30,11988.1],[40,12998.9],[50,14716.1],[60,17463.8]]
+        },
+        "E07000071": {
+          "percentiles": [[25,8298.8],[30,9495.6],[40,11161.5],[50,12567.1],[60,13856.8],[70,16750.4],[75,19291.8]]
+        },
+        "E07000072": {
+          "percentiles": [[20,9007.7],[25,9431.3],[30,10513.4],[40,12391.4],[50,14333.6],[60,17116.2]]
+        },
+        "E07000073": {
+          "percentiles": [[20,9977.1],[25,10559.8],[30,11504.7],[40,13582.3],[50,15409.1],[60,17383.5]]
+        },
+        "E07000074": {
+          "percentiles": [[25,8762.5],[40,11428],[50,13949.5]]
+        },
+        "E07000075": {
+          "percentiles": [[25,9948.2],[30,11617.9],[40,12814.8],[50,15582.6]]
+        },
+        "E07000076": {
+          "percentiles": [[20,8063.4],[25,9658.9],[30,10273.9],[40,12110],[50,13450.2]]
+        },
+        "E07000095": {
+          "percentiles": [[25,9271.3],[30,11230.8],[40,12233],[50,13162.7]]
+        },
+        "E07000096": {
+          "percentiles": [[20,9973],[25,11339.6],[30,12512.8],[40,13487.5],[50,16034.9],[60,17861.6],[70,22401.1]]
+        },
+        "E07000098": {
+          "percentiles": [[40,12045.5],[50,14674.9]]
+        },
+        "E07000099": {
+          "percentiles": [[50,15599.7]]
+        },
+        "E07000240": {
+          "percentiles": [[20,9007.4],[25,9486.5],[30,10467.2],[40,12570.4],[50,15268.9]]
+        },
+        "E07000103": {
+          "percentiles": [[20,7242.7],[30,10310.7],[40,12573.5],[50,14073.4],[60,18803.3]]
+        },
+        "E07000143": {
+          "percentiles": [[25,9042.2],[30,10579.6],[40,13087],[50,14690.5],[60,16505.2],[70,18514.8]]
+        },
+        "E07000144": {
+          "percentiles": [[20,9503.9],[25,10321.5],[30,11834.5],[40,12668.9],[50,14097.3],[60,16540.2],[70,18023.2],[75,19538]]
+        },
+        "E07000145": {
+          "percentiles": [[40,11126.8],[50,12572.9],[60,13060.5],[70,15011.3]]
+        },
+        "E07000146": {
+          "percentiles": [[25,7791.6],[30,9345.5],[40,12873.3],[50,14908.8],[60,17570.7],[70,19686.7],[75,20793.3]]
+        },
+        "E07000147": {
+          "percentiles": [[25,9447.1],[30,11687],[40,13140.5],[50,14741.6],[60,16616.9]]
+        },
+        "E07000148": {
+          "percentiles": [[30,10339.1],[40,13822.1],[50,16999.6],[60,19516.1]]
+        },
+        "E07000149": {
+          "percentiles": [[20,7659.3],[25,9049.6],[30,10282.9],[40,12595.9],[50,15080.3],[60,18893.8],[70,21905.2]]
+        },
+        "E07000200": {
+          "percentiles": [[40,12230.5],[50,13527.7]]
+        },
+        "E07000202": {
+          "percentiles": [[40,12412.4],[50,14054.5],[60,15318.7]]
+        },
+        "E07000203": {
+          "percentiles": [[20,11049.7],[25,11891.6],[30,12570],[40,13332.7],[50,16196.3],[60,18109]]
+        },
+        "E07000245": {
+          "percentiles": [[20,7154.7],[25,9461.2],[30,9914.2],[40,12017.9],[50,13950.3],[60,17353.5],[70,21004.3]]
+        },
+        "E09000007": {
+          "percentiles": [[10,4900.2],[20,6665.7],[25,8445.1],[30,9334.9],[40,11886.2],[50,14030.4],[60,18210.2]]
+        },
+        "E09000012": {
+          "percentiles": [[10,5636.4],[20,8356.9],[25,10158.3],[30,10223.6],[40,11483.7],[50,12261.7],[60,14447.5]]
+        },
+        "E09000014": {
+          "percentiles": [[20,9952.7],[25,11053.4],[30,11428.6],[40,12035.3],[50,13021]]
+        },
+        "E09000020": {
+          "percentiles": [[20,10126],[25,10869.1],[30,12000],[40,12570],[50,13136.8]]
+        },
+        "E09000022": {
+          "percentiles": [[20,8866],[25,10743],[30,11523.7],[40,13500.3],[50,15925.1],[60,20482.3]]
+        },
+        "E09000023": {
+          "percentiles": [[20,8526.5],[25,9312.6],[30,11137.3],[40,12691.2],[50,16112.9],[60,20368.9],[70,24195.8],[75,27503.3]]
+        },
+        "E09000025": {
+          "percentiles": [[20,8372.5],[25,10187],[30,11493.4],[40,12567.2],[50,14527.3],[60,16777.1],[70,19440.3],[75,20626.4]]
+        },
+        "E09000028": {
+          "percentiles": [[10,5771],[20,8318.8],[25,9397.3],[30,10866],[40,12771.1],[50,15585.1],[60,19832.4]]
+        },
+        "E09000030": {
+          "percentiles": [[40,12000],[50,13778.8],[60,15889]]
+        },
+        "E09000032": {
+          "percentiles": [[20,7684.1],[25,8750.7],[30,10277.4],[40,12570],[50,14385.2]]
+        },
+        "E09000002": {
+          "percentiles": [[10,7980.8],[20,10309.9],[25,11752.8],[30,12038.1],[40,14330.6],[50,16358.6],[60,19336.6]]
+        },
+        "E09000003": {
+          "percentiles": [[20,9092.2],[25,10978.3],[30,11519.8],[40,12743.6],[50,16248.9],[60,20333.8],[70,25080.4]]
+        },
+        "E09000004": {
+          "percentiles": [[20,8695],[25,9664.7],[30,10661.6],[40,12181.2],[50,13525]]
+        },
+        "E09000005": {
+          "percentiles": [[20,9097.3],[25,10159.2],[30,11289.2],[40,12570],[50,14081.9],[60,17033.1],[70,20291.5],[75,21967]]
+        },
+        "E09000006": {
+          "percentiles": [[10,6124.6],[20,11129],[25,11992.5],[30,12570],[40,15142.4],[50,17974],[60,22000]]
+        },
+        "E09000008": {
+          "percentiles": [[20,8352.4],[25,10086.7],[30,11463.6],[40,13771.2],[50,15800.8],[60,18797.7],[70,23497.9],[75,25088.7]]
+        },
+        "E09000010": {
+          "percentiles": [[10,5306.9],[20,8538.7],[25,10004.7],[30,11169.4],[40,12570],[50,13922.2],[60,16433.3],[70,19826.3]]
+        },
+        "E09000011": {
+          "percentiles": [[20,10504.6],[25,11518.7],[30,12002.9],[40,13930.6],[50,17631.2],[60,20744],[70,24832]]
+        },
+        "E09000015": {
+          "percentiles": [[20,9393.5],[25,10153.6],[30,11872.2],[40,12782.6],[50,14642.1],[60,17288.1]]
+        },
+        "E09000016": {
+          "percentiles": [[20,11051.1],[25,11502.1],[30,12161.6],[40,14242.7],[50,17551.2],[60,21192.2]]
+        },
+        "E09000017": {
+          "percentiles": [[10,6546.1],[20,9324.3],[25,10573.6],[30,12000],[40,14576.5],[50,17193],[60,20587.1],[70,27119.3],[75,30915]]
+        },
+        "E09000018": {
+          "percentiles": [[10,6094],[20,8320.5],[25,10115.2],[30,11112.4],[40,12407.5],[50,13773.3],[60,16337]]
+        },
+        "E09000021": {
+          "percentiles": [[20,9033],[25,9843.1],[30,11761.3],[40,12980.8],[50,16251.2]]
+        },
+        "E09000024": {
+          "percentiles": [[20,8309.8],[25,10841.5],[30,12073.8],[40,14643.6],[50,16148.5],[60,21751]]
+        },
+        "E09000026": {
+          "percentiles": [[10,5704.1],[20,9918.9],[25,11259.5],[30,11831.5],[40,13763.5],[50,15325.6],[60,17998.5],[70,21759.2],[75,23476.6]]
+        },
+        "E09000029": {
+          "percentiles": [[20,7714.6],[25,9052.8],[30,10400.3],[40,12071.3],[50,15067.4],[60,17564.6]]
+        },
+        "E09000031": {
+          "percentiles": [[20,9367.6],[25,10522.7],[30,11800.9],[40,12570],[50,15375.4],[60,17883.5]]
+        },
+        "E06000036": {
+          "percentiles": [[25,8331.9],[30,10223.2],[40,12275.7],[50,14517.3],[60,17751.1]]
+        },
+        "E06000043": {
+          "percentiles": [[40,12571.6],[50,14980.1],[60,17819],[70,22542.6]]
+        },
+        "E06000060": {
+          "percentiles": [[10,3848.7],[20,6936.2],[25,9198.3],[30,10241.1],[40,12564],[50,15372],[60,18508.9],[70,21352.6],[75,24272],[80,27547.9]]
+        },
+        "E06000046": {
+          "percentiles": [[25,10448.1],[30,11656.4],[40,12838.9],[50,15820.3],[60,17663],[70,20362.7],[75,22659.9]]
+        },
+        "E06000035": {
+          "percentiles": [[10,6091.3],[20,9298.7],[25,10174.2],[30,11116],[40,13348.8],[50,15438.3],[60,18289.8],[70,20793.7],[75,23101.1],[80,25100.1]]
+        },
+        "E06000042": {
+          "percentiles": [[10,5052.9],[20,7657.2],[25,9584.9],[30,11249],[40,12839.7],[50,14875.2],[60,17692.8],[70,20997.5],[75,22186.8]]
+        },
+        "E06000044": {
+          "percentiles": [[20,8783.8],[25,9943.8],[30,11427.1],[40,13075.8],[50,15842],[60,18462.8],[70,21568],[75,22606.6],[80,24897.9]]
+        },
+        "E06000038": {
+          "percentiles": [[20,9253.8],[25,10542],[30,11734.6],[40,12576],[50,14291.5],[60,16062.3],[70,20011.7]]
+        },
+        "E06000039": {
+          "percentiles": [[10,6336.4],[20,8466],[25,8965.4],[30,10291.5],[40,12577.6],[50,14182.2],[60,15596.5]]
+        },
+        "E06000045": {
+          "percentiles": [[20,8800.3],[25,10154],[30,11158.3],[40,12569.4],[50,14456],[60,17203.5],[70,18958.8],[75,20297.6]]
+        },
+        "E06000037": {
+          "percentiles": [[20,9175.9],[25,10823.4],[30,12192.2],[40,13744],[50,16074.8],[60,18498.4]]
+        },
+        "E06000040": {
+          "percentiles": [[25,8995.6],[40,11846],[50,13947.1],[60,17613.6]]
+        },
+        "E06000041": {
+          "percentiles": [[25,9728.7],[30,11856.5],[40,12570],[50,15633],[60,18519.9]]
+        },
+        "E07000061": {
+          "percentiles": [[30,10468.7],[40,12543.4],[50,13689.7],[60,15537.2]]
+        },
+        "E07000062": {
+          "percentiles": [[25,9202.4],[30,10735.7],[40,12603.4],[50,14165.5],[60,16179.4],[70,18621.3]]
+        },
+        "E07000065": {
+          "percentiles": [[25,9922.9],[30,10582.6],[40,11895.6],[50,13758.7]]
+        },
+        "E07000086": {
+          "percentiles": [[25,9537],[30,11130.6],[40,12741.4],[50,15667.1],[60,18453.6],[70,24663],[75,26777.2]]
+        },
+        "E07000087": {
+          "percentiles": [[40,13874.4],[50,17125.9]]
+        },
+        "E07000088": {
+          "percentiles": [[20,10437.2],[25,11626.4],[30,12633.8],[40,14134.1],[50,16576.6]]
+        },
+        "E07000091": {
+          "percentiles": [[20,9484.9],[30,12045.7],[40,13161.4],[50,15780.5],[60,18627.3]]
+        },
+        "E07000092": {
+          "percentiles": [[30,9803.6],[40,12235.9],[50,13532.1],[60,16406.1]]
+        },
+        "E07000093": {
+          "percentiles": [[20,7256.4],[30,9243.5],[40,12000],[50,14825.6],[60,17591.9]]
+        },
+        "E07000105": {
+          "percentiles": [[20,8089.8],[25,9194],[30,10556.2],[40,12520],[50,14357.2],[60,16939.7]]
+        },
+        "E07000106": {
+          "percentiles": [[20,8572.8],[25,9612.8],[30,10238.2],[40,12582],[50,15149.1],[60,18084.4],[70,19146.5],[75,21371.5]]
+        },
+        "E07000107": {
+          "percentiles": [[30,11602.7],[40,13560.6],[50,16779.7],[60,19221]]
+        },
+        "E07000108": {
+          "percentiles": [[20,6899.7],[25,8758.7],[30,9433.7],[40,12465.9],[50,14167.2],[60,17096.8]]
+        },
+        "E07000110": {
+          "percentiles": [[30,11810.6],[40,12771.1],[50,15287.3]]
+        },
+        "E07000111": {
+          "percentiles": [[20,6482.6],[30,8945.4],[40,11582],[50,12559.6],[60,15933.9]]
+        },
+        "E07000112": {
+          "percentiles": [[20,7622.4],[25,9142.8],[30,9803.6],[40,12104.8],[50,13262.9],[60,16677.2]]
+        },
+        "E07000113": {
+          "percentiles": [[50,17066.2],[60,19939.9]]
+        },
+        "E07000114": {
+          "percentiles": [[40,12570],[50,14819.1]]
+        },
+        "E07000115": {
+          "percentiles": [[25,10711.8],[30,11865.3],[40,13886],[50,16544.6],[60,21462.3],[70,24642.8]]
+        },
+        "E07000177": {
+          "percentiles": [[25,9210],[30,10119.5],[40,12443.6],[50,14075.6],[60,16391.3]]
+        },
+        "E07000178": {
+          "percentiles": [[30,9715.1],[40,12526.4],[50,14756.1],[60,17689.9]]
+        },
+        "E07000179": {
+          "percentiles": [[20,6950.3],[25,7282.6],[30,8464.5],[50,14415.5],[60,17947]]
+        },
+        "E07000180": {
+          "percentiles": [[20,8805.9],[25,9664.4],[30,11692.1],[40,12989.5],[50,15234.7],[60,20104.6]]
+        },
+        "E07000181": {
+          "percentiles": [[20,9102],[25,9983.8],[30,10717.6],[40,11885],[50,13586.9],[60,16600.9],[70,19968.9]]
+        },
+        "E07000209": {
+          "percentiles": [[25,10370.6],[30,11473.9],[40,12578.1],[50,14988.2]]
+        },
+        "E07000211": {
+          "percentiles": [[40,12987.2],[50,15973]]
+        },
+        "E07000212": {
+          "percentiles": [[40,13066.5],[50,14900.1]]
+        },
+        "E07000213": {
+          "percentiles": [[20,7831],[25,8518],[30,10480.2],[40,12570],[50,14693.8]]
+        },
+        "E07000215": {
+          "percentiles": [[40,13257.8],[50,14949.5]]
+        },
+        "E07000216": {
+          "percentiles": [[25,10327.5],[30,11764.9],[40,12579],[50,14563.7],[60,16970.1]]
+        },
+        "E07000217": {
+          "percentiles": [[20,8291.1],[40,12394.8],[50,15493.9],[60,18463.3]]
+        },
+        "E07000224": {
+          "percentiles": [[20,7976.3],[25,9784.3],[30,11197],[40,12909.2],[50,15402.3],[60,17160],[70,20193.7],[75,21797.9]]
+        },
+        "E07000225": {
+          "percentiles": [[25,9073.8],[30,9882.1],[40,12658.7],[50,15336.7],[60,16833.5]]
+        },
+        "E07000226": {
+          "percentiles": [[25,7267.4],[30,8977.1],[40,10951.2],[50,13849.8],[60,15769.6]]
+        },
+        "E07000227": {
+          "percentiles": [[25,8984],[30,10646.2],[40,12584.6],[50,15101.4],[60,17137]]
+        },
+        "E07000228": {
+          "percentiles": [[20,10352.7],[25,11962.5],[30,12364.5],[40,15802.7],[50,18764.7],[60,23377.5]]
+        },
+        "E07000229": {
+          "percentiles": [[20,10759.7],[25,11722.9],[30,12597.9],[40,15589.8],[50,18354.1],[60,20098.5],[70,21846.8]]
+        },
+        "E06000022": {
+          "percentiles": [[25,10058.5],[30,11749.1],[40,13169.7],[50,16275.2],[60,18675]]
+        },
+        "E06000058": {
+          "percentiles": [[10,6525.2],[20,10008.3],[25,11080.5],[30,12203.7],[40,14033.4],[50,16900.1],[60,19067.1],[70,22071.4],[75,24560.4],[80,27163]]
+        },
+        "E06000023": {
+          "percentiles": [[10,3802.3],[20,7642],[25,8999.5],[30,10986.2],[40,12841],[50,15105.6],[60,17608.4],[70,21237.3],[75,22498.5],[80,25001.4]]
+        },
+        "E06000059": {
+          "percentiles": [[10,4337],[20,8530.3],[25,10124.2],[30,11647.4],[40,13386.5],[50,16625.8],[60,19099.1],[70,21939.6],[75,25500],[80,28240.5]]
+        },
+        "E06000024": {
+          "percentiles": [[20,8774.4],[25,10127.8],[30,11468],[40,13464.1],[50,16777.7],[60,19952.4],[70,25399],[75,27143.1]]
+        },
+        "E06000026": {
+          "percentiles": [[10,5824.3],[20,8781.1],[25,10306],[30,11959],[40,14099.5],[50,15767.3],[60,17962.4],[70,20783.3],[75,22482.5]]
+        },
+        "E06000025": {
+          "percentiles": [[10,4905.4],[20,9292.7],[25,10909.8],[30,12067.5],[40,14026.7],[50,16129.8],[60,19442.2],[70,24199.6],[75,25770.4],[80,29245.2]]
+        },
+        "E06000030": {
+          "percentiles": [[10,4394.6],[20,6757.7],[25,8875.6],[30,10566.4],[40,12619.8],[50,15221.8],[60,17920.9]]
+        },
+        "E06000027": {
+          "percentiles": [[20,9446],[25,10943.5],[30,12539],[40,13724.5],[50,16547.2],[60,19304.4],[70,21193.7],[75,22184]]
+        },
+        "E06000052": {
+          "percentiles": [[10,4223.1],[20,7817],[25,9240.3],[30,10693.7],[40,12570],[50,14858.8],[60,17068.8],[70,19663.9],[75,21093],[80,22708.5]]
+        },
+        "E06000054": {
+          "percentiles": [[10,3523.6],[20,6963.5],[25,8552.4],[30,9906.3],[40,12565.9],[50,13918],[60,16764.3],[70,20797.8],[75,22423.7]]
+        },
+        "E07000041": {
+          "percentiles": [[25,9055.2],[30,10079.6],[40,12629.2],[50,16047.1],[60,18309.6],[70,23875.9]]
+        },
+        "E07000043": {
+          "percentiles": [[20,10185.5],[25,10406.1],[30,10789.9],[40,12339.7],[50,13876.1],[60,17781]]
+        },
+        "E07000044": {
+          "percentiles": [[25,10571.4],[30,11763.7],[40,12422.2],[50,14892.9]]
+        },
+        "E07000045": {
+          "percentiles": [[20,9952.7],[25,11196.9],[30,12549.4],[40,14176.1],[50,17474],[60,19020.5],[70,21591.4]]
+        },
+        "E07000046": {
+          "percentiles": [[30,10569.7],[40,12592.8],[50,13504.5],[60,16644.1]]
+        },
+        "E07000047": {
+          "percentiles": [[25,12489.2],[30,12570],[40,13271.9],[50,14608.4],[60,19414.6]]
+        },
+        "E07000078": {
+          "percentiles": [[20,10176.5],[25,11089.9],[30,12739.3],[40,14777.7],[50,17833.5]]
+        },
+        "E07000079": {
+          "percentiles": [[25,12057.4],[30,12478.9],[40,15191.3],[50,16919.1],[60,20112.2]]
+        },
+        "E07000080": {
+          "percentiles": [[30,9964.4],[50,14593.3],[60,17277.3]]
+        },
+        "E07000081": {
+          "percentiles": [[30,9519.9],[40,12049.4],[50,13259.2],[60,15144.6]]
+        },
+        "E07000082": {
+          "percentiles": [[25,11348.6],[30,12228.7],[40,13813.8],[50,16045.1],[60,18902.5]]
+        },
+        "E06000066": {
+          "percentiles": [[10,3911.6],[20,7790.2],[25,9108.8],[30,10975.4],[40,12595],[50,14786.3],[60,17052.8],[70,20071],[75,21752.9],[80,24249.3]]
+        },
+        "W06000001": {
+          "percentiles": [[50,15239.9],[60,17736.4]]
+        },
+        "W06000002": {
+          "percentiles": [[20,11145.4],[25,12054.5],[30,12681],[40,14399.7],[50,15931.6],[60,16945.2],[70,19412.9]]
+        },
+        "W06000003": {
+          "percentiles": [[25,7398.2],[30,8770.7],[40,11573.4],[50,14129.3],[60,17797.3],[70,19914.3]]
+        },
+        "W06000004": {
+          "percentiles": [[20,8467.2],[25,9208.9],[30,10379.3],[40,13058.8],[50,15952.2],[60,17973.1]]
+        },
+        "W06000005": {
+          "percentiles": [[25,10071.9],[30,10813.6],[40,12539.2],[50,14464.8],[60,16646.6]]
+        },
+        "W06000006": {
+          "percentiles": [[20,7449.6],[25,8371.3],[30,8847.9],[40,10726.3],[50,12614.4],[60,16058]]
+        },
+        "W06000008": {
+          "percentiles": [[30,9262],[40,12089.1],[50,12925.2],[60,14450.9]]
+        },
+        "W06000009": {
+          "percentiles": [[30,9335.8],[40,9682.5],[50,10801.9],[60,12554]]
+        },
+        "W06000010": {
+          "percentiles": [[20,8517.6],[25,10208],[30,10871.3],[40,12234.1],[50,14091],[60,16367.2],[70,18351],[75,19156.8]]
+        },
+        "W06000011": {
+          "percentiles": [[10,6111.1],[20,9056.7],[25,9849.1],[30,11474.2],[40,14503.4],[50,17550],[60,19804.8],[70,23185.7]]
+        },
+        "W06000012": {
+          "percentiles": [[40,15681],[50,17007.2],[60,18448.7],[70,19675]]
+        },
+        "W06000013": {
+          "percentiles": [[20,10302.4],[25,11923.4],[30,13026.1],[40,14996.5],[50,16535.9],[60,18588.8],[70,21818.6],[75,23145]]
+        },
+        "W06000014": {
+          "percentiles": [[20,8878],[25,10260.4],[30,11787],[40,13476.5],[50,16958.5],[60,21391]]
+        },
+        "W06000015": {
+          "percentiles": [[20,8589.3],[25,10061.7],[30,11518.9],[40,13407.2],[50,15746.7],[60,18817.7],[70,22186.7],[75,24115.1],[80,27583.4]]
+        },
+        "W06000016": {
+          "percentiles": [[10,5390.6],[25,10442.5],[30,11337.2],[40,12857.3],[50,14750.7],[60,16237.3],[70,19075.2]]
+        },
+        "W06000018": {
+          "percentiles": [[50,15106.8]]
+        },
+        "W06000020": {
+          "percentiles": [[20,8911.3],[25,9778.2],[30,10962.8],[40,13983.8],[50,16542.7],[60,18500],[70,20507.5]]
+        },
+        "W06000022": {
+          "percentiles": [[20,9948.1],[25,10783.5],[30,12057],[40,14438.2],[50,17607.7],[60,20487.7],[70,23727.3]]
+        },
+        "S12000033": {
+          "percentiles": [[20,9489.9],[25,11016.6],[30,12271.2],[40,13653.3],[50,15472.1],[60,17715.3],[70,19852.9],[75,22108.1]]
+        },
+        "S12000034": {
+          "percentiles": [[20,8969],[25,11056.6],[30,12125.6],[40,14710.6],[50,17385.3],[60,19906.8],[70,24534.9],[75,26051.5],[80,28409.1]]
+        },
+        "S12000041": {
+          "percentiles": [[25,10575.9],[30,11473.5],[40,13271.3],[50,15082.6],[60,18530.7]]
+        },
+        "S12000035": {
+          "percentiles": [[20,8723.5],[25,9717.6],[30,10028.4],[40,11826],[50,14791.9],[60,18039.1],[70,19574.8]]
+        },
+        "S12000005": {
+          "percentiles": [[30,13875.2],[40,17013.3],[50,19371.6],[60,21724.9]]
+        },
+        "S12000006": {
+          "percentiles": [[20,9894.9],[25,11484.1],[30,12488.9],[40,15076.5],[50,17510],[60,19906.1],[70,22860.1],[75,24739.8]]
+        },
+        "S12000042": {
+          "percentiles": [[25,9924.9],[30,11663.6],[40,12842],[50,15742.1],[60,18147.3],[70,22449.2]]
+        },
+        "S12000008": {
+          "percentiles": [[25,11764.4],[30,12558.4],[40,13582.5],[50,16046],[60,20399.9]]
+        },
+        "S12000045": {
+          "percentiles": [[30,12321.6],[40,13318.2],[50,16161.7],[60,18207.9]]
+        },
+        "S12000010": {
+          "percentiles": [[20,10304.5],[25,11505.5],[30,12667.8],[40,14820.4],[50,17708.8],[60,21269.8],[70,26647.8]]
+        },
+        "S12000011": {
+          "percentiles": [[20,9118.1],[25,10125.7],[30,11764.2],[40,13701.3],[50,17846.1]]
+        },
+        "S12000036": {
+          "percentiles": [[10,5656.2],[20,9462.8],[25,10486.1],[30,12063.1],[40,13659.8],[50,15653.7],[60,18125.6],[70,22857.3],[75,24978]]
+        },
+        "S12000014": {
+          "percentiles": [[20,8943],[25,10071.6],[30,11569.8],[40,13813.6],[50,15829.5],[60,17793.7],[70,20078.3],[75,20673.2]]
+        },
+        "S12000047": {
+          "percentiles": [[20,10049.7],[25,11503.8],[30,12500],[40,14701.9],[50,16964.9],[60,19332.8],[70,22267.8],[75,24429.3],[80,26049]]
+        },
+        "S12000049": {
+          "percentiles": [[10,6156.9],[20,9142.1],[25,9960.4],[30,11056.4],[40,13010.6],[50,15341],[60,17546.5],[70,20182.1],[75,22311.4],[80,25379.6]]
+        },
+        "S12000017": {
+          "percentiles": [[20,8497.3],[25,9651.9],[30,11025],[40,13265.8],[50,16073.9],[60,18783.8],[70,21548.2],[75,23079.2]]
+        },
+        "S12000018": {
+          "percentiles": [[25,11647.3],[30,12459.1],[40,14201.6],[50,16291.4],[60,16830],[70,19751]]
+        },
+        "S12000019": {
+          "percentiles": [[30,11052.3],[40,14921.5],[50,17280],[60,19345.7],[70,22135.2]]
+        },
+        "S12000020": {
+          "percentiles": [[30,9711.2],[40,11941.7],[50,13753.8]]
+        },
+        "S12000021": {
+          "percentiles": [[20,9185.3],[25,10724.4],[30,11267.3],[40,13218.4],[50,15791.6]]
+        },
+        "S12000050": {
+          "percentiles": [[10,6536.5],[20,9213.9],[25,10571.5],[30,12116.9],[40,13345.1],[50,15466.5],[60,18098.3],[70,22556],[75,25538.7]]
+        },
+        "S12000048": {
+          "percentiles": [[10,5187.7],[20,7851.2],[25,9010.3],[30,10484.7],[40,12316],[50,15092.1],[60,18166.9],[70,23330.5],[75,25675.8]]
+        },
+        "S12000026": {
+          "percentiles": [[25,10176.9],[30,11095.3],[40,12679.1],[50,15006.9],[60,17057.2]]
+        },
+        "S12000028": {
+          "percentiles": [[20,10040],[25,11370.5],[30,11995.9],[40,13679.3],[50,15784],[60,18211.1],[70,20874.3]]
+        },
+        "S12000029": {
+          "percentiles": [[30,11143.1],[40,13337.8],[50,15669.5],[60,18887.5]]
+        },
+        "S12000030": {
+          "percentiles": [[30,11989.8],[40,14444.6],[50,16404.1]]
+        },
+        "S12000039": {
+          "percentiles": [[25,12710.4],[30,13537.9],[40,15225.4],[50,17002.8],[60,19159.3],[70,22315.3]]
+        },
+        "S12000040": {
+          "percentiles": [[20,7495.7],[25,9383.5],[30,10111.8],[40,12514.7],[50,14569.5],[60,17100.7],[70,20798],[75,21658.6]]
+        }
+      }
+    },
+    "sources": [
+      {
+        "title": "Earnings and hours worked, all employees: ASHE Table 1",
+        "edition": "2026 provisional",
+        "releaseDate": "2026-10-21T23:00:00.000Z",
+        "pageUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/allemployeesashetable1/2026provisional",
+        "fileUrl": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/allemployeesashetable1/2026provisional/ashetable12026provisional.zip",
+        "table": "PROV - Table 1.7a   Annual pay - Gross 2026.xlsx"
+      },
+      {
+        "title": "Earnings and hours worked, age group: ASHE Table 6",
+        "edition": "2026 provisional",
+        "releaseDate": "2025-10-22T23:00:00.000Z",
+        "pageUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/agegroupashetable6/2026provisional",
+        "fileUrl": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/agegroupashetable6/2026provisional/ashetable62026provisional.zip",
+        "table": "PROV - Age Group Table 6.7a   Annual pay - Gross 2026.xlsx"
+      },
+      {
+        "title": "Earnings and hours worked, place of residence by local authority: ASHE Table 8",
+        "edition": "2026 provisional",
+        "releaseDate": "2025-10-22T23:00:00.000Z",
+        "pageUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofresidencebylocalauthorityashetable8/2026provisional",
+        "fileUrl": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofresidencebylocalauthorityashetable8/2026provisional/ashetable82026provisional.zip",
+        "table": "PROV - Home Geography Table 8.7a   Annual pay - Gross 2026.xlsx"
+      }
+    ]
+  },
+  "householdIncome": {
+    "period": "2024/25",
+    "measure": "Equivalised household disposable income of individuals",
+    "geography": "United Kingdom",
+    "distribution": {
+      "percentiles": [[10,18328],[20,24133],[30,29121],[40,34147],[50,39159],[60,45161],[70,52456],[80,61242],[90,76999]],
+      "median": 39159,
+      "mean": 45602
+    },
+    "facts": {"giniCoefficient": 32.7, "top1PercentIncomeShare": 6.2, "p90p10Ratio": 4.2},
+    "byAge": [
+      {"label": "0-17", "minAge": 0, "maxAge": 17, "mean": 39027, "median": 34119},
+      {"label": "18-24", "minAge": 18, "maxAge": 24, "mean": 44651, "median": 37327},
+      {"label": "25-34", "minAge": 25, "maxAge": 34, "mean": 51858, "median": 46969},
+      {"label": "35-44", "minAge": 35, "maxAge": 44, "mean": 46769, "median": 42542},
+      {"label": "45-54", "minAge": 45, "maxAge": 54, "mean": 51620, "median": 44202},
+      {"label": "55-64", "minAge": 55, "maxAge": 64, "mean": 50498, "median": 42357},
+      {"label": "65-74", "minAge": 65, "maxAge": 74, "mean": 42837, "median": 37442},
+      {"label": "75-84", "minAge": 75, "maxAge": 84, "mean": 39143, "median": 33286},
+      {"label": "85+", "minAge": 85, "maxAge": null, "mean": 39165, "median": 33287}
+    ],
+    "byRegion": {
+      "E12000001": {
+        "quintileShares": [23.69,22.73,21.42,19.59,12.58]
+      },
+      "E12000002": {
+        "quintileShares": [22.44,22.29,21.54,19.68,14.05]
+      },
+      "E12000003": {
+        "quintileShares": [23.38,22.59,20.4,19.18,14.45]
+      },
+      "E12000004": {
+        "quintileShares": [20.78,23.51,22.15,18.7,14.87]
+      },
+      "E12000005": {
+        "quintileShares": [23.9,21.84,20.77,18.53,14.97]
+      },
+      "E12000006": {
+        "quintileShares": [17.22,18.32,21.91,20.65,21.89]
+      },
+      "E12000007": {
+        "quintileShares": [18.27,17.08,15,17.73,31.92]
+      },
+      "E12000008": {
+        "quintileShares": [16.08,16.19,18.09,22.16,27.48]
+      },
+      "E12000009": {
+        "quintileShares": [17.97,19.66,21.65,20.9,19.82]
+      },
+      "W92000004": {
+        "quintileShares": [23.41,20.73,21.91,19.49,14.46]
+      },
+      "S92000003": {
+        "quintileShares": [19.99,20.23,19.22,22.36,18.2]
+      },
+      "N92000002": {
+        "quintileShares": [18.21,21.84,24.2,21.69,14.06]
+      }
+    },
+    "regionPeriod": "2022/23 to 2024/25",
+    "sources": [
+      {
+        "title": "The effects of taxes and benefits on household income, disposable income estimate",
+        "edition": "Financial year ending 2025",
+        "releaseDate": "2026-10-01T23:00:00.000Z",
+        "pageUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025",
+        "fileUrl": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+        "table": "hdiifye2025correction.xlsx"
+      },
+      {
+        "title": "Households below average income: for financial years ending 1995 to 2025",
+        "edition": null,
+        "releaseDate": "2026-03-26T09:30:00+00:00",
+        "pageUrl": "https://www.gov.uk/government/statistics/households-below-average-income-for-financial-years-ending-1995-to-2025",
+        "fileUrl": "https://assets.publishing.service.gov.uk/media/69c2902a7e02b81c0d1c7762/hbai-data_tables-2025.zip",
+        "table": "population-hbai-detailed-breakdown-2024-25-tables.ods"
+      }
+    ]
+  },
+  "wealth": {
+    "period": "April 2020 to March 2022",
+    "measure": "Household total wealth (property, financial, physical and private pension wealth)",
+    "geography": "Great Britain",
+    "bands": [
+      {
+        "lower": null,
+        "upper": 20000,
+        "quartiles": [[25,3500],[50,8300],[75,14800]]
+      },
+      {
+        "lower": 20000,
+        "upper": 85000,
+        "quartiles": [[25,29300],[50,42900],[75,63700]]
+      },
+      {
+        "lower": 85000,
+        "upper": 200000,
+        "quartiles": [[25,109200],[50,135900],[75,165500]]
+      },
+      {
+        "lower": 200000,
+        "upper": 300000,
+        "quartiles": [[25,224400],[50,247800],[75,274000]]
+      },
+      {
+        "lower": 300000,
+        "upper": 500000,
+        "quartiles": [[25,344200],[50,396200],[75,447000]]
+      },
+      {
+        "lower": 500000,
+        "upper": 1000000,
+        "quartiles": [[25,579700],[50,681100],[75,823200]]
+      },
+      {
+        "lower": 1000000,
+        "upper": null,
+        "quartiles": [[25,1161200],[50,1437600],[75,1938500]]
+      }
+    ],
+    "households": {
+      "bandShares": [11.604297888106705,15.698406817339755,13.523527232308263,9.83697665802149,15.131530196369026,20.066691367173025,14.138569840681733],
+      "quartiles": [[25,70500],[50,293700],[75,662100]]
+    },
+    "byAge": [
+      {
+        "label": "Under 16",
+        "minAge": 0,
+        "maxAge": 15,
+        "bandShares": [16,18,16,10,15,17,8]
+      },
+      {
+        "label": "16-24",
+        "minAge": 16,
+        "maxAge": 24,
+        "bandShares": [14.14141414141414,18.181818181818183,11.11111111111111,8.080808080808081,11.11111111111111,21.21212121212121,16.161616161616163]
+      },
+      {
+        "label": "25-34",
+        "minAge": 25,
+        "maxAge": 34,
+        "bandShares": [14.14141414141414,23.232323232323232,22.22222222222222,10.1010101010101,13.131313131313133,11.11111111111111,6.0606060606060606]
+      },
+      {
+        "label": "35-44",
+        "minAge": 35,
+        "maxAge": 44,
+        "bandShares": [10,17,17,14.000000000000002,18,18,6]
+      },
+      {
+        "label": "45-54",
+        "minAge": 45,
+        "maxAge": 54,
+        "bandShares": [9.900990099009901,13.861386138613863,9.900990099009901,9.900990099009901,14.85148514851485,24.752475247524753,16.831683168316832]
+      },
+      {
+        "label": "55-64",
+        "minAge": 55,
+        "maxAge": 64,
+        "bandShares": [8,9,8,6,13,27,28.999999999999996]
+      },
+      {
+        "label": "65+",
+        "minAge": 65,
+        "maxAge": null,
+        "bandShares": [5.05050505050505,10.1010101010101,9.090909090909092,9.090909090909092,17.17171717171717,27.27272727272727,22.22222222222222]
+      }
+    ],
+    "byRegion": {
+      "E12000001": {
+        "quartiles": [[25,38100],[50,179900],[75,429600]]
+      },
+      "E12000002": {
+        "quartiles": [[25,68500],[50,222400],[75,522400]]
+      },
+      "E12000003": {
+        "quartiles": [[25,58300],[50,245600],[75,518700]]
+      },
+      "E12000004": {
+        "quartiles": [[25,71700],[50,261000],[75,586100]]
+      },
+      "E12000005": {
+        "quartiles": [[25,72300],[50,260800],[75,587100]]
+      },
+      "E12000006": {
+        "quartiles": [[25,121600],[50,400700],[75,820500]]
+      },
+      "E12000007": {
+        "quartiles": [[25,30500],[50,244800],[75,791400]]
+      },
+      "E12000008": {
+        "quartiles": [[25,127300],[50,489800],[75,935700]]
+      },
+      "E12000009": {
+        "quartiles": [[25,103100],[50,347700],[75,724100]]
+      },
+      "W92000004": {
+        "quartiles": [[25,72900],[50,266900],[75,585100]]
+      },
+      "S92000003": {
+        "quartiles": [[25,57500],[50,239500],[75,546100]]
+      }
+    },
+    "decileShares": [0.10242565350986779,0.5780117615929964,1.4418011938481223,2.8927268720486383,4.805094970551795,7.040180897693009,9.750712896404673,13.307861428711465,19.373277643023343,40.70790668261609],
+    "sources": [
+      {
+        "title": "Total Wealth: Wealth in Great Britain",
+        "edition": "July 2006 to June 2016 and April 2014 to March 2022",
+        "releaseDate": "2025-01-24T00:00:00.000Z",
+        "pageUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/totalwealthwealthingreatbritain/july2006tojune2016andapril2014tomarch2022",
+        "fileUrl": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/totalwealthwealthingreatbritain/july2006tojune2016andapril2014tomarch2022/totalwealthtables.xlsx",
+        "table": "totalwealthtables.xlsx"
+      }
+    ]
+  }
+}

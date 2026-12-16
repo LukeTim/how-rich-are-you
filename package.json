@@ -1,0 +1,16 @@
+{
+  "name": "how-rich-are-you",
+  "version": "1.0.0",
+  "description": "Compare your income and wealth with the rest of the UK, using ONS data.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "update-data": "node scripts/update-data.js",
+    "update-map": "node scripts/update-map.js",
+    "test": "node --test"
+  }
+}

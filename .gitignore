@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+
+# Personal Claude Code settings (the shared .claude/launch.json is kept)
+.claude/settings.local.json

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How rich are you?</title>
+  <meta name="description" content="See how your pay, household income and wealth compare with the rest of the UK, using the latest ONS figures.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <p class="masthead__kicker">UK pay, income and wealth calculator</p>
+    <h1>How rich are you?</h1>
+    <p class="masthead__intro">See how your pay, household income and wealth compare with everyone else in the UK.</p>
+    <ul class="masthead__assurances">
+      <li>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="7.25"/><path d="M5.75 9.25l2.25 2.25 4.25-4.5"/></svg>
+        Latest official figures from the Office for National Statistics
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.25" y="8" width="11.5" height="7.75" rx="1.5"/><path d="M5.75 8V5.75a3.25 3.25 0 0 1 6.5 0V8"/></svg>
+        Everything you enter stays in your browser
+      </li>
+      <li><a href="#sources">How the figures are worked out</a></li>
+    </ul>
+  </header>
+
+  <main class="layout">
+    <form id="profile" class="panel" novalidate aria-label="About you">
+      <fieldset>
+        <legend>About you</legend>
+        <div class="field-row field-row--narrow-first">
+          <label class="field">
+            <span class="field__label">Age</span>
+            <input name="age" type="number" min="16" max="110" inputmode="numeric" placeholder="e.g. 35">
+          </label>
+          <label class="field">
+            <span class="field__label">Where you live</span>
+            <select name="region"><option value="">Choose a region</option></select>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your pay</legend>
+        <div class="field-row">
+          <label class="field">
+            <span class="field__label">Salary before tax, per year</span>
+            <input name="salary" inputmode="decimal" autocomplete="off" placeholder="e.g. 35,000">
+          </label>
+          <div class="field" role="radiogroup" aria-labelledby="work-pattern-label">
+            <span class="field__label" id="work-pattern-label">You work</span>
+            <div class="segmented">
+              <label><input type="radio" name="workPattern" value="full-time" checked><span>Full-time</span></label>
+              <label><input type="radio" name="workPattern" value="part-time"><span>Part-time</span></label>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your household</legend>
+        <div class="field-row field-row--thirds">
+          <label class="field">
+            <span class="field__label">Adults</span>
+            <input name="adults" type="number" min="1" max="12" value="1" inputmode="numeric">
+          </label>
+          <label class="field">
+            <span class="field__label">Children under 14</span>
+            <input name="childrenUnder14" type="number" min="0" max="12" value="0" inputmode="numeric">
+          </label>
+          <label class="field">
+            <span class="field__label">Children 14+</span>
+            <input name="children14OrOver" type="number" min="0" max="12" value="0" inputmode="numeric">
+          </label>
+        </div>
+
+        <div class="field" role="radiogroup" aria-labelledby="income-basis-label">
+          <span class="field__label" id="income-basis-label">Household income</span>
+          <div class="segmented">
+            <label><input type="radio" name="incomeBasis" value="before-tax" checked><span>Pay before tax</span></label>
+            <label><input type="radio" name="incomeBasis" value="take-home"><span>Take-home</span></label>
+          </div>
+        </div>
+
+        <div data-income-basis="before-tax">
+          <p class="field__hint field__hint--block">Your own salary comes from “Your pay” above. The tool works out income tax, National Insurance and Child Benefit.</p>
+          <label class="field" data-partner-field hidden>
+            <span class="field__label">Your partner’s salary before tax, per year</span>
+            <input name="partnerSalary" inputmode="decimal" autocomplete="off" placeholder="e.g. 30,000">
+          </label>
+          <label class="field">
+            <span class="field__label">Other income, per year</span>
+            <span class="field__hint">After any tax: pensions, benefits other than Child Benefit, rent, interest, and pay of any other adults</span>
+            <input name="otherIncome" inputmode="decimal" autocomplete="off" placeholder="e.g. 2,000">
+          </label>
+          <label class="field">
+            <span class="field__label">Council tax, per year</span>
+            <span class="field__hint">From your bill, after any discounts. ONS counts income after council tax</span>
+            <input name="councilTax" inputmode="decimal" autocomplete="off" placeholder="e.g. 2,100">
+          </label>
+          <div class="take-home" data-take-home-breakdown></div>
+          <p class="total">Take-home <output name="takeHome">—</output></p>
+        </div>
+
+        <div data-income-basis="take-home" hidden>
+          <label class="field">
+            <span class="field__label">Household take-home income, per year</span>
+            <span class="field__hint">Everyone in your home: pay after income tax, National Insurance and council tax, plus any benefits</span>
+            <input name="householdIncome" inputmode="decimal" autocomplete="off" placeholder="e.g. 45,000">
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your household’s wealth</legend>
+        <label class="field">
+          <span class="field__label">Property</span>
+          <span class="field__hint">What your home and any other property are worth, minus mortgages</span>
+          <input name="property" inputmode="decimal" autocomplete="off" placeholder="e.g. 150k">
+        </label>
+        <label class="field">
+          <span class="field__label">Pensions</span>
+          <span class="field__hint">Workplace and personal pension pots. For a final-salary pension, roughly 20 times its yearly payout</span>
+          <input name="pensions" inputmode="decimal" autocomplete="off" placeholder="e.g. 60k">
+        </label>
+        <label class="field">
+          <span class="field__label">Savings and investments</span>
+          <span class="field__hint">Bank accounts, ISAs and shares, minus loans and credit card debts</span>
+          <input name="savings" inputmode="decimal" autocomplete="off" placeholder="e.g. 12,000">
+        </label>
+        <label class="field">
+          <span class="field__label">Possessions</span>
+          <span class="field__hint">Cars, home contents and valuables</span>
+          <input name="possessions" inputmode="decimal" autocomplete="off" placeholder="e.g. 20k">
+        </label>
+        <p class="total">Total wealth <output name="wealthTotal">—</output></p>
+      </fieldset>
+
+      <div class="actions">
+        <button type="reset">Clear all</button>
+      </div>
+    </form>
+
+    <div class="results">
+      <p id="load-error" class="card load-error" role="alert" hidden></p>
+      <div id="headline" class="card hero" aria-live="polite"></div>
+      <section class="card" data-section="pay"></section>
+      <section class="card" data-section="household-income"></section>
+      <section class="card" data-section="wealth"></section>
+      <section class="card region-map" id="region-map" hidden></section>
+      <section class="card" id="facts"></section>
+    </div>
+  </main>
+
+  <footer id="sources" class="sources-footer"></footer>
+</body>
+</html>
