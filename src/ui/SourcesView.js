@@ -1,6 +1,8 @@
 import { h } from './dom.js';
 import { formatDate } from './format.js';
 
+const OPEN_GOVERNMENT_LICENCE = 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/';
+
 /** Lists the official releases behind every figure, with links, and how they are used. */
 export class SourcesView {
   #root;
@@ -49,6 +51,12 @@ export class SourcesView {
           h('a', { href: url, target: '_blank', rel: 'noopener' }, title),
         ]),
         '.',
+      ),
+      h('p', null,
+        'This is an independent tool. It is not made or endorsed by the Office for National Statistics or any other government department. ',
+        'Source: Office for National Statistics licensed under the ',
+        h('a', { href: OPEN_GOVERNMENT_LICENCE, target: '_blank', rel: 'noopener' }, 'Open Government Licence v3.0'),
+        '. Contains public sector information from the Department for Work and Pensions and GOV.UK, licensed under the same licence.',
       ),
       h('p', null,
         `Data downloaded on ${formatDate(generatedAt)}. Run `, h('code', null, 'npm run update-data'), ' to fetch the latest releases. ',
