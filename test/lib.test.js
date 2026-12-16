@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
+import { describeDataChanges, newReleases } from '../scripts/lib/dataChanges.js';
 import { formatJson } from '../scripts/lib/formatJson.js';
 import { HttpClient } from '../scripts/lib/HttpClient.js';
 
@@ -53,5 +54,44 @@ describe('HttpClient', () => {
     const { http, calls } = client([failing(404), ok({})]);
     await assert.rejects(http.getJson('https://example.test/missing'), /HTTP 404/);
     assert.equal(calls(), 1);
+  });
+});
+
+describe('describeDataChanges', () => {
+  const ashe = (edition, releaseDate) => ({ title: 'ASHE Table 1', edition, releaseDate });
+  const snapshot = (generatedAt, source, median) => ({ generatedAt, earnings: { median, sources: [source] }, wealth: { median: 1, sources: [] } });
+  const map = (generatedAt, services, path) => ({ generatedAt, source: { services }, regions: [{ code: 'E12000001', path }] });
+
+  it('ignores a run that only changed the download time', () => {
+    const files = [
+      { file: 'data/ons-snapshot.json', before: snapshot('2026-11-01', ashe('2026 provisional', '2026-10-21T23:00:00Z'), 40_000), after: snapshot('2026-12-01', ashe('2026 provisional', '2026-10-21T23:00:00Z'), 40_000) },
+      { file: 'data/uk-regions.json', before: map('2026-11-01', ['Regions_2025'], 'M0 0z'), after: map('2026-12-01', ['Regions_2025'], 'M0 0z') },
+    ];
+    assert.deepEqual(describeDataChanges(files), []);
+  });
+
+  it('names each new release, dated in UK time, and only the sections that changed', () => {
+    const before = snapshot('2026-11-01', ashe('2026 provisional', '2026-10-21T23:00:00Z'), 40_000);
+    const after = snapshot('2027-11-01', ashe('2027 provisional', '2027-10-26T23:00:00Z'), 41_000);
+    assert.deepEqual(describeDataChanges([{ file: 'data/ons-snapshot.json', before, after }]), [
+      'data/ons-snapshot.json (earnings): ASHE Table 1: 2027 provisional, released 27 October 2027, replacing 2026 provisional, released 22 October 2026',
+    ]);
+  });
+
+  it('flags figures that changed without a new release', () => {
+    const source = ashe('2026 provisional', '2026-10-21T23:00:00Z');
+    const [line] = describeDataChanges([{ file: 'data/ons-snapshot.json', before: snapshot('a', source, 40_000), after: snapshot('b', source, 40_100) }]);
+    assert.match(line, /^data\/ons-snapshot\.json \(earnings\): the figures changed without a new release/);
+  });
+
+  it('says where new boundaries come from', () => {
+    assert.deepEqual(
+      describeDataChanges([{ file: 'data/uk-regions.json', before: map('a', ['Regions_2025'], 'M0 0z'), after: map('b', ['Regions_2026'], 'M0 1z') }]),
+      ['data/uk-regions.json: boundaries now from Regions_2026 (was Regions_2025)'],
+    );
+  });
+
+  it('marks a source that was not there before', () => {
+    assert.deepEqual(newReleases([], [{ title: 'HBAI', edition: 'FYE 2026' }]), ['HBAI: FYE 2026 (new source)']);
   });
 });

@@ -12,7 +12,8 @@ npm run update-map   # download the latest boundaries into data/uk-regions.json 
 npm test             # run the tests
 ```
 
-Everything you type stays in your browser.
+Everything you type stays in your browser. The app is hosted on GitHub Pages at
+https://luketim.github.io/how-rich-are-you/, published from the `main` branch.
 
 ## What it compares
 
@@ -56,6 +57,13 @@ snapshot in this folder was built on 15 December 2026 from:
 The download step runs in Node because the ONS file server does not allow browsers on
 other sites to fetch its files.
 
+A GitHub Action, `.github/workflows/update-data.yml`, runs both update scripts and the tests
+on the 2nd of each month (or when started from the Actions tab). If anything changed beyond
+the download date, it opens one pull request, from the `data-update` branch, listing the new
+releases; merging it publishes them. `node scripts/describe-data-changes.js` prints the same
+list locally. GitHub pauses scheduled workflows in a public repository after 60 days with no
+commits, and emails a warning first; re-enable it from the Actions tab.
+
 `npm run update-map` takes the newest boundaries from the
 [ONS Open Geography Portal](https://geoportal.statistics.gov.uk/), in British National Grid
 metres, and draws two maps:
@@ -73,6 +81,16 @@ Paths use relative coordinates, which keeps the files small. Built on 15 Decembe
 the December 2025 region and country boundaries, the May 2026 local authority boundaries and
 the 2025 lookup. Source: Office for National Statistics licensed under the Open Government
 Licence v.3.0. Contains OS data © Crown copyright and database right 2026.
+
+### Licence and credit
+
+Every source is published under the
+[Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/),
+which allows the figures and boundaries to be republished, here and on the hosted page, as
+long as they are credited and nothing suggests official status or endorsement. The page's
+sources section says it is an independent tool and credits ONS, DWP and GOV.UK; the map
+credits ONS and Ordnance Survey, as the
+[ONS geography licence page](https://www.ons.gov.uk/methodology/geography/licences) asks.
 
 ## Method
 
@@ -122,6 +140,7 @@ not individual records. The app treats them as follows:
 ```
 index.html, styles.css     the page; colours, type and spacing are tokens at the top of styles.css,
                            with dark-mode values alongside (system fonts only, nothing downloaded)
+.github/workflows/         the monthly check for new ONS figures
 src/
   main.js                  composition root: the only place that wires concrete classes together
   config/regions.js        UK regions and their ONS codes (shared with the data scripts)
@@ -145,12 +164,13 @@ src/
 scripts/
   update-data.js           CLI: fetch, extract, write the snapshot
   update-map.js            CLI: fetch, simplify and project the region and local authority boundaries
+  describe-data-changes.js CLI: what changed in data/ since a commit, ignoring the download date
   sources.js               which datasets each snapshot section needs, and its extractor
   WorkbookFetcher.js       finds a dataset's newest release, downloads and opens it
   publishers/              ONS website, GOV.UK and ONS Geoportal clients, each finding releases its own way
   extractors/              turn ONS and DWP spreadsheet tables into plain data
   lib/                     dependency-free ZIP, XLSX and ODS readers; a polite HTTP client; geometry;
-                           compact JSON for the data files
+                           compact JSON for the data files; describing data changes
   serve.js                 static file server for local use
 test/                      node:test suites, including one against the committed snapshot
 ```

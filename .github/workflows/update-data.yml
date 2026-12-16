@@ -1,0 +1,75 @@
+# Once a month, downloads the latest ONS releases and boundaries, runs the tests
+# against them, and opens (or refreshes) one pull request if anything changed
+# beyond the download date. Merging the pull request publishes the new figures.
+name: Check for new ONS figures
+
+on:
+  schedule:
+    - cron: '17 6 2 * *' # 06:17 UTC on the 2nd of each month
+  workflow_dispatch: # or run it by hand from the Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+
+      - name: Download the latest releases and boundaries
+        run: |
+          npm run update-data
+          npm run update-map
+
+      - name: Test the app against them
+        run: npm test
+
+      - name: List what changed
+        id: changes
+        run: |
+          node scripts/describe-data-changes.js > "$RUNNER_TEMP/changes.md"
+          if [ -s "$RUNNER_TEMP/changes.md" ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            { echo '### New figures'; cat "$RUNNER_TEMP/changes.md"; } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'No new figures since the last update.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Open or update the pull request
+        if: steps.changes.outputs.found == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: data-update
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$BRANCH"
+          git add data
+          git commit -m 'Update ONS figures' -m "$(cat "$RUNNER_TEMP/changes.md")"
+          git push --force origin "$BRANCH"
+
+          {
+            echo 'The monthly check found new figures:'
+            echo
+            cat "$RUNNER_TEMP/changes.md"
+            echo
+            echo 'The tests pass against them. Merging this publishes them on the site.'
+          } > "$RUNNER_TEMP/body.md"
+
+          open_pr=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$open_pr" ]; then
+            gh pr edit "$open_pr" --body-file "$RUNNER_TEMP/body.md"
+          elif ! gh pr create --head "$BRANCH" --base main --title 'Update ONS figures' --body-file "$RUNNER_TEMP/body.md"; then
+            echo "Could not open the pull request. In Settings > Actions > General, turn on 'Allow GitHub Actions to create and approve pull requests', or open it by hand: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$BRANCH" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
