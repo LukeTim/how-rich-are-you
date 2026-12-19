@@ -624,6 +624,7 @@ input[aria-invalid] { border-color: var(--critical); box-shadow: 0 0 0 1px var(-
 .sources { margin: 16px 0 24px; padding-left: 20px; display: grid; gap: 10px; max-width: 60rem; }
 .sources a { font-weight: 600; }
 .sources__table { display: block; font-size: var(--fs-caption); }
+.sources__credits { list-style: none; max-width: 46rem; margin: 14px 0 0; padding: 0; display: grid; gap: 6px; }
 
 .load-error { border-color: var(--critical); border-left-width: 4px; }
 

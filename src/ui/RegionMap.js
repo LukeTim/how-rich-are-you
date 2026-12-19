@@ -1,5 +1,6 @@
 import { h, s } from './dom.js';
 import { capitalise, formatMoney, formatOrdinal, formatPercent, formatRank } from './format.js';
+import { creditWithLicenceLink } from './licence.js';
 import { MapLayer } from './MapLayer.js';
 
 /** Five classes, below typical (0) to above typical (4); 2 is "about typical". */
@@ -183,7 +184,8 @@ export class RegionMap {
       h('p', { className: 'section__note' },
         'Boundaries from the ',
         h('a', { href: source.pageUrl, target: '_blank', rel: 'noopener' }, 'ONS Open Geography Portal'),
-        `. ${source.attribution}`,
+        '. ',
+        ...creditWithLicenceLink(source.attribution),
         this.#insetNote,
       ),
     );

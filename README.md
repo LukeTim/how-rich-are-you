@@ -86,11 +86,24 @@ Licence v.3.0. Contains OS data © Crown copyright and database right 2026.
 
 Every source is published under the
 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/),
-which allows the figures and boundaries to be republished, here and on the hosted page, as
-long as they are credited and nothing suggests official status or endorsement. The page's
-sources section says it is an independent tool and credits ONS, DWP and GOV.UK; the map
-credits ONS and Ordnance Survey, as the
-[ONS geography licence page](https://www.ons.gov.uk/methodology/geography/licences) asks.
+which allows the figures and boundaries to be copied, adapted and republished, here and on
+the hosted page. It asks for two things: each publisher is credited with its own statement,
+or the licence's default one, with a link to the licence where possible; and nothing
+suggests official status or endorsement. ONS's
+[terms](https://www.ons.gov.uk/help/termsandconditions) also need permission before a site
+says it is associated with or endorsed by ONS. The page gives these credits, each linked to
+the licence:
+
+- ONS statistics and boundaries, in ONS's
+  [wording](https://www.ons.gov.uk/methodology/geography/licences): "Source: Office for
+  National Statistics licensed under the Open Government Licence v.3.0."
+- Boundaries, under the map: "Contains OS data © Crown copyright and database right 2026."
+- DWP figures and GOV.UK tax rates, which give no wording of their own: "Contains public
+  sector information licensed under the Open Government Licence v3.0."
+
+The masthead and the sources section say it is an independent tool, not made by,
+associated with or endorsed by ONS or any other part of government, and that its rankings
+and estimates are its own. The licence does not cover logos or crests; the page uses none.
 
 ## Method
 

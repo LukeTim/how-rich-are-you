@@ -1,9 +1,11 @@
 import { h } from './dom.js';
 import { formatDate } from './format.js';
+import { creditWithLicenceLink, DEFAULT_CREDIT, ONS_CREDIT } from './licence.js';
 
-const OPEN_GOVERNMENT_LICENCE = 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/';
-
-/** Lists the official releases behind every figure, with links, and how they are used. */
+/**
+ * Lists the official releases behind every figure, with links, and how they are used;
+ * says the tool is independent; and gives each publisher's credit as the licence asks.
+ */
 export class SourcesView {
   #root;
 
@@ -53,10 +55,13 @@ export class SourcesView {
         '.',
       ),
       h('p', null,
-        'This is an independent tool. It is not made or endorsed by the Office for National Statistics or any other government department. ',
-        'Source: Office for National Statistics licensed under the ',
-        h('a', { href: OPEN_GOVERNMENT_LICENCE, target: '_blank', rel: 'noopener' }, 'Open Government Licence v3.0'),
-        '. Contains public sector information from the Department for Work and Pensions and GOV.UK, licensed under the same licence.',
+        'This is an independent tool. It is not made by, associated with or endorsed by the Office for National Statistics, ',
+        'the Department for Work and Pensions or any other part of government. The rankings, the curves between published figures ',
+        'and everything marked as an estimate are worked out by this tool; they are not ONS statistics.',
+      ),
+      h('ul', { className: 'sources__credits' },
+        h('li', null, 'Office for National Statistics figures. ', ...creditWithLicenceLink(ONS_CREDIT)),
+        h('li', null, 'Department for Work and Pensions figures and GOV.UK tax rates. ', ...creditWithLicenceLink(DEFAULT_CREDIT)),
       ),
       h('p', null,
         `Data downloaded on ${formatDate(generatedAt)}. Run `, h('code', null, 'npm run update-data'), ' to fetch the latest releases. ',
